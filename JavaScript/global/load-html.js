@@ -7,7 +7,7 @@
 const COMPONENTS = [
   {
     placeholderId: "auto-load_footer",
-    htmlPath: "../HTML/home/footer.html",
+    htmlPath: "../HTML/navigation/footer.html",
     cssPath: "CSS/style.css",
     cssOrder: 10,
     // Extrai o <footer> de dentro de <aside><div>...<footer> e formata a estrutura
@@ -22,32 +22,32 @@ const COMPONENTS = [
   //////////////////////////////////////////
   {
     placeholderId: "auto-load_left-column",
-    htmlPath: "../HTML/home/left-column.html",
+    htmlPath: "../HTML/layout/left-column.html",
     cssPath: "CSS/style.css",
     cssOrder: 20
   },
   {
     placeholderId: "auto-load_right-column",
-    htmlPath: "../HTML/home/right-column.html",
+    htmlPath: "../HTML/layout/right-column.html",
     cssPath: "CSS/style.css",
     cssOrder: 21
   },
   //////////////////////////////////////////
   {
     placeholderId: "auto-load_navigation-desktop",
-    htmlPath: "../HTML/home/navigation-desktop.html",
+    htmlPath: "../HTML/navigation/navigation-desktop.html",
     cssPath: "CSS/style.css",
     cssOrder: 5
   },
   {
     placeholderId: "auto-load_navigation-menu",
-    htmlPath: "../HTML/home/navigation-menu.html",
+    htmlPath: "../HTML/navigation/navigation-menu.html",
     cssPath: "CSS/style.css",
     cssOrder: 6
   },
   {
     placeholderId: "auto-load_navigation-mobile",
-    htmlPath: "../HTML/home/navigation-mobile.html",
+    htmlPath: "../HTML/navigation/navigation-mobile.html",
     cssPath: "CSS/style.css",
     cssOrder: 7
   },
