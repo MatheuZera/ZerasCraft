@@ -1,0 +1,2203 @@
+<body>
+
+    <nav class="znav-pc">
+        <div class="znav-container">
+            <a href="/ZerasCraft/" class="znav-logo">ZERA'S CRAFT</a>
+
+
+
+
+
+            <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+
+
+            <ul class="znav-menu">
+
+                <li class="znav-mega-btn" onclick="toggleMegaMenu(event)">
+                    <div class="teste1">
+                        <span class="znav-item"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M4 2h16v2H4zm0 6h16v2H4zm0 12h16v2H4zM2 4h2v16H2zm18 0h2v16h-2zM5 5h2v2H5zm3 0h2v2H8z" />
+                            </svg>
+
+                            &nbsp INÍCIO <i class="fas fa-chevron-down znav-arrow"></i></span>
+                    </div>
+
+                    <div class="znav-mega-panel" onclick="event.stopPropagation()">
+                        <div class="znav-mega-grid">
+                            <div class="znav-col-left znav-sidebar-container">
+
+                                <!--======================================-->
+
+                                <!-- ÁREA COM SCROLL APENAS NOS TABS -->
+                                <div class="znav-tabs-scroll-area">
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-1')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 2h20v2H2zm2 6h16v2H4zM2 20h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zM5 5h2v2H5zm3 0h2v2H8z" />
+                                        </svg>
+                                        <span>Página Inicial</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-2')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M3 2h10v2H3zm12 0h6v2h-6zM3 10h10v2H3zm12 0h6v2h-6zm-4-6h2v6h-2zm8 0h2v6h-2zM3 4h2v6H3zM0 14h2v8H0zm14 0h2v8h-2zm8 0h2v8h-2zM2 14h12v2H2zm16 0h4v2h-4z" />
+                                        </svg>
+                                        <span>Comunidade</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-3')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 2h20v2H2zm0 18h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zM7 12h2v2H7zm2 2h2v2H9zm2-2h2v2h-2zm2-2h2v2h-2zm2-2h2v2h-2z" />
+                                        </svg>
+                                        <span>Parceiros</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-4')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M4 4h16v2H4zm0 14h16v2H4zM2 4h2v16H2zm18 0h2v16h-2zM8 9h2v6H8z" />
+                                                <path d="M6 11h6v2H6zm8-2h2v2h-2zm2 4h2v2h-2z" />
+                                            </g>
+                                        </svg>
+                                        <span>Pixel Legends</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-5')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 3h20v2H2zm0 2h2v12H2zm18 0h2v12h-2zM2 17h4v2H2zm16 0h4v2h-4zm-7-2h2v2h-2zm-2 2h4v2H9zm4 0h2v2h-2zm2 2h2v2h-2zm-8 0h8v2H7z" />
+                                        </svg>
+                                        <span>Recursos</span>
+                                    </button>
+                                </div>
+
+                                <!-- RODAPÉ FIXO INFERIOR (UI FIXA) -->
+                                <div class="znav-bottom-links">
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M11 5H3v2h8zM5 7H3v12h2zm14 12H3v2h16zm0-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                                <path d="M21 3h-8v2h8z" />
+                                            </g>
+                                        </svg>
+                                        Ir para Downloads
+                                    </a>
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 6h20v2H2zm0 2h2v4H2zm0 4h20v2H2zm18-4h2v4h-2zM6 4h2v2H6zm2-2h3v2H8zm3 2h2v2h-2zm2-2h3v2h-3zm3 2h2v2h-2zM4 14h2v6H4zm0 6h16v2H4zm14-6h2v6h-2zm-7-6h2v4h-2zm0 6h2v6h-2z" />
+                                        </svg>
+                                        Resgatar código de presente
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!--======================================-->
+
+                            <div class="znav-col-main">
+
+                                <div id="inicio-1" class="znav-tab-content active">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-3">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/111/54bd34?text=Survival"
+                                                    alt="Survival" class="znav-item-img">
+                                                <h4>Survival Custom</h4>
+                                                <p>Explore o mundo, sobreviva e crie sua jornada com sistemas únicos de
+                                                    economia.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/222/54bd34?text=Terrenos"
+                                                    alt="Terrenos" class="znav-item-img">
+                                                <h4>Proteção de Terrenos</h4>
+                                                <p>Garanta a segurança das suas construções e jogue pacificamente com
+                                                    amigos.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/333/54bd34?text=Skills"
+                                                    alt="Skills" class="znav-item-img">
+                                                <h4>Habilidades (MCMMO)</h4>
+                                                <p>Evolua suas perícias em mineração, combate, escavação e muito mais.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-2" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-single">
+                                            <img src="https://via.placeholder.com/800x350/111/54bd34?text=PIXEL+LEGENDS+RPG"
+                                                class="znav-banner" alt="Banner" class="znav-item-img">
+                                            <h4>PIXEL LEGENDS RPG</h4>
+                                            <p>Escolha sua classe, forje armas lendárias e lidere seus aliados para
+                                                defender
+                                                o servidor das forças do mal nesta aventura épica.</p>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-3" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-2">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/111/54bd34?text=BedWars"
+                                                    alt="BedWars" class="znav-item-img">
+                                                <h4>BedWars</h4>
+                                                <p>Defenda sua cama, colete recursos e destrua as ilhas inimigas nesta
+                                                    batalha frenética.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/222/54bd34?text=SkyWars"
+                                                    alt="SkyWars" class="znav-item-img">
+                                                <h4>SkyWars</h4>
+                                                <p>Caia em uma ilha isolada e lute até que apenas um jogador reste vivo.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-4" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=FESTIVAL+DE+INVERNO"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>FESTIVAL DE INVERNO</h4>
+                                            </div>
+                                            <div class="znav-grid-2 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/222/54bd34?text=CraftJam"
+                                                        alt="CraftJam" class="znav-item-img">
+                                                    <h4>CraftJam Build</h4>
+                                                    <p>Competição de construção.</p>
+                                                </div>
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/333/54bd34?text=Torneio+PVP"
+                                                        alt="PvP" class="znav-item-img">
+                                                    <h4>Torneio PvP</h4>
+                                                    <p>1v1 na arena especial de gelo.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-5" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=MASMORRAS+OBSCURAS"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>DUNGEONS CO-OP</h4>
+                                            </div>
+                                            <div class="znav-grid-1 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="assets/images/geral/banner-fundo.gif" alt="Boss">
+                                                    <h4>Boss: Dragão Ancião</h4>
+                                                    <p>Reúna até 4 amigos para enfrentar o chefe mais difícil do
+                                                        servidor.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+
+
+
+
+                <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+
+
+                <li class="znav-mega-btn" onclick="toggleMegaMenu(event)">
+                    <div class="teste1">
+                        <span class="znav-item"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M5 4h14v2H5zm0 16h14v2H5zM3 10h2v10H3zm0-4h2v2H3zm16 0h2v2h-2zm0 4h2v10h-2zM3 8h18v2H3zm12-6h2v2h-2zM7 2h2v2H7zm0 10h2v2H7zm0 4h2v2H7zm4-4h2v2h-2zm0 4h2v2h-2zm4-4h2v2h-2z" />
+                            </svg>
+
+                            &nbsp NOVIDADES <i class="fas fa-chevron-down znav-arrow"></i></span>
+                    </div>
+
+                    <div class="znav-mega-panel" onclick="event.stopPropagation()">
+                        <div class="znav-mega-grid">
+                            <div class="znav-col-left znav-sidebar-container">
+
+                                <!--======================================-->
+
+                                <!-- ÁREA COM SCROLL APENAS NOS TABS -->
+                                <div class="znav-tabs-scroll-area">
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-1')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M2 2h20v2H2zm0 18h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zM7 11h10v2H7z" />
+                                                <path d="M11 17V7h2v10z" />
+                                            </g>
+                                        </svg>
+
+                                        <span>Últimas Atualizações</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-2')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M2 2h20v2H2zm0 18h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zm-4 0h2v8h-2zm-4 0h2v8h-2z" />
+                                                <path d="M14 3h2v7h-2z" />
+                                            </g>
+                                        </svg>
+
+                                        <span>Prévias</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-3')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M10 5h12v2H10zm0 4h8v2h-8zm0 4h12v2H10zm0 4h8v2h-8zM4 7v2h2V7zm4 4H2V5h6zm-6 2h6v2H2zm0 4h6v2H2zm0 0v-2h2v2zm4 0v-2h2v2z" />
+                                        </svg>
+
+                                        <span>Futuras Atualizações</span>
+                                    </button>
+                                </div>
+
+                                <!-- RODAPÉ FIXO INFERIOR (UI FIXA) -->
+                                <div class="znav-bottom-links">
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M11 5H3v2h8zM5 7H3v12h2zm14 12H3v2h16zm0-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                                <path d="M21 3h-8v2h8z" />
+                                            </g>
+                                        </svg>
+                                        Ir para Downloads
+                                    </a>
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M16 19H6v-2H4V5h16v2h-2v4h2v2h-2v4h-2zm6-8h-2V7h2z" />
+                                        </svg>
+                                        Resgatar código de presente
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!--======================================-->
+
+                            <div class="znav-col-main">
+
+                                <div id="inicio-1" class="znav-tab-content active">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-3">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/111/54bd34?text=Survival"
+                                                    alt="Survival" class="znav-item-img">
+                                                <h4>Survival Custom</h4>
+                                                <p>Explore o mundo, sobreviva e crie sua jornada com sistemas únicos de
+                                                    economia.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/222/54bd34?text=Terrenos"
+                                                    alt="Terrenos" class="znav-item-img">
+                                                <h4>Proteção de Terrenos</h4>
+                                                <p>Garanta a segurança das suas construções e jogue pacificamente com
+                                                    amigos.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/333/54bd34?text=Skills"
+                                                    alt="Skills" class="znav-item-img">
+                                                <h4>Habilidades (MCMMO)</h4>
+                                                <p>Evolua suas perícias em mineração, combate, escavação e muito mais.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-2" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-single">
+                                            <img src="https://via.placeholder.com/800x350/111/54bd34?text=PIXEL+LEGENDS+RPG"
+                                                class="znav-banner" alt="Banner" class="znav-item-img">
+                                            <h4>PIXEL LEGENDS RPG</h4>
+                                            <p>Escolha sua classe, forje armas lendárias e lidere seus aliados para
+                                                defender
+                                                o servidor das forças do mal nesta aventura épica.</p>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-3" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-2">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/111/54bd34?text=BedWars"
+                                                    alt="BedWars" class="znav-item-img">
+                                                <h4>BedWars</h4>
+                                                <p>Defenda sua cama, colete recursos e destrua as ilhas inimigas nesta
+                                                    batalha frenética.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/222/54bd34?text=SkyWars"
+                                                    alt="SkyWars" class="znav-item-img">
+                                                <h4>SkyWars</h4>
+                                                <p>Caia em uma ilha isolada e lute até que apenas um jogador reste vivo.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-4" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=FESTIVAL+DE+INVERNO"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>FESTIVAL DE INVERNO</h4>
+                                            </div>
+                                            <div class="znav-grid-2 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/222/54bd34?text=CraftJam"
+                                                        alt="CraftJam" class="znav-item-img">
+                                                    <h4>CraftJam Build</h4>
+                                                    <p>Competição de construção.</p>
+                                                </div>
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/333/54bd34?text=Torneio+PVP"
+                                                        alt="PvP" class="znav-item-img">
+                                                    <h4>Torneio PvP</h4>
+                                                    <p>1v1 na arena especial de gelo.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-5" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=MASMORRAS+OBSCURAS"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>DUNGEONS CO-OP</h4>
+                                            </div>
+                                            <div class="znav-grid-1 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="assets/images/geral/banner-fundo.gif" alt="Boss">
+                                                    <h4>Boss: Dragão Ancião</h4>
+                                                    <p>Reúna até 4 amigos para enfrentar o chefe mais difícil do
+                                                        servidor.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+
+
+
+
+                <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+
+
+                <li class="znav-mega-btn" onclick="toggleMegaMenu(event)">
+                    <div class="teste1">
+                        <span class="znav-item"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M4 6h12v2H4zM2 6h2v10H2zm2 8h12v2H4zM20 2h2v18h-2zm-2 16h2v2h-2zm-2-2h2v2h-2zm0-12h2v2h-2zm2-2h2v2h-2zM8 8h2v6H8zm-2 8h2v4H6zm0 4h6v2H6zm4-4h2v4h-2z" />
+                            </svg>
+
+                            &nbsp OFICIAL <i class="fas fa-chevron-down znav-arrow"></i></span>
+                    </div>
+
+                    <div class="znav-mega-panel" onclick="event.stopPropagation()">
+                        <div class="znav-mega-grid">
+                            <div class="znav-col-left znav-sidebar-container">
+
+                                <!--======================================-->
+
+                                <!-- ÁREA COM SCROLL APENAS NOS TABS -->
+                                <div class="znav-tabs-scroll-area">
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-1')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 4h10v2H2zm0 14h20v2H2zM20 6h2v12h-2zM2 6h2v12H2zm8 0h10v2H10z" />
+                                        </svg>
+
+                                        <span>Arquivos</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-2')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path d="M9 8h6v2H9zm0 6h8v2H9zm-2 2V8h2v8z" />
+                                                <path
+                                                    d="M13 14V8h2v6zm4-10h2v12h-2zM3 4h14v2H3zm0 2h2v12H3zm0 12h16v2H3z" />
+                                            </g>
+                                        </svg>
+
+                                        <span>Canal Oficial</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-3')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M2 2h20v2H2zm0 18h12v2H2zM2 4h2v16H2zm18 0h2v10h-2zM6 18h2v2H6zm0-2h8v2H6zm2-4h8v2H8zm0-4h2v4H8zm0-2h8v2H8zm6 2h2v4h-2zm4 8h2v6h-2z" />
+                                                <path d="M16 18h6v2h-6z" />
+                                            </g>
+                                        </svg>
+
+                                        <span>Canais Parceiros</span>
+                                    </button>
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-4')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M18 5h4v8h-4v4h-5v2h2v2H9v-2h2v-2H6v-4H2V5h4V3h12zM8 15h8V5H8zm-4-4h2V7H4zm14 0h2V7h-2z" />
+                                        </svg>
+
+                                        <span>CraftJam</span>
+                                    </button>
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-5')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M3 4h18v2H3zm0 16h18v2H3zm0-10h2v10H3zm0-4h2v2H3zm16 0h2v2h-2zm0 4h2v10h-2zM3 8h18v2H3zm12-6h2v2h-2zM7 2h2v2H7zm0 10h10v2H7zm0 4h10v2H7z" />
+                                        </svg>
+
+                                        <span>Eventos</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-6')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M3 3h2v12H3zm16 0h2v12h-2zm-8 0h2v2h-2zM9 5h2v2H9zM5 5h2v2H5z" />
+                                                <path
+                                                    d="M3 3h2v2H3zm4 4h2v2H7zm6-2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zM3 15h18v2H3zm0 4h18v2H3z" />
+                                            </g>
+                                        </svg>
+
+                                        <span>Minecraft Teams Ultimate</span>
+                                    </button>
+                                </div>
+
+                                <!-- RODAPÉ FIXO INFERIOR (UI FIXA) -->
+                                <div class="znav-bottom-links">
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M11 5H3v2h8zM5 7H3v12h2zm14 12H3v2h16zm0-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                                <path d="M21 3h-8v2h8z" />
+                                            </g>
+                                        </svg>
+                                        Ir para Downloads
+                                    </a>
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                        </svg>
+                                        Resgatar código de presente
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!--======================================-->
+
+                            <div class="znav-col-main">
+
+                                <div id="inicio-1" class="znav-tab-content active">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-3">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/111/54bd34?text=Survival"
+                                                    alt="Survival" class="znav-item-img">
+                                                <h4>Survival Custom</h4>
+                                                <p>Explore o mundo, sobreviva e crie sua jornada com sistemas únicos de
+                                                    economia.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/222/54bd34?text=Terrenos"
+                                                    alt="Terrenos" class="znav-item-img">
+                                                <h4>Proteção de Terrenos</h4>
+                                                <p>Garanta a segurança das suas construções e jogue pacificamente com
+                                                    amigos.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/333/54bd34?text=Skills"
+                                                    alt="Skills" class="znav-item-img">
+                                                <h4>Habilidades (MCMMO)</h4>
+                                                <p>Evolua suas perícias em mineração, combate, escavação e muito mais.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-2" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-single">
+                                            <img src="https://via.placeholder.com/800x350/111/54bd34?text=PIXEL+LEGENDS+RPG"
+                                                class="znav-banner" alt="Banner" class="znav-item-img">
+                                            <h4>PIXEL LEGENDS RPG</h4>
+                                            <p>Escolha sua classe, forje armas lendárias e lidere seus aliados para
+                                                defender
+                                                o servidor das forças do mal nesta aventura épica.</p>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-3" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-2">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/111/54bd34?text=BedWars"
+                                                    alt="BedWars" class="znav-item-img">
+                                                <h4>BedWars</h4>
+                                                <p>Defenda sua cama, colete recursos e destrua as ilhas inimigas nesta
+                                                    batalha frenética.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/222/54bd34?text=SkyWars"
+                                                    alt="SkyWars" class="znav-item-img">
+                                                <h4>SkyWars</h4>
+                                                <p>Caia em uma ilha isolada e lute até que apenas um jogador reste vivo.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-4" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=FESTIVAL+DE+INVERNO"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>FESTIVAL DE INVERNO</h4>
+                                            </div>
+                                            <div class="znav-grid-2 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/222/54bd34?text=CraftJam"
+                                                        alt="CraftJam" class="znav-item-img">
+                                                    <h4>CraftJam Build</h4>
+                                                    <p>Competição de construção.</p>
+                                                </div>
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/333/54bd34?text=Torneio+PVP"
+                                                        alt="PvP" class="znav-item-img">
+                                                    <h4>Torneio PvP</h4>
+                                                    <p>1v1 na arena especial de gelo.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-5" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=MASMORRAS+OBSCURAS"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>DUNGEONS CO-OP</h4>
+                                            </div>
+                                            <div class="znav-grid-1 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="assets/images/geral/banner-fundo.gif" alt="Boss">
+                                                    <h4>Boss: Dragão Ancião</h4>
+                                                    <p>Reúna até 4 amigos para enfrentar o chefe mais difícil do
+                                                        servidor.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+
+
+
+
+                <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+                <li class="znav-mega-btn" onclick="toggleMegaMenu(event)">
+                    <div class="teste1">
+                        <span class="znav-item"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <g fill="currentColor">
+                                    <path d="M6 2h14v2H6zm0 18h14v2H6zM20 4h2v16h-2zM4 4h2v16H4z" />
+                                    <path d="M2 7h6v2H2zm0 4h6v2H2zm0 4h6v2H2zM16 4h2v16h-2z" />
+                                </g>
+                            </svg>
+
+
+                            &nbsp RECURSOS <i class="fas fa-chevron-down znav-arrow"></i></span>
+                    </div>
+
+                    <div class="znav-mega-panel" onclick="event.stopPropagation()">
+                        <div class="znav-mega-grid">
+                            <div class="znav-col-left znav-sidebar-container">
+
+                                <!--======================================-->
+
+                                <!-- ÁREA COM SCROLL APENAS NOS TABS -->
+                                <div class="znav-tabs-scroll-area">
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-1')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M1 2h22v2H1zm0 5h22v2H1zm0-3h2v3H1zm20 0h2v3h-2zm-2 5h2v11h-2zM3 9h2v11H3zm0 11h18v2H3zm6-9h6v2H9z" />
+                                        </svg>
+
+                                        <span>Recursos Gerais</span>
+                                    </button>
+                                </div>
+
+                                <!-- RODAPÉ FIXO INFERIOR (UI FIXA) -->
+                                <div class="znav-bottom-links">
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M11 5H3v2h8zM5 7H3v12h2zm14 12H3v2h16zm0-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                                <path d="M21 3h-8v2h8z" />
+                                            </g>
+                                        </svg>
+                                        Ir para Downloads
+                                    </a>
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 2h20v2H2zm0 14h16v2H2zm4-6h6v2H6zm0-4h12v2H6zM2 4h2v12H2zm18 0h2v18h-2zm-2 14h2v2h-2z" />
+                                        </svg>
+                                        Resgatar código de presente
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!--======================================-->
+
+                            <div class="znav-col-main">
+
+                                <div id="inicio-1" class="znav-tab-content active">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-3">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/111/54bd34?text=Survival"
+                                                    alt="Survival" class="znav-item-img">
+                                                <h4>Survival Custom</h4>
+                                                <p>Explore o mundo, sobreviva e crie sua jornada com sistemas únicos de
+                                                    economia.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/222/54bd34?text=Terrenos"
+                                                    alt="Terrenos" class="znav-item-img">
+                                                <h4>Proteção de Terrenos</h4>
+                                                <p>Garanta a segurança das suas construções e jogue pacificamente com
+                                                    amigos.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/333/54bd34?text=Skills"
+                                                    alt="Skills" class="znav-item-img">
+                                                <h4>Habilidades (MCMMO)</h4>
+                                                <p>Evolua suas perícias em mineração, combate, escavação e muito mais.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-2" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-single">
+                                            <img src="https://via.placeholder.com/800x350/111/54bd34?text=PIXEL+LEGENDS+RPG"
+                                                class="znav-banner" alt="Banner" class="znav-item-img">
+                                            <h4>PIXEL LEGENDS RPG</h4>
+                                            <p>Escolha sua classe, forje armas lendárias e lidere seus aliados para
+                                                defender
+                                                o servidor das forças do mal nesta aventura épica.</p>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-3" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-2">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/111/54bd34?text=BedWars"
+                                                    alt="BedWars" class="znav-item-img">
+                                                <h4>BedWars</h4>
+                                                <p>Defenda sua cama, colete recursos e destrua as ilhas inimigas nesta
+                                                    batalha frenética.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/222/54bd34?text=SkyWars"
+                                                    alt="SkyWars" class="znav-item-img">
+                                                <h4>SkyWars</h4>
+                                                <p>Caia em uma ilha isolada e lute até que apenas um jogador reste vivo.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-4" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=FESTIVAL+DE+INVERNO"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>FESTIVAL DE INVERNO</h4>
+                                            </div>
+                                            <div class="znav-grid-2 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/222/54bd34?text=CraftJam"
+                                                        alt="CraftJam" class="znav-item-img">
+                                                    <h4>CraftJam Build</h4>
+                                                    <p>Competição de construção.</p>
+                                                </div>
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/333/54bd34?text=Torneio+PVP"
+                                                        alt="PvP" class="znav-item-img">
+                                                    <h4>Torneio PvP</h4>
+                                                    <p>1v1 na arena especial de gelo.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-5" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=MASMORRAS+OBSCURAS"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>DUNGEONS CO-OP</h4>
+                                            </div>
+                                            <div class="znav-grid-1 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="assets/images/geral/banner-fundo.gif" alt="Boss">
+                                                    <h4>Boss: Dragão Ancião</h4>
+                                                    <p>Reúna até 4 amigos para enfrentar o chefe mais difícil do
+                                                        servidor.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+
+
+
+
+                <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+
+
+                <li class="znav-mega-btn" onclick="toggleMegaMenu(event)">
+                    <div class="teste1">
+                        <span class="znav-item"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="currentColor"
+                                    d="M19 22H5v-2h14zM7 13h10V4h2v9h2v7h-2v-5H5v5H3v-7h2V4h2zm4-2H9V6h2zm4 0h-2V6h2zm2-7H7V2h10z" />
+                            </svg>
+
+
+                            &nbsp SUPORTE <i class="fas fa-chevron-down znav-arrow"></i></span>
+                    </div>
+
+                    <div class="znav-mega-panel" onclick="event.stopPropagation()">
+                        <div class="znav-mega-grid">
+                            <div class="znav-col-left znav-sidebar-container">
+
+                                <!--======================================-->
+
+                                <!-- ÁREA COM SCROLL APENAS NOS TABS -->
+                                <div class="znav-tabs-scroll-area">
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-1')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 2h20v2H2zm2 6h16v2H4zM2 20h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zM5 5h2v2H5zm3 0h2v2H8z" />
+                                        </svg>
+                                        <span>Central de Ajuda</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-2')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M3 2h10v2H3zm12 0h6v2h-6zM3 10h10v2H3zm12 0h6v2h-6zm-4-6h2v6h-2zm8 0h2v6h-2zM3 4h2v6H3zM0 14h2v8H0zm14 0h2v8h-2zm8 0h2v8h-2zM2 14h12v2H2zm16 0h4v2h-4z" />
+                                        </svg>
+                                        <span>Abra seu Ticket</span>
+                                    </button>
+
+                                    <!--======================================-->
+
+                                    <button class="znav-tab" onclick="switchZnavTab(event, 'inicio-3')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 2h20v2H2zm0 18h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zM7 12h2v2H7zm2 2h2v2H9zm2-2h2v2h-2zm2-2h2v2h-2zm2-2h2v2h-2z" />
+                                        </svg>
+                                        <span>Solicitar Parceria (Nosso Discord)</span>
+                                    </button>
+                                </div>
+
+                                <!-- RODAPÉ FIXO INFERIOR (UI FIXA) -->
+                                <div class="znav-bottom-links">
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <g fill="currentColor">
+                                                <path
+                                                    d="M11 5H3v2h8zM5 7H3v12h2zm14 12H3v2h16zm0-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                                <path d="M21 3h-8v2h8z" />
+                                            </g>
+                                        </svg>
+                                        Ir para Downloads
+                                    </a>
+                                    <a class="znav-bottom-link" href="#" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em"
+                                            viewBox="0 0 24 24">
+                                            <path d="M0 0h24v24H0z" fill="none" />
+                                            <path fill="currentColor"
+                                                d="M2 4h2v16H2zm2 16h16v2H4zM20 4h2v16h-2zM4 2h16v2H4zm0 12h4v2H4zm4 2h8v2H8zm8-2h4v2h-4z" />
+                                        </svg>
+                                        Resgatar código de presente
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!--======================================-->
+
+                            <div class="znav-col-main">
+
+                                <div id="inicio-1" class="znav-tab-content active">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-3">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/111/54bd34?text=Survival"
+                                                    alt="Survival" class="znav-item-img">
+                                                <h4>Survival Custom</h4>
+                                                <p>Explore o mundo, sobreviva e crie sua jornada com sistemas únicos de
+                                                    economia.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/222/54bd34?text=Terrenos"
+                                                    alt="Terrenos" class="znav-item-img">
+                                                <h4>Proteção de Terrenos</h4>
+                                                <p>Garanta a segurança das suas construções e jogue pacificamente com
+                                                    amigos.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x225/333/54bd34?text=Skills"
+                                                    alt="Skills" class="znav-item-img">
+                                                <h4>Habilidades (MCMMO)</h4>
+                                                <p>Evolua suas perícias em mineração, combate, escavação e muito mais.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-2" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-single">
+                                            <img src="https://via.placeholder.com/800x350/111/54bd34?text=PIXEL+LEGENDS+RPG"
+                                                class="znav-banner" alt="Banner" class="znav-item-img">
+                                            <h4>PIXEL LEGENDS RPG</h4>
+                                            <p>Escolha sua classe, forje armas lendárias e lidere seus aliados para
+                                                defender
+                                                o servidor das forças do mal nesta aventura épica.</p>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-3" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-grid-2">
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/111/54bd34?text=BedWars"
+                                                    alt="BedWars" class="znav-item-img">
+                                                <h4>BedWars</h4>
+                                                <p>Defenda sua cama, colete recursos e destrua as ilhas inimigas nesta
+                                                    batalha frenética.</p>
+                                            </div>
+                                            <div class="znav-card">
+                                                <img src="https://via.placeholder.com/400x250/222/54bd34?text=SkyWars"
+                                                    alt="SkyWars" class="znav-item-img">
+                                                <h4>SkyWars</h4>
+                                                <p>Caia em uma ilha isolada e lute até que apenas um jogador reste vivo.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-4" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=FESTIVAL+DE+INVERNO"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>FESTIVAL DE INVERNO</h4>
+                                            </div>
+                                            <div class="znav-grid-2 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/222/54bd34?text=CraftJam"
+                                                        alt="CraftJam" class="znav-item-img">
+                                                    <h4>CraftJam Build</h4>
+                                                    <p>Competição de construção.</p>
+                                                </div>
+                                                <div class="znav-card">
+                                                    <img src="https://via.placeholder.com/400x200/333/54bd34?text=Torneio+PVP"
+                                                        alt="PvP" class="znav-item-img">
+                                                    <h4>Torneio PvP</h4>
+                                                    <p>1v1 na arena especial de gelo.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!--======================================-->
+
+                                <div id="inicio-5" class="znav-tab-content">
+                                    <div class="znav-col-center">
+                                        <div class="znav-template-mixed">
+                                            <div class="znav-mixed-top">
+                                                <img src="https://via.placeholder.com/800x200/111/54bd34?text=MASMORRAS+OBSCURAS"
+                                                    class="znav-banner" alt="Banner">
+                                                <h4>DUNGEONS CO-OP</h4>
+                                            </div>
+                                            <div class="znav-grid-1 znav-mixed-bottom">
+                                                <div class="znav-card">
+                                                    <img src="assets/images/geral/banner-fundo.gif" alt="Boss">
+                                                    <h4>Boss: Dragão Ancião</h4>
+                                                    <p>Reúna até 4 amigos para enfrentar o chefe mais difícil do
+                                                        servidor.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="znav-col-right">
+                                        <div class="edu-links-sidebar">
+                                            <a href="#" class="special-link"><i class="fas fa-external-link-alt"></i>
+                                                &nbsp Baixe a demonstração</a>
+
+                                            <button href="https://matheuzera.github.io/ZerasCraft/"
+                                                class="znav-tab-page"><svg xmlns="http://www.w3.org/2000/svg"
+                                                    width="2em" height="2em" viewBox="0 0 24 24">
+                                                    <path d="M0 0h24v24H0z" fill="none" />
+                                                    <path fill="currentColor"
+                                                        d="M3 4h6v2H3zm18 0h-6v2h6zM3 20h6v-2H3zm18 0h-6v-2h6zM3 6h2v12H3zm18 0h-2v12h2zm-10 5h2v2h-2zm-4 0h2v2H7zm8 0h2v2h-2z" />
+                                                </svg> Página Inicial
+                                            </button>
+                                        </div>
+                                        <ul class="znav-link-list-small">
+                                            <li>
+                                                <a class="znav-small-link" href="#">
+                                                    <i class="fa-solid fa-ellipsis"></i>
+                                                    Página Inicial
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Regras do Survival
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="znav-small-link" href="#" target="_blank">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                                    Comandos Básicos
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+
+
+
+
+            <!-- =================================== DIVISÃO DE SEÇÃO ===================================-->
+
+
+
+
+
+            <div class="znav-actions">
+
+                <a href="https://discord.gg/GYGVBqGEwP" class="znav-btn-outline"><svg xmlns="http://www.w3.org/2000/svg"
+                        width="2em" height="2em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <path fill="currentColor"
+                            d="M9 5h6V3h4v2h2v2h2v10h-2v2h-2v2h-4v-2h-2v-2h4v-2H7v2h4v2H9v2H5v-2H3v-2H1V7h2V5h2V3h4zm4 8h3v-3h-3zm-5 0h3v-3H8z" />
+                    </svg>
+
+                    &nbsp
+                    DISCORD <i class="fas fa-chevron-right"></i>
+                </a>
+
+                <!--======================================-->
+
+                <div class="znav-icon-wrapper" onclick="openSearch()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <path fill="currentColor"
+                            d="M22 22h-2v-2h2zm-2-2h-2v-2h2zm-6-2H6v-2h8zm4 0h-2v-2h2zM6 16H4v-2h2zm10 0h-2v-2h2zM4 14H2V6h2zm14 0h-2V6h2zM6 6H4V4h2zm10 0h-2V4h2zm-2-2H6V2h8z" />
+                    </svg>
+
+                </div>
+
+                <!--======================================-->
+
+                <div class="znav-mega-btn drop-conta" onclick="toggleMegaMenu(event)">
+                    <div class="znav-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <g fill="currentColor">
+                                <path
+                                    d="M11 5H5v2h6zM5 7H3v12h2zm12 12H5v2h12zm2-6h-2v6h2zm-8 0H9v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v2h2zm2-2h-2v8h2z" />
+                                <path d="M21 3h-8v2h8z" />
+                            </g>
+                        </svg>
+
+                        EXTERNOS <i class="fas fa-chevron-down znav-arrow-small"></i>
+                    </div>
+                    <ul class="znav-simple-drop right-align" onclick="event.stopPropagation()">
+                        <li><a class="znav-links" href="https://aternos.org/ " style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <g fill="currentColor">
+                                        <path
+                                            d="M6 7h4v2H6zm0 8h4v2H6zM2 5h2v14H2zm18 0h2v14h-2zM2 19h20v2H2zM2 3h20v2H2z" />
+                                        <path d="M2 11h20v2H2z" />
+                                    </g>
+                                </svg>
+                                Aternos</a></li>
+                        <li><a class="znav-links" href="https://www.chunker.app/ " style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path fill="currentColor"
+                                        d="M18 4h2v2h2v12h-2v2h-2v2H6v-2H4v-2H2V6h2V4h2V2h12zm-4 2h-2v2h-2v2H8v9h2v-1h2v-2h2v-2h2V5h-2zm-1 7h-2v-2h2z" />
+                                </svg>
+
+                                Chunker Convert</a></li>
+                        <li><a class="znav-links" href="https://mcpedl.com/ " style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path fill="currentColor"
+                                        d="M2 2h20v2H2zm0 18h20v2H2zM2 4h2v16H2zm18 0h2v16h-2zm-9 12h2v2h-2zm0-10h2v6h-2zm-2 8h6v2H9zm-2-2h10v2H7z" />
+                                </svg>
+
+                                MCPEDL</a></li>
+                        <li><a class="znav-links" href="https://www.planetminecraft.com/ " style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <g fill="currentColor">
+                                        <path
+                                            d="M14 4h4v2h-4zm-4-2h4v2h-4zM6 8h4v2H6zm0 10h4v2H6zm4-8h4v2h-4zm0 10h4v2h-4zm4-12h4v2h-4zm0 10h4v2h-4zM6 4h4v2H6zM2 6h4v2H2zm0 10h4v2H2zM18 6h4v2h-4zm0 10h4v2h-4z" />
+                                        <path d="M2 6h2v12H2zm18 0h2v12h-2zm-8 6h2v8h-2z" />
+                                    </g>
+                                </svg>
+                                Planet Minecraft</a></li>
+                        <li><a class="znav-links" href="https://minecraft.novaskin.me/" style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path fill="currentColor"
+                                        d="M7 2h10v2H7zm0 8h10v2H7zm8-6h2v6h-2zM7 4h2v6H7zM4 14h2v8H4zm14 0h2v8h-2zM6 14h12v2H6z" />
+                                </svg>
+
+                                Nova Skin</a></li>
+                        <li><a class="znav-links" href="https://www.9minecraft.net/ " style="color: #ffffff;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <g fill="currentColor">
+                                        <path
+                                            d="M2 11h20v2H2zm0 2h2v8H2zm0 8h20v2H2zm18-8h2v8h-2zM9 15h6v2H9zM4 8h2v3H4zm0-2h10v2H4zm8 2h2v3h-2zM8 2h2v4H8zm10 1h2v8h-2z" />
+                                        <path d="M8 2h12v2H8z" />
+                                    </g>
+                                </svg>
+
+                                9Minecraft</a></li>
+                        <li><a class="znav-links" href="https://pt.minecraft.wiki/" style="color: #797979;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <g fill="currentColor">
+                                        <path d="M0 3h13v2H0zm0 16h11v2H0z" />
+                                        <path
+                                            d="M11 3h13v2H11zm2 16h11v2H13zM11 5h2v18h-2zM0 5h2v14H0zm22 0h2v14h-2zm-7 2h5v2h-5zm0 4h5v2h-5zm0 4h2v2h-2z" />
+                                    </g>
+                                </svg>
+                                Minecraft Wiki</a></li>
+                        <li><a class="znav-links" href="https://www.minecraft.net/" style="color: #797979;"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path fill="currentColor"
+                                        d="M4 2h16v2H4zm0 2h2v18H4zm14 0h2v18h-2zm-2 16h2v2h-2zm-2-2h2v2h-2zm-8 2h2v2H6zm2-2h2v2H8zm2-2h4v2h-4z" />
+                                </svg>
+
+                                Minecraft.net
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+</body>
