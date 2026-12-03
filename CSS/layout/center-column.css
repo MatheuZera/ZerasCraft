@@ -1,0 +1,519 @@
+/* ==========================================
+           CONTAINER PRINCIPAL E CABEÇALHO
+           ========================================== */
+/* Padrão Desktop: Mantém o layout original em colunas */
+.main-container {
+    display: flex;
+    flex-direction: column;
+}
+
+header.wiki-header {
+    /* Remova a linha 'background: url(...)', mantendo apenas as propriedades de layout */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 250px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.header-left-group,
+.header-right-group {
+    display: flex;
+    align-items: flex-end;
+    gap: 0px;
+}
+
+.top-account-pill {
+    background-color: rgba(24, 26, 28, 0.94);
+    border: 1px solid #000000;
+    border-top: none;
+    color: #e2e5e9;
+    padding: 6px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.top-account-pill a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.top-account-pill a:hover {
+    color: #79b8ff;
+    text-decoration: underline;
+}
+
+/* Barra de Navegação Juntinha (Esquerda | Centro Teste 1 & 2 | Direita + Pesquisa) */
+.header-nav-bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.nav-group {
+    display: flex;
+    align-items: flex-end;
+    gap: 0px;
+    /* Botões juntinhos sem espaçamento entre eles */
+}
+
+.nav-group-left {
+    justify-content: flex-start;
+}
+
+.nav-group-center {
+    justify-content: center;
+}
+
+.nav-group-right {
+    justify-content: flex-end;
+}
+
+/* Botões das abas superiores estilo bloco com topo de grama/cinza */
+.wiki-header-btn {
+    background-color: #d8dde4;
+    border: 1px solid #54595d;
+    border-left: none;
+    border-bottom: none;
+    border-top: 1px solid #54595d;
+    color: #202122;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 36px;
+    white-space: nowrap;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+    transition: background-color 0.1s ease, height 0.1s ease;
+}
+
+.nav-group .wiki-header-btn:first-child {
+    border-left: 1px solid #54595d;
+}
+
+.wiki-header-btn:hover {
+    background-color: #eef1f5;
+}
+
+.wiki-header-btn:not(.active) {
+    background-color: #cfd5dd;
+    color: #3a3f45;
+    opacity: 0.94;
+}
+
+.wiki-header-btn.active {
+    background-color: #ffffff;
+    color: #0f172a;
+    height: 41px;
+    border-top: 1px solid #54595d;
+    border-bottom: 1px solid #ffffff;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.16), inset 0 2px 0 rgba(255, 255, 255, 0.95);
+    z-index: 4;
+}
+
+/* ==========================================================
+           BARRA DE PESQUISA (BUSCA POR TAGS HTML + STRING GLOBAL)
+           ========================================================== */
+.header-search-wrapper {
+    position: relative;
+    margin-left: 8px;
+    z-index: 600;
+}
+
+.header-search-box {
+    background: #ffffff;
+    border: 1px solid #54595d;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    height: 36px;
+    width: 280px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.header-search-box:focus-within {
+    outline: 3px solid #ffffff;
+    outline-offset: -1px;
+    box-shadow: 0 0 0 2px #ffffff, inset 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.header-search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    font-family: inherit;
+    width: 100%;
+    color: #202122;
+}
+
+.search-clear-btn {
+    background: none;
+    border: none;
+    color: #72777d;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    padding: 0 6px;
+    display: none;
+}
+
+.header-search-box svg {
+    width: 17px;
+    height: 17px;
+    fill: #54595d;
+    flex-shrink: 0;
+}
+
+/* Animação de pulso ao navegar até um elemento pesquisado */
+@keyframes searchPulseHighlight {
+    0% {
+        outline: 3px solid #3c8527;
+        box-shadow: 0 0 0 6px rgba(60, 133, 39, 0.35);
+        background-color: rgba(255, 243, 168, 0.45);
+    }
+
+    70% {
+        outline: 3px solid #3c8527;
+        box-shadow: 0 0 0 10px rgba(60, 133, 39, 0);
+    }
+
+    100% {
+        outline: 3px solid transparent;
+        box-shadow: none;
+    }
+}
+
+.search-highlight-pulse {
+    animation: searchPulseHighlight 2s ease-out forwards;
+}
+
+/* Garante que o dropdown não fique cortado no cabeçalho */
+header.wiki-header,
+.header-nav-bar,
+.nav-group-right {
+    overflow: visible !important;
+}
+
+.wiki-search-suggestions {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 410px;
+    max-width: 94vw;
+    background: #ffffff;
+    border: 1px solid #a2a9b1;
+    border-bottom: 4px solid #72777d;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    max-height: 450px;
+    overflow-y: auto;
+    display: none;
+    z-index: 9999;
+}
+
+.wiki-search-suggestions.open {
+    display: block;
+}
+
+.wiki-sug-header {
+    background: #eaecf0;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 800;
+    color: #54595d;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #c8cbd1;
+    display: flex;
+    justify-content: space-between;
+}
+
+.wiki-sug-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #eaecf0;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.1s;
+}
+
+.wiki-sug-item:hover {
+    background-color: #eaf3ff;
+}
+
+.wiki-sug-thumb {
+    width: 36px;
+    height: 36px;
+    background: #eaecf0;
+    border: 1px solid #c8cbd1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.wiki-sug-thumb img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.wiki-sug-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.wiki-sug-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #202122;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wiki-sug-title mark {
+    background: #fff3a8;
+    color: #000000;
+    padding: 0 2px;
+}
+
+.wiki-sug-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.wiki-sug-tag-pill {
+    background: #dce8f8;
+    color: #0645ad;
+    font-family: monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 5px;
+    border: 1px solid #b5cce8;
+}
+
+.wiki-sug-sub {
+    font-size: 11px;
+    color: #54595d;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wiki-sug-footer {
+    background: #f8f9fa;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #202122;
+    border-top: 1px solid #c8cbd1;
+    cursor: pointer;
+}
+
+.wiki-sug-footer:hover {
+    background: #eaecf0;
+}
+
+/* ==========================================================
+           ÁREA BRANCA DA WIKI + GRID DE CONTEÚDO E COLUNA DIREITA
+           ========================================================== */
+.wiki-page-body {
+    background-color: var(--bg-content);
+    padding: 10px 20px 28px 20px;
+    border-bottom: 1px solid var(--border-color);
+    flex: 1;
+}
+
+.top-sub-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    font-size: 12.5px;
+}
+
+.top-sub-header a {
+    color: var(--link-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.lang-dropdown-btn {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-bottom: 3px solid #a2a9b1;
+    padding: 4px 10px;
+    font-size: 12px;
+    color: var(--link-blue);
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ==========================================================
+           ABAS DE FRANQUIA 3D GRANDES QUE AFUNDAM
+           ========================================================== */
+.franchise-nav {
+    display: flex;
+    align-items: flex-end;
+    gap: 0;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #8c939b;
+}
+
+.franchise-tab {
+    flex: 1;
+    background-color: #eeeeee;
+    border: 2px solid #888888;
+    border-left: none;
+    border-bottom: 6px solid #bcbcbc;
+    padding: 13px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    text-decoration: none;
+    color: #1e1e1e;
+    font-weight: 800;
+    font-size: 14.5px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.9), inset -1px 0 0 rgba(255, 255, 255, 0.4);
+    transition: transform 0.06s ease, border-bottom-width 0.06s ease, background-color 0.1s ease;
+}
+
+.franchise-tab:first-child {
+    border-left: 2px solid #888888;
+}
+
+.franchise-tab img {
+    width: 24px;
+    height: 24px;
+}
+
+.franchise-tab:hover {
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+}
+
+.franchise-tab {
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.92), inset 0 -2px 0 rgba(0, 0, 0, 0.14), 0 4px 7px rgba(0, 0, 0, 0.2);
+    transition: transform 0.07s cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-bottom-width 0.07s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.07s cubic-bezier(0.2, 0.8, 0.2, 1),
+        background-color 0.12s ease;
+}
+
+.franchise-tab:hover {
+    transform: translateY(-1px);
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.45), inset 0 -2px 0 rgba(0, 0, 0, 0.25), 0 6px 11px rgba(0, 0, 0, 0.28);
+}
+
+.franchise-tab:active {
+    transform: translateY(4px);
+    border-bottom-width: 2px;
+    box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.42), 0 1px 1px rgba(0, 0, 0, 0.15);
+}
+
+.franchise-tab[data-tab="minecraft"]:hover,
+.franchise-tab[data-tab="minecraft"].active {
+    background-color: #3c8527;
+    border-color: #1d4d13;
+    border-bottom-color: #2a641c;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.franchise-tab[data-tab="masmorras"]:hover,
+.franchise-tab[data-tab="masmorras"].active {
+    background-color: #1c9eb8;
+    border-color: #0b4f5c;
+    border-bottom-color: #13768a;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.franchise-tab[data-tab="filme"]:hover,
+.franchise-tab[data-tab="filme"].active {
+    background-color: #d96b27;
+    border-color: #6e310c;
+    border-bottom-color: #a64d16;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.franchise-tab[data-tab="lendas"]:hover,
+.franchise-tab[data-tab="lendas"].active {
+    background-color: #2667c9;
+    border-color: #102f61;
+    border-bottom-color: #1b4b94;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.franchise-tab[data-tab="modo-historia"]:hover,
+.franchise-tab[data-tab="modo-historia"].active {
+    background-color: #c93232;
+    border-color: #611212;
+    border-bottom-color: #962020;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+.franchise-tab[data-tab="terra"]:hover,
+.franchise-tab[data-tab="terra"].active {
+    background-color: #288bd1;
+    border-color: #114366;
+    border-bottom-color: #1d699e;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+}
+
+/* ==========================================================
+           GRID CENTRAL: COLUNA PRINCIPAL + COLUNA DIREITA COM SCROLL ÚNICO
+           ========================================================== */
+.content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 550px;
+    gap: 22px;
+    align-items: start;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    max-width: 100%;
+}

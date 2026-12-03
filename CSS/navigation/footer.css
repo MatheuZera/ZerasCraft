@@ -1,0 +1,288 @@
+/* ==========================================================
+   RODAPÉ ZERA'S CRAFT (LAYOUT AMPLO + ESTÉTICA DA WEBSITE)
+   ========================================================== */
+footer.wiki-root-footer {
+    background-color: var(--sidebar-bg, #1b1d1f);
+    background-image:
+        linear-gradient(rgba(20, 22, 24, 0.92), rgba(14, 15, 17, 0.96)),
+        repeating-linear-gradient(0deg, transparent, transparent 15px, rgba(255, 255, 255, 0.03) 15px, rgba(255, 255, 255, 0.03) 16px),
+        repeating-linear-gradient(90deg, transparent, transparent 15px, rgba(255, 255, 255, 0.03) 15px, rgba(255, 255, 255, 0.03) 16px);
+    color: #e6ebf0;
+    font-size: 14.5px;
+    border-top: 6px solid var(--mc-green, #3c8527);
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Faixa Superior da Marca */
+.zc-footer-top-strip {
+    background-color: var(--sidebar-box, #26292c);
+    border-bottom: 3px solid #0d0e10;
+    padding: 20px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.zc-footer-brand-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.zc-footer-brand-icon {
+    width: 42px;
+    height: 42px;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.65));
+    flex-shrink: 0;
+}
+
+.zc-footer-brand-title {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    text-shadow: 0 2px 0 #000000;
+}
+
+.zc-footer-brand-sub {
+    color: #b8c0c8;
+    font-size: 13.5px;
+    margin-top: 2px;
+}
+
+.zc-footer-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Grid Principal de 4 Colunas */
+.zc-footer-main {
+    padding: 42px 32px 36px 32px;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1.1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.zc-footer-col-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Card 3D interno para blocos de destaque (Feedbacks & Comunidade) */
+.zc-footer-card-3d {
+    background-color: var(--sidebar-box, #26292c);
+    border: 1px solid #000000;
+    border-bottom: 4px solid #0d0e10;
+    padding: 18px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.zc-footer-block h5 {
+    color: #ffffff;
+    font-size: 15.5px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 14px;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #2f343a;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.zc-footer-block h5 img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.zc-footer-block p {
+    color: #d4dce4;
+    font-size: 14.5px;
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.zc-footer-full-btn {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 14px;
+}
+
+.zc-footer-sub-tagline {
+    margin-top: 14px;
+    color: var(--gold, #f8cb47);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    text-align: center;
+}
+
+/* Lista de Links com Seta Pixelada */
+.zc-footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.zc-footer-links a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    color: #d4dce4;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 2px 0;
+    transition: color 0.12s ease, padding-left 0.14s ease;
+}
+
+.zc-footer-links a::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    color: var(--verde-mc, #55ad4b);
+    font-size: 10px;
+    transform: translateX(-5px);
+    transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.zc-footer-links a:hover,
+.zc-footer-links a.active-link {
+    color: #ffffff;
+    font-weight: 800;
+    padding-left: 16px;
+}
+
+.zc-footer-links a:hover::before,
+.zc-footer-links a.active-link::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Caixa Status Discord */
+.zc-footer-discord-pill {
+    background-color: #16181b;
+    border: 1px solid #000000;
+    border-left: 5px solid var(--verde-mc, #55ad4b);
+    padding: 13px 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e6ebf0;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.zc-discord-online-dot {
+    width: 11px;
+    height: 11px;
+    margin-top: 5px;
+    background-color: #46a326;
+    border: 1px solid #ffffff;
+    flex-shrink: 0;
+}
+
+.zc-footer-discord-pill strong {
+    color: #6ee04b;
+    font-weight: 800;
+}
+
+/* Botões Sociais 3D */
+.zc-footer-socials {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.zc-social-tile {
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgba(0, 0, 0, 0.55);
+    border-bottom: 5px solid rgba(0, 0, 0, 0.65);
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.28), 0 4px 6px rgba(0, 0, 0, 0.4);
+    transition: transform 0.08s ease, filter 0.12s ease;
+}
+
+.zc-social-tile:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.zc-social-tile:active {
+    transform: translateY(3px);
+    border-bottom-width: 2px;
+}
+
+.zc-social-tile.discord {
+    background-color: #5865f2;
+}
+
+.zc-social-tile.youtube {
+    background-color: #e62117;
+}
+
+.zc-social-tile.twitch {
+    background-color: #9146ff;
+}
+
+.zc-social-tile.plus {
+    background-color: #26a63a;
+}
+
+/* Barra Final de Copyright */
+.zc-footer-copyright-bar {
+    background-color: #0d0e10;
+    border-top: 2px solid #26292c;
+    padding: 20px 24px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.zc-footer-copyright-bar .zc-copy-main {
+    color: #ffffff;
+    font-size: 14.5px;
+    font-weight: 800;
+}
+
+.zc-footer-copyright-bar .zc-copy-sub {
+    color: #a2a9b1;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+@media (max-width: 1024px) {
+    .zc-footer-top-strip {
+        padding: 18px 20px;
+    }
+
+    .zc-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 32px 20px 28px 20px;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .zc-footer-main {
+        grid-template-columns: 1fr;
+        padding: 26px 16px 24px 16px;
+    }
+}

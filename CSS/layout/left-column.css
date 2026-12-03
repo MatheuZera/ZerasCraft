@@ -1,0 +1,280 @@
+/* ==========================================================
+   BARRA LATERAL ESQUERDA — ISOLADA E BLINDADA (3D + ESTILO ESCURO)
+   ========================================================== */
+aside.wiki-left-sidebar {
+    width: 215px;
+    background-color: #16181a;
+    background-image:
+        linear-gradient(rgba(18, 19, 21, 0.92), rgba(18, 19, 21, 0.96)),
+        repeating-linear-gradient(0deg, transparent, transparent 15px, rgba(255, 255, 255, 0.02) 15px, rgba(255, 255, 255, 0.02) 16px),
+        repeating-linear-gradient(90deg, transparent, transparent 15px, rgba(255, 255, 255, 0.02) 15px, rgba(255, 255, 255, 0.02) 16px);
+    color: #c9d1d9;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex-shrink: 0;
+    border-right: 2px solid #000000;
+    border-radius: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    /* Respiro inferior estendido de 80px: impede que a última caixa seja "comida" pela borda */
+    padding: 8px 8px 80px 8px;
+    gap: 8px;
+}
+
+aside.wiki-left-sidebar,
+aside.wiki-left-sidebar *,
+aside.wiki-left-sidebar *::before,
+aside.wiki-left-sidebar *::after {
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+/* Componentes internos da Barra Esquerda */
+.wiki-left-logo-box {
+    background-color: #202327;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #000000;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.wiki-left-logo-box img {
+    width: 145px;
+    height: auto;
+    display: block;
+    image-rendering: pixelated;
+}
+
+.wiki-left-stats-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 7px 6px;
+    font-size: 11px;
+    background-color: #202327;
+    border: 1px solid #000000;
+    color: #8b949e;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.wiki-left-stats-bar div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.wiki-left-stats-bar div:first-child {
+    border-right: 1px solid #111111;
+}
+
+.wiki-left-stats-bar div span {
+    display: block;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.wiki-left-group {
+    border: 1px solid #000000;
+    background-color: #202327;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* Botão 3D de cabeçalho / sanfona */
+.wiki-left-toggle {
+    width: 100%;
+    background-color: #2b3038;
+    border: 1px solid #111111;
+    border-bottom: 3px solid #0d0f12;
+    color: #ffffff;
+    padding: 8px 10px;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 2px 3px rgba(0, 0, 0, 0.45);
+    transform: translateY(0);
+    transition: transform 0.07s ease, box-shadow 0.07s ease, background-color 0.12s ease, border-bottom-width 0.07s ease;
+}
+
+.wiki-left-toggle:hover {
+    background-color: #343a44;
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 4px 6px rgba(0, 0, 0, 0.55);
+}
+
+.wiki-left-toggle:active {
+    transform: translateY(2px);
+    border-bottom-width: 1px;
+    background-color: #23272e;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.55);
+}
+
+.wiki-left-toggle::before {
+    content: '';
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #d0d7de;
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.wiki-left-toggle.collapsed::before {
+    transform: rotate(-90deg);
+}
+
+.wiki-left-links {
+    max-height: 360px;
+    overflow: hidden;
+    transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background-color: #202327;
+    font-size: 12px;
+}
+
+.wiki-left-links.collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.wiki-left-links a {
+    color: #c9d1d9;
+    text-decoration: none;
+    display: block;
+    padding: 2px 0;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.wiki-left-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Botão Discord com efeito 3D */
+.wiki-left-discord-btn {
+    background-color: #5865f2 !important;
+    color: #ffffff !important;
+    padding: 7px 10px !important;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 6px;
+    border: 1px solid #2f389c !important;
+    border-bottom: 3px solid #242b78 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none !important;
+    cursor: pointer;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 2px 3px rgba(0, 0, 0, 0.45);
+    transform: translateY(0);
+    transition: transform 0.07s ease, box-shadow 0.07s ease, background-color 0.12s ease, border-bottom-width 0.07s ease;
+}
+
+.wiki-left-discord-btn:hover {
+    background-color: #6875ff !important;
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 4px 6px rgba(0, 0, 0, 0.55);
+}
+
+.wiki-left-discord-btn:active {
+    transform: translateY(2px);
+    border-bottom-width: 1px;
+    background-color: #4752c4 !important;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Caixa promocional / destaque lateral */
+.wiki-left-promo-box {
+    background-color: #202327;
+    border: 1px solid #000000;
+    padding: 14px 10px 12px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.wiki-left-promo-box img {
+    width: 34px;
+    height: 34px;
+    image-rendering: pixelated;
+    margin: 0 auto 6px auto;
+    display: block;
+}
+
+.wiki-left-promo-box p {
+    margin: 0;
+    font-size: 11px;
+    color: #e2e5e9;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.wiki-left-promo-highlight {
+    color: #ff99cc;
+    font-weight: 700;
+    font-size: 11px;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Botão fechar em 3D discreto */
+.wiki-left-promo-close {
+    position: absolute;
+    top: 5px;
+    right: 6px;
+    width: 18px;
+    height: 18px;
+    background-color: #2b3038;
+    border: 1px solid #111111;
+    border-bottom: 2px solid #0d0f12;
+    color: #b0b7c0;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transform: translateY(0);
+    transition: transform 0.06s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.wiki-left-promo-close:hover {
+    background-color: #363c46;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.wiki-left-promo-close:active {
+    transform: translateY(1px);
+    border-bottom-width: 1px;
+    background-color: #1c1f24;
+}
