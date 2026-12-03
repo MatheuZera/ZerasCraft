@@ -10,8 +10,8 @@ body,
 .zmob-panel,
 .zmob-sidebar,
 .zsearch-results-area {
-  scrollbar-width: thin !important;
-  scrollbar-color: #d6d6d6 #242424 !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: #d6d6d6 #242424 !important;
 }
 
 /* 2. LARGURA E ALTURA (Chrome, Edge, Brave, Safari, Opera) */
@@ -20,9 +20,9 @@ body,
 .znav-mega-grid *::-webkit-scrollbar,
 .znav-tab-content::-webkit-scrollbar,
 .zmob-panel::-webkit-scrollbar {
-  width: 10px !important;
-  height: 10px !important;
-  background-color: #242424 !important;
+    width: 10px !important;
+    height: 10px !important;
+    background-color: #242424 !important;
 }
 
 /* 3. REMOÇÃO COMPLETA E FORÇADA DAS SETAS (▲ e ▼) */
@@ -32,10 +32,10 @@ body,
 *::-webkit-scrollbar-button:single-button,
 ::-webkit-scrollbar-button:start:decrement,
 ::-webkit-scrollbar-button:end:increment {
-  display: none !important;
-  width: 0 !important;
-  height: 0 !important;
-  background: transparent !important;
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
 }
 
 /* 4. TRILHO / FUNDO (100% Quadrado e Sem Arredondamento) */
@@ -43,105 +43,105 @@ body,
 *::-webkit-scrollbar-track,
 ::-webkit-scrollbar-track-piece,
 *::-webkit-scrollbar-track-piece {
-  background: #242424 !important;
-  border-radius: 0 !important;
-  -webkit-border-radius: 0px !important;
-  border: none !important;
-  box-shadow: none !important;
+    background: #242424 !important;
+    border-radius: 0 !important;
+    -webkit-border-radius: 0px !important;
+    border: none !important;
+    box-shadow: none !important;
 }
 
 /* 5. PONTEIRO / INDICADOR (Cinzento Claro + Moldura Preta Pixelada) */
 ::-webkit-scrollbar-thumb,
 *::-webkit-scrollbar-thumb {
-  background: #d6d6d6 !important;
-  border-radius: 0 !important;
-  -webkit-border-radius: 0px !important;
-  border: 2px solid #ffffff !important;
-  box-shadow: none !important;
-  outline: none !important;
+    background: #d6d6d6 !important;
+    border-radius: 0 !important;
+    -webkit-border-radius: 0px !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: none !important;
+    outline: none !important;
 }
 
 /* 6. HOVER E CLIQUE NO PONTEIRO */
 ::-webkit-scrollbar-thumb:hover,
 *::-webkit-scrollbar-thumb:hover {
-  background: #ffffff !important;
-  border-color: #ffffff !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
 }
 
 ::-webkit-scrollbar-thumb:active,
 *::-webkit-scrollbar-thumb:active {
-  background: #a8a8a8 !important;
-  border-color: #ffffff !important;
+    background: #a8a8a8 !important;
+    border-color: #ffffff !important;
 }
 
 /* 7. CANTO DE ENCONTRO DE SCROLLBARS DUPLAS */
 ::-webkit-scrollbar-corner,
 *::-webkit-scrollbar-corner {
-  background: #242424 !important;
-  border-radius: 0 !important;
+    background: #242424 !important;
+    border-radius: 0 !important;
 }
 
 /* --- SISTEMA DE SCROLL PARA AS COLUNAS LATERAIS --- */
 .znav-col-left,
 .znav-col,
 .znav-col-right {
-  max-height: 100vh;
-  /* Garante que respeite a altura da tela */
-  overflow-y: auto;
-  /* Ativa o scroll vertical apenas quando necessário */
-  overflow-x: hidden;
-  /* Evita scroll horizontal indesejado */
-  /* Scrollbar customizada geométrica (Compatível com Firefox) */
-  scrollbar-width: thin;
-  scrollbar-color: var(--zc-border, #333a4d) transparent;
+    max-height: 100vh;
+    /* Garante que respeite a altura da tela */
+    overflow-y: auto;
+    /* Ativa o scroll vertical apenas quando necessário */
+    overflow-x: hidden;
+    /* Evita scroll horizontal indesejado */
+    /* Scrollbar customizada geométrica (Compatível com Firefox) */
+    scrollbar-width: thin;
+    scrollbar-color: var(--zc-border, #333a4d) transparent;
 }
 
 /* Scrollbar customizada para Webkit (Chrome, Edge, Safari) - Estritamente quadrada */
 .znav-col-left::-webkit-scrollbar,
 .znav-col::-webkit-scrollbar,
 .znav-col-right::-webkit-scrollbar {
-  width: 6px;
+    width: 6px;
 }
 
 .znav-col-left::-webkit-scrollbar-track,
 .znav-col::-webkit-scrollbar-track,
 .znav-col-right::-webkit-scrollbar-track {
-  background: transparent;
+    background: transparent;
 }
 
 .znav-col-left::-webkit-scrollbar-thumb,
 .znav-col::-webkit-scrollbar-thumb,
 .znav-col-right::-webkit-scrollbar-thumb {
-  background: var(--zc-border, #333a4d);
-  border-radius: 0 !important;
-  /* Sem arredondamentos, mantendo a geometria rígida */
-  transition: background-color 0.2s ease;
+    background: var(--zc-border, #333a4d);
+    border-radius: 0 !important;
+    /* Sem arredondamentos, mantendo a geometria rígida */
+    transition: background-color 0.2s ease;
 }
 
 .znav-col-left::-webkit-scrollbar-thumb:hover,
 .znav-col::-webkit-scrollbar-thumb:hover,
 .znav-col-right::-webkit-scrollbar-thumb:hover {
-  background: var(--zc-accent, #2563eb);
-  /* Destaque sutil ao passar o rato */
+    background: var(--zc-accent, #2563eb);
+    /* Destaque sutil ao passar o rato */
 }
 
 /*===========================*/
 /* --- FONTE PERSONALIZADA MINECRAFT --- */
 /* --- FONTE PERSONALIZADA MINECRAFT --- */
 @font-face {
-  font-family: 'MinecraftFontTitle';
-  src: url('../assets/fonts/Minecraft-Five-Title.otf') format('opentype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'MinecraftFontTitle';
+    src: url('../assets/fonts/Minecraft-Five-Title.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-  font-family: 'MinecraftFontText';
-  src: url('../assets/fonts/Minecraft-Regular-Text.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'MinecraftFontText';
+    src: url('../assets/fonts/Minecraft-Regular-Text.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
 
 /* Classe predefinida e direta para aplicar em H1, P ou qualquer elemento */
@@ -152,43 +152,43 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'MinecraftFontTitle', sans-serif !important;
+    font-family: 'MinecraftFontTitle', sans-serif !important;
 }
 
 .font-mc,
 p {
-  font-family: 'MinecraftFontText', sans-serif !important;
+    font-family: 'MinecraftFontText', sans-serif !important;
 }
 
 *::before,
 *::after {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: hidden;
-  /* Reserva o espaço da barra de rolagem permanentemente para evitar layout shift */
-  scrollbar-gutter: stable;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    /* Reserva o espaço da barra de rolagem permanentemente para evitar layout shift */
+    scrollbar-gutter: stable;
 }
 
 body {
-  width: 100%;
-  max-width: 100%;
-  position: relative;
-  background-color: var(--bg-dark, #111);
-  color: var(--text-main, #fff);
-  font-family: "Inter", sans-serif;
-  line-height: 1.5;
-  overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    background-color: var(--bg-dark, #111);
+    color: var(--text-main, #fff);
+    font-family: "Inter", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
 }
 
 body.z-lock-scroll,
 html.z-lock-scroll {
-  overflow: hidden !important;
+    overflow: hidden !important;
 }
 
 /* Aplique isso aos elementos que estão mostrando o cursor */
@@ -196,10 +196,10 @@ html.z-lock-scroll {
 .join-text,
 .counter,
 .btn-sidebar {
-  user-select: none;
-  /* Impede a seleção de texto e o aparecimento do cursor | */
-  cursor: default;
-  /* Garante que o mouse não mude para o formato de "I" (edição) */
+    user-select: none;
+    /* Impede a seleção de texto e o aparecimento do cursor | */
+    cursor: default;
+    /* Garante que o mouse não mude para o formato de "I" (edição) */
 }
 
 /* ============================================================================================= */
@@ -212,57 +212,57 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Rajdhani", sans-serif;
-  text-transform: uppercase !important;
-  letter-spacing: 1px;
-  margin-bottom: 15px;
-  /* Margem padrão para evitar que o texto grude */
+    font-family: "Rajdhani", sans-serif;
+    text-transform: uppercase !important;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    /* Margem padrão para evitar que o texto grude */
 }
 
 /* Tamanhos fixos escaláveis */
 h1 {
-  font-size: 2.2rem !important;
-  line-height: 1.1;
+    font-size: 2.2rem !important;
+    line-height: 1.1;
 }
 
 h2 {
-  font-size: 2rem !important;
-  line-height: 1.2;
+    font-size: 2rem !important;
+    line-height: 1.2;
 }
 
 h3 {
-  font-size: 1.6rem !important;
-  line-height: 1.3;
+    font-size: 1.6rem !important;
+    line-height: 1.3;
 }
 
 h4 {
-  font-size: 1.4rem !important;
-  line-height: 1.4;
+    font-size: 1.4rem !important;
+    line-height: 1.4;
 }
 
 h5 {
-  font-size: 1.25rem !important;
+    font-size: 1.25rem !important;
 }
 
 h6 {
-  font-size: 1rem !important;
+    font-size: 1rem !important;
 }
 
 .title-section {
-  color: var(--text-main);
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 700;
-  font-size: 2.5rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+    color: var(--text-main);
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 /* ============================================================================================= */
 /* Mantém os botões grandes com a fonte correta */
 .logo,
 .btn-big-green {
-  font-family: "Rajdhani", sans-serif !important;
-  text-transform: uppercase;
+    font-family: "Rajdhani", sans-serif !important;
+    text-transform: uppercase;
 }
 
 
@@ -314,8 +314,6 @@ h6 {
     --mc-green: #3c8527;
     --mc-green-dark: #2a641c;
     --mc-green-deep: #1d4d13;
-
-    --top-offset: 2.6rem
 }
 
 :root {
@@ -449,7 +447,8 @@ body {
     font-size: 13.5px;
     min-height: 100vh;
     overflow-x: hidden;
-    margin-top: var(--top-offset);
+    margin-top: 2.65rem;
+    /*-> DAR ESPAÇO NO TOPO DA PÁGINA PARA O NAV HEADER.*/
 }
 
 img {
@@ -1801,218 +1800,692 @@ footer.wiki-root-footer {
     white-space: nowrap;
 }
 
-.hero-tags-overlay {
+/* ==========================================================
+   THUMBS HERO (RUMO À NATUREZA SELVAGEM & CONGELAMENTO PROFUNDO)
+   URLs + ESTILO WIKI CLARA (SEM :ROOT, CANTOS RETOS)
+   ========================================================== */
+.zwk-fhr-section {
+    width: 100%;
+    margin: 12px 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-fhr-section,
+.zwk-fhr-section *,
+.zwk-fhr-section *::before,
+.zwk-fhr-section *::after {
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+.zwk-fhr-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.zwk-fhr-card {
+    background-color: #ffffff;
+    border: 2px solid #54595d;
+    box-shadow: 0 3px 0 #8c939b;
+    overflow: hidden;
+}
+
+.zwk-fhr-media {
+    position: relative;
+    height: 224px;
+    padding: 12px;
+    background-color: #1c2024;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.zwk-fhr-media::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 78px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.zwk-fhr-media::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 76px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.zwk-fhr-header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.zwk-fhr-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+.zwk-fhr-title-link {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.zwk-fhr-title-link:hover {
+    text-decoration: underline;
+}
+
+.zwk-fhr-badge {
+    flex-shrink: 0;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.zwk-fhr-badge--recent {
+    background-color: #3c8527;
+    border: 1px solid #1d4d13;
+    border-bottom: 3px solid #1d4d13;
+}
+
+.zwk-fhr-badge--soon {
+    background-color: #5b3cc4;
+    border: 1px solid #351e82;
+    border-bottom: 3px solid #351e82;
+}
+
+.zwk-fhr-tags {
     position: relative;
     z-index: 2;
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
     align-items: center;
+    gap: 4px;
 }
 
-/* Estilo individual de cada tag semitransparente */
-.hero-tag {
-    background-color: rgba(0, 0, 0, 0.65);
-    /* Fundo preto transparente */
-    backdrop-filter: blur(2px);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: 500;
-    padding: 4px 8px;
-    border-radius: 2px;
+.zwk-fhr-tag {
+    background-color: #141619;
+    border: 1px solid #30363d;
+    box-shadow: 0 1px 0 #0b0d0f;
+    color: #e6edf3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    padding: 3px 6px;
     text-decoration: none;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
     display: inline-flex;
     align-items: center;
     gap: 4px;
+    transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.08s ease;
 }
 
-.hero-tag:hover {
-    background-color: rgba(0, 0, 0, 0.85);
-    border-color: rgba(255, 255, 255, 0.35);
+.zwk-fhr-tag:hover {
+    background-color: #1f242b;
+    border-color: #54595d;
     color: #ffffff;
 }
 
-.hero-tag img {
-    width: 16px;
-    height: 16px;
-}
-
-.hero-tag:active {
-    transform: translateY(2px);
-    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.48), 0 0 0 rgba(0, 0, 0, 0);
-}
-
-/* ==========================================================
-           TODAS AS VERSÕES, JAVA E BEDROCK (ARRUMADAS E ORGANIZADAS)
-           ========================================================== */
-.versions-container {
-    border: 1px solid var(--border-color);
-    border-bottom: 5px solid #72777d;
-    background: #ffffff;
-}
-
-.versions-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: #ffffff;
-}
-
-.version-box {
-    padding: 16px 18px;
-    display: flex;
-    gap: 16px;
-    align-items: center;
-    border-right: 1px solid var(--border-light);
-    transition: background-color 0.12s ease;
-}
-
-.version-box:hover {
-    background-color: #f8fafc;
-}
-
-.version-box:last-child {
-    border-right: none;
-}
-
-.version-icon-frame {
-    width: 48px;
-    height: 48px;
-    background: #eaecf0;
-    border: 1px solid #c8cbd1;
-    border-bottom: 3px solid #a2a9b1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.zwk-fhr-tag img {
+    width: 12px;
+    height: 12px;
+    object-fit: cover;
+    display: block;
     flex-shrink: 0;
 }
 
-.version-icon-frame img {
-    width: 34px;
-    height: 34px;
+.zwk-fhr-tag:active {
+    transform: translateY(1px);
+    background-color: #0e1013;
+    border-color: #3c8527;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
-.version-info h4 {
-    font-size: 15px;
-    font-weight: 800;
-    font-style: italic;
-    color: var(--link-blue);
-    margin-bottom: 5px;
-}
+@media (max-width: 768px) {
+    .zwk-fhr-grid {
+        grid-template-columns: 1fr;
+    }
 
-.version-info ul {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.version-info li {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 5px;
-    font-size: 13px;
-}
-
-.version-info li a {
-    color: var(--link-blue);
-    text-decoration: none;
-    font-weight: 700;
-}
-
-.version-info li a:hover {
-    text-decoration: underline;
-}
-
-.ver-pill {
-    background: #e6f4ea;
-    color: #1e6b2d;
-    border: 1px solid #b7dfc0;
-    font-size: 11px;
-    font-weight: 700;
-    padding: 1px 6px;
-}
-
-.ver-pill.dev {
-    background: #eef2ff;
-    color: #3730a3;
-    border-color: #c7d2fe;
-}
-
-.all-versions-bar {
-    width: 100%;
-    background-color: #eaecf0;
-    border: none;
-    border-top: 1px solid var(--border-light);
-    padding: 11px 18px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 13.5px;
-    font-weight: 800;
-    color: var(--text-dark);
-    cursor: pointer;
-    font-family: inherit;
-    transition: background-color 0.12s ease;
-}
-
-.all-versions-bar:hover {
-    background-color: #dfe3e8;
-}
-
-.all-versions-bar .arrow {
-    font-size: 12px;
-    transition: transform 0.2s ease;
-}
-
-.all-versions-bar.open .arrow {
-    transform: rotate(180deg);
-}
-
-.all-versions-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease, padding 0.3s ease;
-    background: #f8f9fa;
-    padding: 0 18px;
-}
-
-.all-versions-content.open {
-    max-height: 800px;
-    padding: 16px 18px;
-    border-top: 1px solid var(--border-light);
-}
-
-.versions-sub-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-}
-
-.sub-ver-card {
-    background: #ffffff;
-    border: 1px solid var(--border-light);
-    border-bottom: 3px solid #a2a9b1;
-    padding: 11px 14px;
-}
-
-.sub-ver-card strong {
-    display: block;
-    color: var(--link-blue);
-    font-size: 13px;
-    margin-bottom: 4px;
-}
-
-.sub-ver-card p {
-    font-size: 12.5px;
-    color: var(--text-dark);
-    line-height: 1.45;
+    .zwk-fhr-media {
+        height: 204px;
+    }
 }
 
 /* ==========================================================
-           GRADE DE 16 ATALHOS COM BOTÕES 3D GRANDES QUE AFUNDAM
+   BLOCO DE VERSÕES COMPACTO — WIKI CLARA (SEM :ROOT, SEM BACKGROUND, CARDS NA BORDA)
+   ========================================================== */
+.zwk-edv-box.zwk-edv-wiki {
+    width: 100%;
+    padding: 0;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    color: #111315;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-edv-box.zwk-edv-wiki,
+.zwk-edv-box.zwk-edv-wiki *,
+.zwk-edv-box.zwk-edv-wiki *::before,
+.zwk-edv-box.zwk-edv-wiki *::after {
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-inner {
+    width: 100%;
+    margin: 0;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    background-color: transparent;
+    border: 1px solid #c8ccd1;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-icon-slot {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-icon-img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+    border: 1px solid rgba(17, 19, 21, 0.35);
+    background-color: transparent;
+    padding: 2px;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-title {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.25;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-title-link {
+    color: #111315;
+    text-decoration: none;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-row {
+    font-size: 12.5px;
+    font-weight: 400;
+    color: #111315;
+    line-height: 1.3;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-version-link {
+    color: #111315;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.zwk-edv-box.zwk-edv-wiki .zwk-edv-note {
+    font-size: 11.5px;
+    color: #2d3238;
+}
+
+@media (max-width: 980px) {
+    .zwk-edv-box.zwk-edv-wiki .zwk-edv-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .zwk-edv-box.zwk-edv-wiki .zwk-edv-card {
+        padding: 10px 12px;
+        gap: 12px;
+    }
+}
+
+/* ==========================================================
+   20 QUADRADINHOS EM FILEIRAS DE 8 — BOTÕES MAIORES (H & V) + 3D BRANCO
+   ========================================================== */
+.zwk-q20-box.zwk-q20-wiki {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #d4d8de;
+    border-radius: 0;
+    color: #181a1d;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-q20-box.zwk-q20-wiki,
+.zwk-q20-box.zwk-q20-wiki *,
+.zwk-q20-box.zwk-q20-wiki *::before,
+.zwk-q20-box.zwk-q20-wiki *::after {
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* Fileira de 8 cards juntos + sobras centralizadas sem esticar */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+}
+
+/* 8 cards por linha com gap de 2px (7 intervalos = 14px) */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card {
+    position: relative;
+    flex: 0 0 calc((100% - 14px) / 8);
+    width: calc((100% - 14px) / 8);
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    background-color: #ffffff;
+    border: 1px solid #cfd4dc;
+    padding: 4px;
+    gap: 4px;
+    z-index: 1;
+    transition: border-color 0.12s ease;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:hover,
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:focus-visible {
+    z-index: 40;
+    border-color: #9ba3af;
+}
+
+/* Quadro de imagem 1:1 branco */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-frame {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #ffffff;
+    border: 1px solid #e2e6ec;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Botão branco maior na horizontal e na vertical com efeito 3D */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-btn-3d {
+    width: 100%;
+    flex: 1 0 auto;
+    background-color: #ffffff;
+    color: #181a1d;
+    border: 1px solid #b8c0ca;
+    border-bottom: 4px solid #8f98a4;
+    padding: 9px 8px;
+    font-size: 12px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    line-height: 1.15;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    user-select: none;
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 3px rgba(15, 23, 42, 0.1);
+    transform: translateY(0);
+    transition: transform 0.07s ease, box-shadow 0.07s ease, background-color 0.12s ease, border-bottom-width 0.07s ease;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:hover .zwk-q20-btn-3d {
+    background-color: #ffffff;
+    border-color: #9ea7b3;
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 #ffffff, 0 4px 6px rgba(15, 23, 42, 0.16);
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:active .zwk-q20-btn-3d {
+    transform: translateY(2px);
+    border-bottom-width: 1px;
+    background-color: #f4f6f8;
+    box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.22);
+}
+
+/* Modais no hover via CSS (centrados por padrão + trava anti-corte nas bordas) */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    right: auto;
+    max-width: calc(100vw - 24px);
+    transform: translateX(-50%) translateY(4px);
+    background-color: #ffffff;
+    border: 1px solid #c8ccd1;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+    z-index: 60;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    border-width: 6px 6px 0 6px;
+    border-style: solid;
+    border-color: #ffffff transparent transparent transparent;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:hover .zwk-q20-modal,
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:focus-visible .zwk-q20-modal {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Borda esquerda (1º e 9º card da fileira de 8) */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal {
+    left: 0;
+    right: auto;
+    transform: translateX(0) translateY(4px);
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1):hover .zwk-q20-modal,
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1):focus-visible .zwk-q20-modal {
+    transform: translateX(0) translateY(0);
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal::after {
+    left: 28px;
+    right: auto;
+    transform: none;
+}
+
+/* Borda direita (8º e 16º card da fileira de 8) */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal {
+    left: auto;
+    right: 0;
+    transform: translateX(0) translateY(4px);
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n):hover .zwk-q20-modal,
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n):focus-visible .zwk-q20-modal {
+    transform: translateX(0) translateY(0);
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal::after {
+    left: auto;
+    right: 28px;
+    transform: none;
+}
+
+/* Variação 1: Apenas texto */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--text {
+    width: 260px;
+}
+
+/* Variação 2: Imagem acima */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--top {
+    width: 260px;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-top-media {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e6ec;
+    overflow: hidden;
+}
+
+/* Variação 3: Imagem ao lado */
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--side {
+    width: 370px;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-side-grid {
+    display: grid;
+    grid-template-columns: 1fr 130px;
+    align-items: center;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-side-media {
+    width: 130px;
+    aspect-ratio: 1 / 1;
+    background-color: #ffffff;
+    border-left: 1px solid #e2e6ec;
+    overflow: hidden;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-body {
+    padding: 10px 12px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-text {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #181a1d;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-text strong {
+    color: #0f1113;
+    font-weight: 700;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-meta {
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #54595d;
+}
+
+.zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-gear {
+    font-size: 12px;
+    color: #181a1d;
+    line-height: 1;
+}
+
+/* Tablet: 4 colunas */
+@media (max-width: 900px) {
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card {
+        flex: 0 0 calc((100% - 6px) / 4);
+        width: calc((100% - 6px) / 4);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%) translateY(4px);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1):hover .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n):hover .zwk-q20-modal {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal::after,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal::after {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1) .zwk-q20-modal {
+        left: 0;
+        right: auto;
+        transform: translateX(0) translateY(4px);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1):hover .zwk-q20-modal {
+        transform: translateX(0) translateY(0);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1) .zwk-q20-modal::after {
+        left: 28px;
+        right: auto;
+        transform: none;
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n) .zwk-q20-modal {
+        left: auto;
+        right: 0;
+        transform: translateX(0) translateY(4px);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n):hover .zwk-q20-modal {
+        transform: translateX(0) translateY(0);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n) .zwk-q20-modal::after {
+        left: auto;
+        right: 28px;
+        transform: none;
+    }
+}
+
+/* Mobile: 4 por linha com sobras centralizadas sem esticar */
+@media (max-width: 640px) {
+    .zwk-q20-box.zwk-q20-wiki {
+        padding: 8px;
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card {
+        flex: 0 0 calc((100% - 6px) / 4);
+        width: calc((100% - 6px) / 4);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-btn-3d {
+        min-height: 34px;
+        padding: 7px 6px;
+        font-size: 11px;
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--text,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--top,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal--side,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1) .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n) .zwk-q20-modal {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        top: auto;
+        width: auto;
+        max-width: none;
+        transform: translateY(8px);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:hover .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:focus-visible .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1):hover .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n):hover .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1):hover .zwk-q20-modal,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n):hover .zwk-q20-modal {
+        transform: translateY(0);
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal::after,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n + 1) .zwk-q20-modal::after,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(8n) .zwk-q20-modal::after,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n + 1) .zwk-q20-modal::after,
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-card:nth-child(4n) .zwk-q20-modal::after {
+        display: none;
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-side-grid {
+        grid-template-columns: 1fr 110px;
+    }
+
+    .zwk-q20-box.zwk-q20-wiki .zwk-q20-modal-side-media {
+        width: 110px;
+    }
+}
+
+/* ==========================================================
+           ESTILOS GERAIS DE SECTIONS, GRIDS E OUTRAS COISAS DA PÁGINA INICIAL (INDEX)
            ========================================================== */
 .categories-grid-16 {
     display: grid;
@@ -2059,133 +2532,261 @@ footer.wiki-root-footer {
 }
 
 /* SOMENTE o nome (Trading, Brewing, Mobs, Blocks etc.) tem efeito de botão 3D */
+
 .cat-label-bottom {
+
     background-color: #e6eaef;
+
     color: #1e2226;
+
     border: 1px solid #8b929a;
+
     border-bottom: 4px solid #636a72;
+
     padding: 7px 5px;
+
     font-size: 12px;
+
     font-weight: 800;
+
     display: flex;
+
     align-items: center;
+
     justify-content: center;
+
     min-height: 34px;
+
     line-height: 1.15;
+
     cursor: pointer;
+
     user-select: none;
+
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 3px rgba(0, 0, 0, 0.14);
+
     transform: translateY(0);
+
     transition: transform 0.07s ease, box-shadow 0.07s ease, background-color 0.12s ease, border-bottom-width 0.07s ease;
+
 }
+
+
 
 .cat-card:hover .cat-label-bottom {
+
     background-color: #ffffff;
+
     border-color: #6b727a;
+
     transform: translateY(-1px);
+
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 1), 0 4px 6px rgba(0, 0, 0, 0.2);
+
 }
+
+
 
 .cat-card:active .cat-label-bottom {
+
     transform: translateY(2px);
+
     border-bottom-width: 1px;
+
     background-color: #d6dce3;
+
     box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.35);
+
 }
+
+
 
 /* Caixas de Conteúdo */
+
 .grid-2-cols {
+
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 16px;
+
 }
+
+
 
 .wiki-box {
+
     background-color: var(--bg-subcard);
+
     border: 1px solid var(--border-color);
+
     border-bottom: 4px solid #8c939b;
+
     padding: 18px;
+
     display: flex;
+
     flex-direction: column;
+
     justify-content: space-between;
+
 }
+
+
 
 .wiki-box h3 {
+
     font-size: 16px;
+
     font-weight: 800;
+
     color: var(--text-dark);
+
     border-bottom: 1px solid var(--border-light);
+
     padding-bottom: 8px;
+
     margin-bottom: 12px;
+
 }
+
+
 
 .wiki-box p,
+
 .wiki-box li {
+
     font-size: 13.5px;
+
     line-height: 1.55;
+
     margin-bottom: 8px;
+
 }
+
+
 
 .wiki-box ul {
+
     padding-left: 20px;
+
 }
+
+
 
 .wiki-box a {
+
     color: var(--link-blue);
+
     text-decoration: none;
+
 }
+
+
 
 .wiki-box a:hover {
+
     text-decoration: underline;
+
 }
+
+
 
 .btn-row {
+
     display: flex;
+
     gap: 10px;
+
     margin-top: 12px;
+
     flex-wrap: wrap;
+
 }
+
+
 
 .btn-row .btn-3d {
+
     flex: 1;
+
 }
+
+
 
 /* Linha do tempo */
+
 .timeline-list {
+
     display: flex;
+
     flex-direction: column;
+
     gap: 10px;
+
     position: relative;
+
     padding-left: 4px;
+
 }
+
+
 
 .timeline-item {
+
     display: flex;
+
     align-items: center;
+
     gap: 10px;
+
     font-size: 13px;
+
 }
+
+
 
 .timeline-dot {
+
     width: 12px;
+
     height: 12px;
+
     background-color: var(--mc-green);
+
     border: 1px solid var(--mc-green-deep);
+
     flex-shrink: 0;
+
 }
+
+
 
 .creators-grid-6 {
+
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
+
     gap: 8px;
+
     margin-top: 10px;
+
 }
 
+
+
 .langs-grid {
+
     display: grid;
+
     grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+
     gap: 8px;
+
     margin: 12px 0;
+
 }
 
 /* ==========================================================
@@ -3032,36 +3633,50 @@ footer.wiki-root-footer {
 }
 
 /* ==========================================================
-           SEÇÃO ALL VERSIONS SEPARADA DE JAVA E BEDROCK (ESTILO PRINT 5)
-           ========================================================== */
+   SEÇÃO ALL VERSIONS SEPARADA DE JAVA E BEDROCK (WIKI CLARA)
+   ========================================================== */
 .all-versions-separated-block {
     margin-top: 12px;
-    border: 1px solid #9aa1a9;
-    background-color: #f1f3f6;
+    border: 2px solid #c8ccd1;
+    background-color: #eaecf0;
+    border-radius: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.all-versions-separated-block *,
+.all-versions-separated-block *::before,
+.all-versions-separated-block *::after {
+    box-sizing: border-box;
+    border-radius: 0;
 }
 
 .all-versions-bar {
     width: 100%;
-    background-color: #e4e7ec;
+    background-color: #e6e8ed;
     border: none;
-    border-bottom: 1px solid #b5bcc4;
-    padding: 9px 14px;
+    border-bottom: 1px solid #c8ccd1;
+    padding: 8px 14px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 13.5px;
-    font-weight: 800;
+    font-size: 13px;
+    font-weight: 700;
     color: #202122;
     cursor: pointer;
     font-family: inherit;
+    text-align: left;
 }
 
 .all-versions-bar:hover {
-    background-color: #d8dde4;
+    background-color: #dfe2e8;
 }
 
 .all-versions-bar .arrow {
     font-size: 11px;
+    font-weight: 700;
+    color: #54595d;
+    line-height: 1;
     transition: transform 0.2s ease;
 }
 
@@ -3072,59 +3687,62 @@ footer.wiki-root-footer {
 .all-versions-content {
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.32s ease, padding 0.32s ease;
+    transition: max-height 0.35s ease, padding 0.25s ease;
     background-color: #f4f5f7;
-    padding: 0 12px;
+    padding: 0 10px;
 }
 
 .all-versions-content.open {
-    max-height: 920px;
-    padding: 12px;
+    max-height: 1800px;
+    padding: 10px;
 }
 
 .all-ver-group-title {
-    font-size: 12.5px;
-    font-weight: 800;
-    font-style: italic;
+    font-size: 13px;
+    font-weight: 700;
     color: #202122;
-    margin: 10px 0 7px 0;
+    margin: 12px 0 8px 0;
+    line-height: 1.3;
 }
 
 .all-ver-group-title:first-child {
-    margin-top: 2px;
+    margin-top: 0;
 }
 
 .versions-sub-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
 }
 
 .sub-ver-card {
     background-color: #f8f9fa;
-    border: 1px solid #b8bec6;
-    padding: 10px 12px;
+    border: 1px solid #c8ccd1;
+    box-shadow: inset 0 0 0 2px #ffffff;
+    padding: 12px 16px;
     display: flex;
     align-items: center;
-    gap: 12px;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    gap: 16px;
+    min-width: 0;
 }
 
 .sub-ver-icon {
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
     font-weight: 900;
     font-size: 16px;
+    border: 1px solid #c8ccd1;
 }
 
 .sub-ver-icon img {
-    width: 30px;
-    height: 30px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
+    display: block;
 }
 
 .sub-ver-details {
@@ -3132,19 +3750,21 @@ footer.wiki-root-footer {
     flex-direction: column;
     gap: 2px;
     font-size: 12.5px;
-    line-height: 1.35;
+    line-height: 1.38;
+    color: #202122;
+    min-width: 0;
 }
 
 .sub-ver-details strong {
     color: #202122;
-    font-weight: 800;
+    font-weight: 700;
     font-size: 13px;
 }
 
 .sub-ver-details a {
-    color: var(--link-blue);
+    color: #2f62c7;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .sub-ver-details a:hover {
@@ -3152,8 +3772,26 @@ footer.wiki-root-footer {
 }
 
 .sub-ver-meta-inline {
-    color: #4a5056;
+    color: #202122;
     font-size: 12px;
+    font-weight: 400;
+}
+
+@media (max-width: 980px) {
+    .versions-sub-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .versions-sub-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sub-ver-card {
+        padding: 10px 14px;
+        gap: 12px;
+    }
 }
 
 /* ==========================================================
