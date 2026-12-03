@@ -1,0 +1,5195 @@
+/* ==========================================================
+   BANNER GRANDE + BLOCO 60% DA ESQUERDA + 40% CARDS À DIREITA
+   ========================================================== */
+.zwk-ban-section.zwk-ban-light {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #d4dae2;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+}
+
+.zwk-ban-section.zwk-ban-light,
+.zwk-ban-section.zwk-ban-light *,
+.zwk-ban-section.zwk-ban-light *::before,
+.zwk-ban-section.zwk-ban-light *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+/* Banner grande com altura ampliada */
+.zwk-ban-section.zwk-ban-light .zwk-ban-hero {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  background-color: #e4e9ef;
+  border-bottom: 1px solid #d4dae2;
+  overflow: hidden;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.2s ease;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-hero-img.is-fading {
+  opacity: 0.4;
+}
+
+/* Faixa intermediária: encaixe meio a meio entre banner e faixa inferior */
+.zwk-ban-section.zwk-ban-light .zwk-ban-bridge {
+  position: relative;
+  z-index: 3;
+  margin-top: -84px;
+  padding: 0 28px 26px 0;
+  background: linear-gradient(to bottom,
+      rgba(248, 249, 250, 0) 0px,
+      rgba(248, 249, 250, 0) 84px,
+      #ececec 84px,
+      #ebecec 100%);
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-bridge-inner {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+/* 60%: pegando da borda esquerda até 60% do lado direito */
+.zwk-ban-section.zwk-ban-light .zwk-ban-copy-area {
+  flex: 0 0 60%;
+  max-width: 60%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20px;
+}
+
+/* Bloco de texto colado na borda esquerda e ocupando toda a largura dos 60% */
+.zwk-ban-section.zwk-ban-light .zwk-ban-copy-box {
+  width: 100%;
+  height: 224px;
+  padding: 20px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-left: 0;
+  box-shadow: 0 8px 20px -12px rgba(17, 19, 21, 0.14);
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111315;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Área de texto rolável caso a descrição ultrapasse a altura fixa */
+.zwk-ban-section.zwk-ban-light .zwk-ban-desc-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-bottom: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: #b8c0ca #f1f3f5;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-desc-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-desc-scroll::-webkit-scrollbar-track {
+  background: #f1f3f5;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-desc-scroll::-webkit-scrollbar-thumb {
+  background: #b8c0ca;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: #262a2e;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-cta-row {
+  flex-shrink: 0;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #3c8527;
+  border: 1px solid #2e6b1d;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.14s ease;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-cta:hover {
+  background-color: #327220;
+}
+
+/* 40%: ocupando da direita para a esquerda apenas com cards de imagens */
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumbs-area {
+  flex: 1 1 40%;
+  max-width: 40%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-bottom: 2px;
+}
+
+/* Card apenas de imagem com contorno branco */
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  outline: 1px solid #d0d6de;
+  cursor: pointer;
+  overflow: hidden;
+  display: block;
+  transition: border-color 0.14s ease, outline-color 0.14s ease;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.22s ease;
+}
+
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-card:hover .zwk-ban-thumb-img,
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-card.is-active .zwk-ban-thumb-img {
+  transform: scale(1.04);
+}
+
+/* Contorno branco limpo no card ativo/hover */
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-card:hover,
+.zwk-ban-section.zwk-ban-light .zwk-ban-thumb-card.is-active {
+  border-color: #ffffff;
+  outline-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================================
+   RESPONSIVO ATÉ O FINAL NO MOBILE
+   ========================================================== */
+@media (max-width: 1024px) {
+  .zwk-ban-section.zwk-ban-light .zwk-ban-hero {
+    height: 480px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-bridge {
+    margin-top: 0;
+    padding: 0 0 20px;
+    background: #f8f9fa;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-bridge-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-copy-area {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-copy-box {
+    height: 210px;
+    border-right: 0;
+    box-shadow: none;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-thumbs-area {
+    flex: 1 1 100%;
+    max-width: 100%;
+    padding: 0 16px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .zwk-ban-section.zwk-ban-light .zwk-ban-hero {
+    height: 360px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-copy-box {
+    height: 205px;
+    padding: 16px 16px 18px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-title {
+    font-size: 19px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-desc {
+    font-size: 13px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-thumbs-area {
+    padding: 0 12px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .zwk-ban-section.zwk-ban-light .zwk-ban-hero {
+    height: 290px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-copy-box {
+    height: 215px;
+    padding: 14px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-title {
+    font-size: 17px;
+  }
+
+  .zwk-ban-section.zwk-ban-light .zwk-ban-cta {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ESTILO SIMPLES, CONTORNADO E NEUTRO (BASE WIKI)
+   ========================================================== */
+.zc-faq-section,
+.zc-hero-banner,
+.zc-systems-showcase {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 18px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 1. FAQ */
+.zc-faq-header {
+  text-align: center;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #c8cbd1;
+}
+
+.zc-faq-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-faq-subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #3a3f45;
+}
+
+.zc-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zc-faq-item {
+  background-color: #ffffff;
+  border: 1px solid #b8bec6;
+  border-bottom: 2px solid #9aa1a9;
+  padding: 12px 14px;
+}
+
+.zc-faq-item:hover {
+  border-color: #7d858e;
+}
+
+.zc-faq-question {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-faq-answer {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #202122;
+}
+
+@media (max-width: 720px) {
+  .zc-faq-section {
+    padding: 14px;
+  }
+
+  .zc-faq-title {
+    font-size: 16.5px;
+  }
+}
+
+/* 2. HERO BANNER */
+.zc-hero-banner {
+  padding: 26px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.zc-hero-icon-wrap {
+  width: 78px;
+  height: 78px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+}
+
+.zc-hero-icon {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+  color: #111315;
+  font-size: 11px;
+}
+
+.zc-hero-title {
+  margin: 0 0 6px;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  color: #111315;
+}
+
+.zc-hero-subtitle {
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #3a3f45;
+}
+
+.zc-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zc-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 170px;
+  height: 38px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border: 1px solid #8c939b;
+  border-bottom: 3px solid #72777d;
+  color: #111315;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.zc-hero-btn:hover,
+.zc-hero-btn:focus-visible {
+  background-color: #eef1f5;
+  border-color: #54595d;
+  color: #111315;
+  outline: none;
+}
+
+.zc-hero-btn:active {
+  transform: translateY(1px);
+  border-bottom-width: 2px;
+}
+
+.zc-hero-btn.primary,
+.zc-hero-btn:first-child {
+  background-color: #3c8527;
+  border-color: #1d4d13;
+  border-bottom-color: #14380d;
+  color: #ffffff;
+}
+
+.zc-hero-btn.primary:hover,
+.zc-hero-btn:first-child:hover {
+  background-color: #46962e;
+}
+
+@media (max-width: 680px) {
+  .zc-hero-banner {
+    padding: 20px 14px;
+  }
+
+  .zc-hero-title {
+    font-size: 20px;
+  }
+
+  .zc-hero-actions {
+    flex-direction: column;
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .zc-hero-btn {
+    width: 100%;
+  }
+}
+
+/* 3. SISTEMAS EXCLUSIVOS */
+.zc-systems-showcase {
+  padding: 16px;
+}
+
+.zc-systems-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(250px, 0.9fr);
+  gap: 12px;
+  align-items: stretch;
+}
+
+.zc-systems-stage {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+}
+
+.zc-systems-thumb-box {
+  width: 100%;
+  min-height: 230px;
+  flex: 1 1 auto;
+  background-color: #eef1f5;
+  border-bottom: 1px solid #c8cbd1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.zc-systems-thumb {
+  max-height: 185px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  color: #111315;
+  font-size: 12px;
+}
+
+.zc-systems-caption {
+  padding: 10px 14px;
+  background-color: #ffffff;
+}
+
+.zc-systems-caption strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+  margin-bottom: 3px;
+}
+
+.zc-systems-caption p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #202122;
+}
+
+.zc-systems-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zc-system-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #ffffff;
+  border: 1px solid #b8bec6;
+  border-bottom: 3px solid #9aa1a9;
+  color: #111315;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.zc-system-btn:hover,
+.zc-system-btn:focus-visible {
+  background-color: #f1f3f6;
+  border-color: #7d858e;
+  outline: none;
+}
+
+.zc-system-btn.is-active {
+  background-color: #e9eef4;
+  border: 1px solid #54595d;
+  border-bottom: 3px solid #3c8527;
+}
+
+.zc-system-btn-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+  margin-bottom: 2px;
+}
+
+.zc-system-btn-head i {
+  font-size: 13px;
+  color: #3a3f45;
+}
+
+.zc-system-btn.is-active .zc-system-btn-head i {
+  color: #2a641c;
+}
+
+.zc-system-btn-sub {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #3a3f45;
+}
+
+.zc-systems-footer-heading {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #c8cbd1;
+}
+
+.zc-systems-title {
+  margin: 0 0 2px;
+  font-size: 17px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-systems-subtitle {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #3a3f45;
+}
+
+@media (max-width: 860px) {
+  .zc-systems-top {
+    grid-template-columns: 1fr;
+  }
+
+  .zc-systems-thumb-box {
+    min-height: 190px;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   SISTEMA DE ABAS + GALERIA + LER MAIS + HOVER TAGS (ESTILO WIKI)
+   ========================================================== */
+.zc-details-tabs-box {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 16px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Navegação das 3 abas */
+.zc-tabs-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #c8cbd1;
+}
+
+.zc-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+  color: #3a3f45;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.zc-tab-btn:hover {
+  background-color: #eef1f5;
+  color: #111315;
+}
+
+.zc-tab-btn.is-active {
+  background-color: #ffffff;
+  border-color: #54595d;
+  border-bottom: 3px solid #3c8527;
+  color: #111315;
+}
+
+.zc-tab-btn.is-active i {
+  color: #3c8527;
+}
+
+.zc-tab-panel[hidden] {
+  display: none;
+}
+
+/* Blocos internos com contorno */
+.zc-panel-block {
+  background-color: #ffffff;
+  border: 1px solid #b8bec6;
+  border-bottom: 3px solid #9aa1a9;
+  padding: 14px;
+}
+
+.zc-block-heading {
+  border-left: 4px solid #3c8527;
+  padding-left: 10px;
+  margin-bottom: 12px;
+}
+
+.zc-block-heading h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-heading-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Grid da Aba 1 */
+.zc-detalhes-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.95fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.zc-detalhes-side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Galeria com 5 miniaturas */
+.zc-gallery-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 118px;
+  gap: 10px;
+  background-color: #f4f5f7;
+  border: 1px solid #c8cbd1;
+  padding: 10px;
+}
+
+.zc-gallery-main {
+  position: relative;
+  height: 290px;
+  background-color: #e4e7ec;
+  border: 1px solid #a2a9b1;
+  overflow: hidden;
+}
+
+.zc-gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  display: block;
+}
+
+.zc-gallery-next {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  width: 34px;
+  height: 34px;
+  background-color: #ffffff;
+  border: 1px solid #54595d;
+  border-bottom: 3px solid #3a3f45;
+  color: #111315;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.zc-gallery-next:hover {
+  background-color: #eef1f5;
+}
+
+.zc-gallery-thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  height: 290px;
+}
+
+.zc-thumb-item {
+  flex: 1;
+  padding: 0;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.72;
+}
+
+.zc-thumb-item:hover {
+  opacity: 1;
+  border-color: #54595d;
+}
+
+.zc-thumb-item.is-active {
+  opacity: 1;
+  border: 2px solid #3c8527;
+}
+
+.zc-thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  display: block;
+}
+
+.zc-gallery-caption {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #202122;
+}
+
+/* Descrição + Mostrar mais / Mostrar menos */
+.zc-readmore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #f4f5f7;
+  border: 1px solid #b8bec6;
+  padding: 4px 9px;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #111315;
+  cursor: pointer;
+}
+
+.zc-readmore-btn:hover {
+  background-color: #e4e7ec;
+}
+
+.zc-readmore-btn i {
+  font-size: 10px;
+  transition: transform 0.18s ease;
+}
+
+.zc-readmore-btn[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+
+.zc-desc-body {
+  position: relative;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #202122;
+}
+
+.zc-desc-body p {
+  margin: 0 0 8px;
+}
+
+.zc-desc-body p:last-child {
+  margin-bottom: 0;
+}
+
+.zc-desc-body.is-collapsed {
+  max-height: 78px;
+  overflow: hidden;
+}
+
+.zc-desc-body.is-collapsed::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #ffffff);
+  pointer-events: none;
+}
+
+/* Tags de Recursos com Tooltip no Hover */
+.zc-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zc-feature-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 11px;
+  background-color: #f4f5f7;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+  font-size: 12px;
+  font-weight: 700;
+  color: #111315;
+  cursor: default;
+}
+
+.zc-feature-tag:hover {
+  background-color: #ffffff;
+  border-color: #3c8527;
+}
+
+.zc-feature-tag::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%) translateY(4px);
+  width: 220px;
+  padding: 8px 10px;
+  background-color: #ffffff;
+  color: #111315;
+  border: 1px solid #54595d;
+  border-bottom: 3px solid #3c8527;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 50;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.zc-feature-tag:hover::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Aba 2: Sistemas e Mecânicas */
+.zc-mechanics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.zc-mechanic-card {
+  background-color: #ffffff;
+  border: 1px solid #b8bec6;
+  border-bottom: 3px solid #9aa1a9;
+  padding: 14px;
+}
+
+.zc-mechanic-card h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111315;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.zc-mechanic-card h4 i {
+  color: #3c8527;
+}
+
+.zc-mechanic-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #202122;
+}
+
+/* Aba 3: Requisitos */
+.zc-req-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.zc-req-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.zc-req-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e4e7ec;
+  font-size: 13px;
+  color: #202122;
+}
+
+.zc-req-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.zc-req-list strong {
+  color: #111315;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+
+  .zc-detalhes-grid,
+  .zc-req-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zc-mechanics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .zc-gallery-box {
+    grid-template-columns: 1fr;
+  }
+
+  .zc-gallery-main {
+    height: 210px;
+  }
+
+  .zc-gallery-thumbs {
+    flex-direction: row;
+    height: 54px;
+  }
+
+  .zc-mechanics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   MULTI-SELETOR DE IMAGENS (CONTORNADO / ESTILO WIKI)
+   ========================================================== */
+.zc-media-carousel-box {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 16px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zc-carousel-stage {
+  position: relative;
+  width: 100%;
+  height: 410px;
+  background-color: #e4e7ec;
+  border: 1px solid #8c939b;
+  overflow: hidden;
+}
+
+.zc-carousel-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  display: block;
+}
+
+.zc-carousel-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 18px 14px;
+  background: linear-gradient(to top, rgba(15, 17, 20, 0.86) 0%, rgba(15, 17, 20, 0.45) 60%, rgba(15, 17, 20, 0) 100%);
+  pointer-events: none;
+}
+
+.zc-carousel-overlay p {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Barra inferior com setas nos cantos e miniaturas no centro */
+.zc-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.zc-carousel-arrow {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 1px solid #8c939b;
+  border-bottom: 3px solid #72777d;
+  color: #111315;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.zc-carousel-arrow:hover {
+  background-color: #eef1f5;
+  border-color: #54595d;
+}
+
+.zc-carousel-arrow:active {
+  transform: translateY(1px);
+  border-bottom-width: 2px;
+}
+
+.zc-carousel-thumbs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 0 1 auto;
+  max-width: calc(100% - 100px);
+  overflow-x: auto;
+  padding: 2px 0;
+  scrollbar-width: thin;
+}
+
+.zc-carousel-thumb {
+  position: relative;
+  width: 140px;
+  height: 78px;
+  flex-shrink: 0;
+  padding: 0;
+  background-color: #ffffff;
+  border: 2px solid #b8bec6;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.14s ease, border-color 0.14s ease;
+}
+
+.zc-carousel-thumb:hover {
+  opacity: 1;
+  border-color: #54595d;
+}
+
+.zc-carousel-thumb.is-active {
+  opacity: 1;
+  border: 2px solid #3c8527;
+  box-shadow: 0 0 0 1px #3c8527;
+}
+
+.zc-carousel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  display: block;
+}
+
+@media (max-width: 720px) {
+  .zc-carousel-stage {
+    height: 240px;
+  }
+
+  .zc-carousel-thumb {
+    width: 104px;
+    height: 58px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   CARDS DE MODOS EXPANSÍVEIS COM PNG ACIMA (ESTILO CONTORNADO)
+   ========================================================== */
+.zc-modes-section {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 46px 16px 18px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zc-modes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+/* Card base */
+.zc-mode-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-left-width: 5px;
+  border-bottom-width: 5px;
+  padding: 44px 18px 14px;
+  text-align: center;
+}
+
+/* Variantes de borda lateral + inferior inspiradas na referência */
+.zc-mode--orange {
+  border-left-color: #b86b24;
+  border-bottom-color: #b86b24;
+}
+
+.zc-mode--purple {
+  border-left-color: #7c4dff;
+  border-bottom-color: #7c4dff;
+}
+
+.zc-mode--blue {
+  border-left-color: #0077e6;
+  border-bottom-color: #0077e6;
+}
+
+/* PNG acima de cada card */
+.zc-mode-icon-badge {
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 64px;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.zc-mode--orange .zc-mode-icon-badge {
+  border-bottom-color: #b86b24;
+}
+
+.zc-mode--purple .zc-mode-icon-badge {
+  border-bottom-color: #7c4dff;
+}
+
+.zc-mode--blue .zc-mode-icon-badge {
+  border-bottom-color: #0077e6;
+}
+
+.zc-mode-png {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Selo PÚBLICO / PRIVADO no canto superior direito */
+.zc-mode-status {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #54595d;
+}
+
+.zc-mode-status i {
+  font-size: 10px;
+}
+
+/* Título e descrição */
+.zc-mode-title {
+  margin: 4px 0 8px;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: #c97a00;
+}
+
+.zc-mode-desc {
+  margin: 0 auto 16px;
+  max-width: 290px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #202122;
+}
+
+/* Tags de jogadores / plataforma */
+.zc-mode-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.zc-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  background-color: #f4f5f7;
+  border: 1px solid #b8bec6;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+/* Seções expansíveis inferiores */
+.zc-mode-accordions {
+  margin-top: auto;
+  text-align: left;
+  border-top: 1px solid #d8dce2;
+}
+
+.zc-mode-acc-item {
+  border-bottom: 1px solid #d8dce2;
+}
+
+.zc-mode-acc-item:last-child {
+  border-bottom: none;
+}
+
+.zc-mode-acc-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 4px;
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #111315;
+  cursor: pointer;
+}
+
+.zc-mode-acc-trigger:hover {
+  color: #2a641c;
+}
+
+.zc-mode-acc-trigger i {
+  font-size: 11px;
+  color: #54595d;
+  transition: transform 0.16s ease;
+}
+
+.zc-mode-acc-trigger[aria-expanded="true"] i {
+  transform: rotate(180deg);
+  color: #111315;
+}
+
+.zc-mode-acc-panel {
+  padding: 0 4px 12px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #2c3034;
+}
+
+.zc-mode-acc-panel p {
+  margin: 0;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+  .zc-modes-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   SISTEMA DE TOOLTIPS - CONTORNADO / ESTILO CLARO COM TEXTO ESCURO
+   ========================================================== */
+.zc-tooltip-demo-box {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 18px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zc-tt-group {
+  margin-bottom: 18px;
+}
+
+.zc-tt-group:last-child {
+  margin-bottom: 0;
+}
+
+.zc-tt-group-title {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #c8cbd1;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-tt-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.zc-tt-inline-row {
+  gap: 14px;
+}
+
+.zc-tt-inline-text {
+  font-size: 13px;
+  color: #202122;
+}
+
+/* Palavra sublinhada com tooltip */
+.zc-tt-word {
+  position: relative;
+  color: #1d4d13;
+  font-weight: 700;
+  border-bottom: 2px dotted #3c8527;
+  cursor: pointer;
+}
+
+/* Botões contornados em estilo claro */
+.zc-tt-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 14px;
+  background-color: #ffffff;
+  border: 1px solid #8c939b;
+  border-bottom: 3px solid #72777d;
+  color: #111315;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.zc-tt-btn:hover,
+.zc-tt-btn:focus-visible {
+  background-color: #eef1f5;
+  border-color: #54595d;
+  outline: none;
+}
+
+.zc-tt-btn:active {
+  transform: translateY(1px);
+  border-bottom-width: 2px;
+}
+
+/* Base do balão de tooltip */
+[data-tip] {
+  position: relative;
+}
+
+[data-tip]::before,
+[data-tip]::after {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 90;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+[data-tip]::after {
+  content: attr(data-tip);
+  width: max-content;
+  max-width: 230px;
+  padding: 7px 11px;
+  background-color: #1e2124;
+  color: #ffffff;
+  border: 1px solid #0f1113;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-transform: none;
+  letter-spacing: normal;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+[data-tip]::before {
+  content: '';
+  border: 6px solid transparent;
+}
+
+/* Direções */
+.zc-tt-top::after {
+  left: 50%;
+  bottom: calc(100% + 9px);
+  transform: translateX(-50%) translateY(4px);
+}
+
+.zc-tt-top::before {
+  left: 50%;
+  bottom: calc(100% - 3px);
+  transform: translateX(-50%);
+  border-top-color: #1e2124;
+}
+
+.zc-tt-bottom::after {
+  left: 50%;
+  top: calc(100% + 9px);
+  transform: translateX(-50%) translateY(-4px);
+}
+
+.zc-tt-bottom::before {
+  left: 50%;
+  top: calc(100% - 3px);
+  transform: translateX(-50%);
+  border-bottom-color: #1e2124;
+}
+
+.zc-tt-left::after {
+  right: calc(100% + 9px);
+  top: 50%;
+  transform: translateY(-50%) translateX(4px);
+}
+
+.zc-tt-left::before {
+  right: calc(100% - 3px);
+  top: 50%;
+  transform: translateY(-50%);
+  border-left-color: #1e2124;
+}
+
+.zc-tt-right::after {
+  left: calc(100% + 9px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+}
+
+.zc-tt-right::before {
+  left: calc(100% - 3px);
+  top: 50%;
+  transform: translateY(-50%);
+  border-right-color: #1e2124;
+}
+
+/* Ativação no hover / focus / classe .is-open */
+[data-tip]:hover::before,
+[data-tip]:hover::after,
+[data-tip]:focus-visible::before,
+[data-tip]:focus-visible::after,
+[data-tip].is-open::before,
+[data-tip].is-open::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+.zc-tt-top:hover::after,
+.zc-tt-top:focus-visible::after,
+.zc-tt-top.is-open::after {
+  transform: translateX(-50%) translateY(0);
+}
+
+.zc-tt-bottom:hover::after,
+.zc-tt-bottom:focus-visible::after,
+.zc-tt-bottom.is-open::after {
+  transform: translateX(-50%) translateY(0);
+}
+
+.zc-tt-left:hover::after,
+.zc-tt-left:focus-visible::after,
+.zc-tt-left.is-open::after {
+  transform: translateY(-50%) translateX(0);
+}
+
+.zc-tt-right:hover::after,
+.zc-tt-right:focus-visible::after,
+.zc-tt-right.is-open::after {
+  transform: translateY(-50%) translateX(0);
+}
+
+/* Temas de cor dos tooltips */
+.zc-theme-success::after {
+  background-color: #2d6a1e;
+  border-color: #183d10;
+  color: #ffffff;
+}
+
+.zc-theme-success.zc-tt-top::before {
+  border-top-color: #2d6a1e;
+}
+
+.zc-theme-danger::after {
+  background-color: #d9300f;
+  border-color: #8f1b05;
+  color: #ffffff;
+}
+
+.zc-theme-danger.zc-tt-top::before {
+  border-top-color: #d9300f;
+}
+
+.zc-theme-warning::after {
+  background-color: #f2b705;
+  border-color: #9e7600;
+  color: #111315;
+}
+
+.zc-theme-warning.zc-tt-top::before {
+  border-top-color: #f2b705;
+}
+
+.zc-theme-info::after {
+  background-color: #1967d2;
+  border-color: #0f428a;
+  color: #ffffff;
+}
+
+.zc-theme-info.zc-tt-top::before {
+  border-top-color: #1967d2;
+}
+
+.zc-theme-glass::after {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-color: #7d858e;
+  color: #111315;
+  backdrop-filter: blur(6px);
+}
+
+.zc-theme-glass.zc-tt-top::before {
+  border-top-color: #7d858e;
+}
+
+/* Tamanho gigante e animações */
+.zc-size-large::after {
+  max-width: 310px;
+  padding: 12px 15px;
+  font-size: 13px;
+}
+
+.zc-anim-fast::before,
+.zc-anim-fast::after {
+  transition-duration: 0.08s;
+}
+
+@keyframes zcBounceTip {
+
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  45% {
+    transform: translateX(-50%) translateY(-6px);
+  }
+}
+
+.zc-anim-bounce.zc-tt-top:hover::after,
+.zc-anim-bounce.zc-tt-top:focus-visible::after {
+  animation: zcBounceTip 0.45s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ALERTAS, BADGES, BREADCRUMB E AVATARES (ESTILO CLARO / CONTORNADO)
+   ========================================================== */
+.zc-ui-kit-box {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 16px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 1. Banners de alerta */
+.zc-alerts-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.zc-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid #a2a9b1;
+  border-left-width: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111315;
+}
+
+.zc-alert--success {
+  background-color: #edf7ed;
+  border-color: #7eb874;
+  border-left-color: #2e7d1f;
+  color: #163b10;
+}
+
+.zc-alert--warning {
+  background-color: #fff4e8;
+  border-color: #d98236;
+  border-left-color: #c84b11;
+  color: #4a1c06;
+}
+
+.zc-alert-close {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: inherit;
+  opacity: 0.7;
+  cursor: pointer;
+  padding: 2px 6px;
+  font-size: 12px;
+}
+
+.zc-alert-close:hover {
+  opacity: 1;
+}
+
+/* 2. Badges */
+.zc-badges-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.zc-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.zc-badge--vip {
+  background-color: #0097a7;
+  border-color: #006978;
+  color: #ffffff;
+}
+
+.zc-badge--new {
+  background-color: #d84315;
+  border-color: #9a2a08;
+  color: #ffffff;
+}
+
+.zc-badge--member {
+  background-color: #ffffff;
+  border-color: #8c939b;
+  color: #111315;
+}
+
+/* 3. Breadcrumb + Pilha de avatares */
+.zc-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #c8cbd1;
+}
+
+.zc-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: #3a3f45;
+}
+
+.zc-breadcrumb a {
+  color: #1f5c99;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.zc-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.zc-breadcrumb-current {
+  font-weight: 800;
+  color: #111315;
+}
+
+.zc-avatar-stack {
+  display: inline-flex;
+  align-items: center;
+}
+
+.zc-avatar-item,
+.zc-avatar-more {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #8c939b;
+  margin-left: -8px;
+  object-fit: cover;
+  background-color: #e4e7ec;
+}
+
+.zc-avatar-item:first-child {
+  margin-left: 0;
+}
+
+.zc-avatar-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #111315;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   DROPDOWN LINKS ÚTEIS + TABELA VIP (ESTILO CLARO / CONTORNADO)
+   ========================================================== */
+.zc-dropdown-table-box {
+  width: 100%;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  border-bottom: 4px solid #8c939b;
+  padding: 16px;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 1. Dropdown */
+.zc-dropdown-wrap {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.zc-dropdown-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  background-color: #3c8527;
+  border: 1px solid #1d4d13;
+  border-bottom: 3px solid #14380d;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.zc-dropdown-btn:hover,
+.zc-dropdown-btn:focus-visible {
+  background-color: #46962e;
+  outline: none;
+}
+
+.zc-dropdown-btn[aria-expanded="true"] {
+  background-color: #54c41c;
+  border-color: #2d7a0a;
+  border-bottom-color: #1f5706;
+  color: #111315;
+}
+
+.zc-dropdown-btn i {
+  font-size: 11px;
+  transition: transform 0.15s ease;
+}
+
+.zc-dropdown-btn[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+
+.zc-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 195px;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background-color: #ffffff;
+  border: 1px solid #8c939b;
+  border-bottom: 3px solid #72777d;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  z-index: 40;
+}
+
+.zc-dropdown-menu[hidden] {
+  display: none;
+}
+
+.zc-dropdown-menu li {
+  border-bottom: 1px solid #e4e7ec;
+}
+
+.zc-dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.zc-dropdown-menu a {
+  display: block;
+  padding: 10px 14px;
+  color: #111315;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.zc-dropdown-menu a:hover {
+  background-color: #eef1f5;
+  color: #1d4d13;
+}
+
+/* 2. Tabela de Pacotes VIP */
+.zc-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background-color: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-bottom: 3px solid #8c939b;
+}
+
+.zc-vip-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.zc-vip-table thead th {
+  padding: 12px 16px;
+  background-color: #eef1f5;
+  border-bottom: 2px solid #a2a9b1;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zc-vip-table tbody td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #d8dce2;
+  color: #202122;
+}
+
+.zc-vip-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.zc-vip-table tbody tr:hover td {
+  background-color: #f8f9fa;
+}
+
+.zc-col-strong {
+  font-weight: 800;
+  color: #111315;
+}
+
+.zc-col-price {
+  font-weight: 700;
+  color: #1d4d13;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ÚLTIMAS NOTÍCIAS — CONTORNO PADRÃO WIKI CLARA (IMAGEM REF.)
+   ========================================================== */
+.zwk-ln-section.zwk-ln-wiki-frame {
+  width: 100%;
+  padding: 22px 24px 24px;
+  background-color: #ffffff;
+  border: 1px solid #3a3d42;
+  box-shadow: 0 2px 0 #7b8188;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame,
+.zwk-ln-section.zwk-ln-wiki-frame *,
+.zwk-ln-section.zwk-ln-wiki-frame *::before,
+.zwk-ln-section.zwk-ln-wiki-frame *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-heading {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #111315;
+  line-height: 1.2;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #2f6f1e;
+  text-decoration: none;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-all-link:hover {
+  text-decoration: underline;
+}
+
+/* Grid principal: banner grande à esquerda + secundários empilhados à direita */
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* Banner principal grande sem bordas extras internas */
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 410px;
+  background-color: #141619;
+  border: 0;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.28s ease, filter 0.25s ease;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-card:hover .zwk-ln-hero-img {
+  transform: scale(1.03);
+  filter: brightness(0.92);
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-caption {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 36px 18px 16px 110px;
+  background: linear-gradient(to top,
+      rgba(15, 17, 20, 0.9) 0%,
+      rgba(15, 17, 20, 0.52) 65%,
+      rgba(15, 17, 20, 0) 100%);
+  color: #ffffff;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-sub {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #e2e6ec;
+}
+
+/* Tag no canto inferior esquerdo da imagem */
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-badge {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 3;
+  padding: 3px 7px;
+  background-color: #16181b;
+  border: 0;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-badge--sm {
+  left: 10px;
+  bottom: 10px;
+  font-size: 9.5px;
+  padding: 2px 6px;
+}
+
+/* Coluna de cards secundários à direita */
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-secondary-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  background-color: transparent;
+  border: 0;
+  text-decoration: none;
+  color: #111315;
+  overflow: hidden;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-thumb {
+  position: relative;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 128px;
+  background-color: #181a1e;
+  border: 0;
+  overflow: hidden;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-card:hover .zwk-ln-sub-img {
+  transform: scale(1.04);
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-body {
+  padding: 9px 2px 4px;
+  background-color: transparent;
+  flex-shrink: 0;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-title {
+  margin: 0 0 3px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  color: #111315;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-card:hover .zwk-ln-sub-title {
+  text-decoration: underline;
+}
+
+.zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.38;
+  color: #202327;
+}
+
+/* Responsivo para mobile */
+@media (max-width: 900px) {
+  .zwk-ln-section.zwk-ln-wiki-frame {
+    padding: 16px 14px 18px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-card {
+    min-height: 270px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-caption {
+    padding: 28px 14px 14px 86px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-title {
+    font-size: 16px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-secondary-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-sub-thumb {
+    min-height: 110px;
+  }
+}
+
+@media (max-width: 560px) {
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-heading {
+    font-size: 18px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-hero-card {
+    min-height: 230px;
+  }
+
+  .zwk-ln-section.zwk-ln-wiki-frame .zwk-ln-secondary-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   O QUE DIZEM NOSSOS JOGADORES — CINZA CLARO WIKI + TÍTULOS PRETOS
+   ========================================================== */
+.zwk-rev-section.zwk-rev-gray-wiki {
+  width: 100%;
+  padding: 28px 24px 30px;
+  background-color: #d8dde3;
+  border: 1px solid #8c939b;
+  box-shadow: 0 2px 0 #9aa1a9;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki,
+.zwk-rev-section.zwk-rev-gray-wiki *,
+.zwk-rev-section.zwk-rev-gray-wiki *::before,
+.zwk-rev-section.zwk-rev-gray-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-heading {
+  margin: 0 0 6px;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #0d0e10;
+  line-height: 1.18;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-subtitle {
+  margin: 0;
+  font-size: 12.5px;
+  color: #3a4048;
+  line-height: 1.4;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Card em tom cinza claro com hover animado */
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #eef1f5;
+  border-top: 2px solid #9aa2ac;
+  border-left: 1px solid #c3cad2;
+  border-right: 1px solid #c3cad2;
+  border-bottom: 1px solid #c3cad2;
+  overflow: hidden;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.22s ease,
+    border-top-color 0.22s ease,
+    box-shadow 0.24s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover,
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:focus-visible {
+  transform: translateY(-5px);
+  background-color: #f7f9fb;
+  box-shadow: 0 12px 22px -12px rgba(17, 19, 21, 0.24);
+  outline: none;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  background-color: #dde3ea;
+  color: #1c2026;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-chip {
+  background-color: rgba(60, 133, 39, 0.16);
+  color: #245c14;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10.5px;
+  color: #3c8527;
+  transition: transform 0.22s ease, color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-rating {
+  transform: scale(1.06);
+  color: #2c681c;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-quote-mark {
+  position: absolute;
+  top: 44px;
+  right: 16px;
+  font-size: 24px;
+  color: rgba(17, 19, 21, 0.08);
+  pointer-events: none;
+  transition: transform 0.26s ease, color 0.22s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-quote-mark {
+  transform: translateY(-3px) scale(1.08);
+  color: rgba(60, 133, 39, 0.22);
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-quote {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 18px;
+  padding-right: 22px;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.55;
+  color: #1f2328;
+  transition: color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-quote {
+  color: #0d0e10;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #c8cfd8;
+  margin-bottom: 16px;
+  transition: background-color 0.22s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-divider {
+  background-color: #aeb7c2;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-author {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-avatar {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border: 2px solid #cceec2;
+  transition: transform 0.24s ease, border-color 0.22s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-avatar {
+  transform: scale(1.06);
+  border-color: #27800ee0;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-author-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+/* Nome do jogador em preto */
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-name {
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: #0d0e10;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-role {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  color: #2f6f1e;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-detail {
+  font-size: 11px;
+  color: #4c535c;
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover .zwk-rev-detail {
+  color: #2a2f35;
+}
+
+@media (max-width: 900px) {
+  .zwk-rev-section.zwk-rev-gray-wiki {
+    padding: 20px 14px 22px;
+  }
+
+  .zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-heading {
+    font-size: 20px;
+  }
+
+  .zwk-rev-section.zwk-rev-gray-wiki .zwk-rev-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+
+
+
+
+
+
+/* ==========================================================
+   O QUE DIZEM NOSSOS JOGADORES — AVATARES MINECRAFT + CONTORNO LIMPO
+   ========================================================== */
+.zwk-rev-section.zwk-rev-wiki-avatars {
+  width: 100%;
+  padding: 28px 24px 30px;
+  background-color: #f8f9fa;
+  border: 1px solid #8c939b;
+  box-shadow: 0 2px 0 #7b8188;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars,
+.zwk-rev-section.zwk-rev-wiki-avatars *,
+.zwk-rev-section.zwk-rev-wiki-avatars *::before,
+.zwk-rev-section.zwk-rev-wiki-avatars *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-heading {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.2;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Card simples com hover animado */
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 20px;
+  background-color: #ffffff;
+  border-top: 2px solid #c8cfd8;
+  border-left: 1px solid #d4dae2;
+  border-right: 1px solid #d4dae2;
+  border-bottom: 1px solid #d4dae2;
+  transition:
+    transform 0.2s ease,
+    border-top-color 0.2s ease,
+    box-shadow 0.22s ease,
+    background-color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:hover,
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:focus-visible {
+  transform: translateY(-4px);
+  background-color: #fcfdfd;
+  border-top-color: #55606e;
+  box-shadow: 0 10px 20px -12px rgba(17, 19, 21, 0.22);
+  outline: none;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-quote-mark {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-size: 20px;
+  color: rgba(17, 19, 21, 0.1);
+  pointer-events: none;
+  transition: transform 0.22s ease, color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:hover .zwk-rev-quote-mark {
+  transform: translateY(-2px) scale(1.08);
+  color: rgba(17, 19, 21, 0.24);
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-quote {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 20px;
+  padding-right: 22px;
+  font-size: 13.5px;
+  font-style: italic;
+  line-height: 1.55;
+  color: #1f2328;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e1e6ec;
+  margin-bottom: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:hover .zwk-rev-divider {
+  background-color: #c2cad4;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Avatar Minecraft grande, destacado e sem borda verde exagerada */
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-avatar {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  image-rendering: pixelated;
+  display: block;
+  flex-shrink: 0;
+  background-color: #eef1f5;
+  border: 1px solid #b6bec8;
+  box-shadow: 0 4px 10px rgba(17, 19, 21, 0.12);
+  transition: transform 0.22s ease, border-color 0.2s ease, box-shadow 0.22s ease;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:hover .zwk-rev-avatar {
+  transform: scale(1.06);
+  border-color: #6f7782;
+  box-shadow: 0 6px 14px rgba(17, 19, 21, 0.18);
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-author-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-name {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: #111315;
+}
+
+.zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-role {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.25;
+  color: #2f6f1e;
+}
+
+@media (max-width: 900px) {
+  .zwk-rev-section.zwk-rev-wiki-avatars {
+    padding: 20px 14px 22px;
+  }
+
+  .zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-heading {
+    font-size: 20px;
+  }
+
+  .zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-avatar {
+    width: 64px;
+    height: 64px;
+  }
+
+  .zwk-rev-section.zwk-rev-wiki-avatars .zwk-rev-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+
+
+
+
+
+
+
+/* ==========================================================
+   META DO SERVIDOR DISCORD — RISQUINHOS, PRECISÃO E INFO COMPLETA
+   ========================================================== */
+.zwk-dgoal-box.zwk-dgoal-framed {
+  width: 100%;
+  padding: 36px 34px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  outline: 1px solid #c2cad4;
+  outline-offset: -9px;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed,
+.zwk-dgoal-box.zwk-dgoal-framed *,
+.zwk-dgoal-box.zwk-dgoal-framed *::before,
+.zwk-dgoal-box.zwk-dgoal-framed *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 12px 14px;
+}
+
+/* Cabeçalho */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  flex: 1 1 420px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-icon-box {
+  width: 58px;
+  height: 58px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #3c8527;
+  font-size: 26px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-guild-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-heading-col {
+  min-width: 0;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-kicker-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-kicker {
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2f6f1e;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-invite-tag {
+  padding: 2px 7px;
+  background-color: #eef1f5;
+  border: 1px solid #c2cad4;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #3a4048;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-title {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-sub {
+  margin: 0;
+  font-size: 13px;
+  color: #4a5058;
+  line-height: 1.4;
+}
+
+/* Métricas principais */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stats {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #b8c0ca;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #2f343a;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stat strong {
+  color: #111315;
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stat--online i {
+  font-size: 8.5px;
+  color: #3c8527;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stat i {
+  color: #54595d;
+}
+
+/* Faixa de informações do servidor */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 14px;
+  background-color: #f8f9fa;
+  border: 1px solid #d0d6de;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-label {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5a616a;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-value {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #111315;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Área da barra e risquinhos */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-track-zone {
+  margin-bottom: 28px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-pointer-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-callout {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 220px;
+  padding: 13px 24px 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #9aa3ae;
+  border-bottom: 4px solid #3c8527;
+  box-shadow: 0 8px 20px -12px rgba(17, 19, 21, 0.28);
+  text-align: center;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-callout::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -9px;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #3c8527;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-callout-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #4a5058;
+  margin-bottom: 3px;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-callout-value {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-callout-extra {
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #2f6f1e;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-ruler-wrap {
+  width: 100%;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-bar-bg {
+  position: relative;
+  width: 100%;
+  height: 22px;
+  background-color: #e4e9ef;
+  border: 1px solid #9aa3ae;
+  overflow: visible;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-bar-fill {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #2f6f1e 0%, #3c8527 65%, #55b838 100%);
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-bar-knob {
+  position: absolute;
+  top: 50%;
+  right: -7px;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 30px;
+  background-color: #3c8527;
+  border: 1px solid #1b3f11;
+  box-shadow: 0 2px 6px rgba(17, 19, 21, 0.25);
+}
+
+/* Risquinhos sobre a barra */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-ticks {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-tick {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  transform: translateX(-50%);
+  background-color: rgba(17, 19, 21, 0.55);
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-tick--minor {
+  top: 3px;
+  bottom: 3px;
+  width: 1px;
+  background-color: rgba(17, 19, 21, 0.32);
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-scale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #4a5058;
+  letter-spacing: 0.04em;
+}
+
+/* Rodapé */
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #dce2e8;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-footer-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #4a5058;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-footer-note i {
+  color: #3c8527;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background-color: #3c8527;
+  border: 1px solid #2b641a;
+  border-bottom: 4px solid #224f14;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-cta:hover {
+  background-color: #327220;
+  transform: translateY(-2px);
+}
+
+.zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-cta:active {
+  transform: translateY(0);
+}
+
+/* Responsivo */
+@media (max-width: 960px) {
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .zwk-dgoal-box.zwk-dgoal-framed {
+    padding: 20px 16px;
+    outline-offset: -5px;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-inner {
+    padding: 6px;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-title {
+    font-size: 19px;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-meta-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stats {
+    width: 100%;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-stat {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .zwk-dgoal-box.zwk-dgoal-framed .zwk-dgoal-cta {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ESCOLHA SUA JORNADA — CSS COMPLETO (BOTÃO 3D ISOLADO)
+   ========================================================== */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered {
+  width: 100%;
+  padding: 46px 44px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered,
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered *,
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered *::before,
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 22px;
+}
+
+/* Cabeçalho centralizado */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-accent-bar {
+  width: 5px;
+  height: 24px;
+  background-color: #3c8527;
+  flex-shrink: 0;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-heading {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-sub {
+  margin: 0;
+  max-width: 640px;
+  font-size: 13px;
+  color: #4a5058;
+  line-height: 1.4;
+}
+
+/* Grade de 2 colunas */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  align-items: stretch;
+}
+
+/* Cartão centralizado */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: 36px 26px 28px;
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  border-top: 3px solid #54595d;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    background-color 0.2s ease;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card:hover,
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card:focus-visible {
+  transform: translateY(-4px);
+  background-color: #ffffff;
+  border-color: #6f7782;
+  border-top-color: #3c8527;
+  box-shadow: 0 12px 24px -12px rgba(17, 19, 21, 0.22);
+  outline: none;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card.is-featured {
+  background-color: #fcfdfd;
+  border-color: #c7981b;
+  border-top: 3px solid #e5b324;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card.is-featured:hover,
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card.is-featured:focus-visible {
+  border-color: #b58612;
+  border-top-color: #e5b324;
+  box-shadow: 0 12px 26px -12px rgba(181, 134, 18, 0.28);
+}
+
+/* Tag reta centralizada no topo */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-ribbon {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 14px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  white-space: nowrap;
+  border: 1px solid rgba(17, 19, 21, 0.22);
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-ribbon--neutral {
+  background-color: #e4e9ef;
+  color: #111315;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-ribbon--gold {
+  background-color: #f2be29;
+  color: #111315;
+}
+
+/* Cabeçalho do plano centralizado */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-top {
+  width: 100%;
+  text-align: center;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-plan-name {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.2;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-price-wrap {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-price {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  color: #111315;
+  line-height: 1.05;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-period {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4a5058;
+}
+
+/* Duas colunas internas: esquerda (check) e direita (x) */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-cols {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+  align-items: start;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-col {
+  list-style: none;
+  margin: 0;
+  padding: 14px 12px;
+  background-color: #ffffff;
+  border: 1px solid #dce2e8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-col-heading {
+  width: 100%;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e6ebf0;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #4a5058;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-feature {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-feature.is-yes {
+  color: #111315;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-feature.is-yes i {
+  color: #2f6f1e;
+  font-size: 12.5px;
+  flex-shrink: 0;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-feature.is-no {
+  color: #6a727c;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-feature.is-no i {
+  color: #c62828;
+  font-size: 12.5px;
+  flex-shrink: 0;
+}
+
+/* Botões — efeito 3D isolado sem alterar altura ou puxar o layout */
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-action-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 48px;
+  align-items: center;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn {
+  width: 100%;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 20px;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  will-change: transform, box-shadow;
+  transition: transform 0.09s ease, box-shadow 0.09s ease, background-color 0.14s ease;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn:hover {
+  transform: translateY(-2px);
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn:active {
+  transform: translateY(2px);
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--secondary {
+  background-color: #e4e9ef;
+  border: 1px solid #9aa3ae;
+  box-shadow: 0 4px 0 #54595d;
+  color: #111315;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--secondary:hover {
+  background-color: #d8e0e9;
+  box-shadow: 0 6px 0 #54595d;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--secondary:active {
+  box-shadow: 0 1px 0 #54595d;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--gold {
+  background-color: #f2be29;
+  border: 1px solid #b58612;
+  box-shadow: 0 4px 0 #8c6509;
+  color: #111315;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--gold:hover {
+  background-color: #e6b21a;
+  box-shadow: 0 6px 0 #8c6509;
+}
+
+.zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-btn--gold:active {
+  box-shadow: 0 1px 0 #8c6509;
+}
+
+/* Responsivo */
+@media (max-width: 820px) {
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered {
+    padding: 28px 22px;
+    outline-offset: -8px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-inner {
+    padding: 10px 8px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-heading {
+    font-size: 20px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-cols {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-card {
+    padding: 32px 18px 22px;
+  }
+
+  .zwk-jrn-box.zwk-jrn-wiki.zwk-jrn-centered .zwk-jrn-price {
+    font-size: 30px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   TABS SIMPLES — WIKI CLARA + MOLDURA QUADRADA
+   ========================================================== */
+.zwk-tab-box.zwk-tab-wiki {
+  width: 100%;
+  padding: 40px 38px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-tab-box.zwk-tab-wiki,
+.zwk-tab-box.zwk-tab-wiki *,
+.zwk-tab-box.zwk-tab-wiki *::before,
+.zwk-tab-box.zwk-tab-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+/* Barra de abas */
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-tablist {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background-color: #eef1f5;
+  border: 1px solid #aeb6c0;
+  border-bottom: none;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 18px;
+  background-color: #eef1f5;
+  border: none;
+  border-right: 1px solid #c2cad4;
+  border-bottom: 3px solid #c2cad4;
+  color: #4a5058;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-btn:last-child {
+  border-right: none;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-btn:hover {
+  background-color: #dadada;
+  color: #111315;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-btn.is-active {
+  background-color: #bbbbbb;
+  color: #111315;
+}
+
+/* Área de conteúdo */
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-panels {
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  padding: 32px 30px;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-panel {
+  display: none;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-panel.is-active {
+  display: block;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-panel-title {
+  margin: 0 0 8px;
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.2;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-panel-sub {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: #4a5058;
+  line-height: 1.45;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  font-size: 14px;
+  color: #111315;
+  line-height: 1.5;
+}
+
+.zwk-tab-box.zwk-tab-wiki .zwk-tab-list--bullet {
+  list-style-type: square;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .zwk-tab-box.zwk-tab-wiki {
+    padding: 24px 18px;
+    outline-offset: -7px;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-inner {
+    padding: 6px;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-tablist {
+    grid-template-columns: 1fr;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-btn {
+    border-right: none;
+    border-bottom: 1px solid #c2cad4;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-btn.is-active {
+    border-bottom: 3px solid #3c8527;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-panels {
+    padding: 22px 18px;
+  }
+
+  .zwk-tab-box.zwk-tab-wiki .zwk-tab-panel-title {
+    font-size: 18px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   DESCUBRA NOSSOS MODOS — WIKI CLARA + HOVER RETO
+   ========================================================== */
+.zwk-mod-box.zwk-mod-wiki {
+  width: 100%;
+  padding: 40px 38px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-mod-box.zwk-mod-wiki,
+.zwk-mod-box.zwk-mod-wiki *,
+.zwk-mod-box.zwk-mod-wiki *::before,
+.zwk-mod-box.zwk-mod-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+/* Cabeçalho */
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-accent-bar {
+  width: 5px;
+  height: 24px;
+  background-color: #3c8527;
+  flex-shrink: 0;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-heading {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #2f6f1e;
+  text-decoration: none;
+  transition: color 0.14s ease;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-all-link:hover {
+  color: #1f4d13;
+  text-decoration: underline;
+}
+
+/* Grade de 4 colunas */
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+/* Cartão — sobe reto sem inclinação ou deslocamento lateral */
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  border-top: 3px solid #54595d;
+  cursor: pointer;
+  transform-origin: center center;
+  transform: translateY(0) rotate(0deg) skew(0deg);
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.2s ease,
+    background-color 0.18s ease;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:hover,
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:focus-visible {
+  transform: translateY(-4px) rotate(0deg) skew(0deg) !important;
+  background-color: #ffffff;
+  border-color: #54595d;
+  border-top-color: #3c8527;
+  box-shadow: 0 10px 20px -12px rgba(17, 19, 21, 0.22);
+  outline: none;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #e4e9ef;
+  border-bottom: 1px solid #d0d6de;
+  overflow: hidden;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform-origin: center center;
+  transform: scale(1);
+  transition: transform 0.25s ease;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:hover .zwk-mod-img,
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:focus-visible .zwk-mod-img {
+  transform: scale(1.03);
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 18px 18px 16px;
+  background-color: #eef1f5;
+  transition: background-color 0.18s ease;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:hover .zwk-mod-body,
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:focus-visible .zwk-mod-body {
+  background-color: #f4f6f9;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card-title {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.2;
+  transition: color 0.16s ease;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card:hover .zwk-mod-card-title {
+  color: #2f6f1e;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-card-desc {
+  margin: 0 0 18px;
+  font-size: 12.5px;
+  color: #4a5058;
+  line-height: 1.45;
+  flex: 1 1 auto;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #d8dee6;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-platforms {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #54595d;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-tag,
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-tag-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4a5058;
+}
+
+.zwk-mod-box.zwk-mod-wiki .zwk-mod-tag-icon i {
+  font-size: 11px;
+  color: #54595d;
+}
+
+/* Responsivo */
+@media (max-width: 1120px) {
+  .zwk-mod-box.zwk-mod-wiki .zwk-mod-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .zwk-mod-box.zwk-mod-wiki {
+    padding: 26px 20px;
+    outline-offset: -7px;
+  }
+
+  .zwk-mod-box.zwk-mod-wiki .zwk-mod-inner {
+    padding: 8px;
+  }
+
+  .zwk-mod-box.zwk-mod-wiki .zwk-mod-heading {
+    font-size: 20px;
+  }
+
+  .zwk-mod-box.zwk-mod-wiki .zwk-mod-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ATALHOS — WIKI CLARA + HOVER VERDE FRENÉTICO CONTIDO
+   ========================================================== */
+.zwk-shc-box.zwk-shc-wiki {
+  width: 100%;
+  padding: 36px 34px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-shc-box.zwk-shc-wiki,
+.zwk-shc-box.zwk-shc-wiki *,
+.zwk-shc-box.zwk-shc-wiki *::before,
+.zwk-shc-box.zwk-shc-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 10px 14px;
+}
+
+/* Grade de 4 atalhos */
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+/* Item de atalho */
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 62px;
+  padding: 16px 20px;
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  border-bottom: 3px solid #54595d;
+  color: #111315;
+  text-decoration: none;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    background-color 0.14s ease,
+    border-color 0.14s ease,
+    color 0.14s ease,
+    box-shadow 0.14s ease;
+}
+
+/* Varredura de brilho verde dentro do próprio botão */
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.32),
+      transparent);
+  pointer-events: none;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:hover,
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:focus-visible {
+  background-color: #3c8527;
+  border-color: #245716;
+  border-bottom-color: #183c0e;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(60, 133, 39, 0.25);
+  animation: zwkShortcutFrenzy 0.34s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  outline: none;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:hover::before,
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:focus-visible::before {
+  animation: zwkShortcutSweep 0.65s linear infinite;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:hover .zwk-shc-icon,
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:focus-visible .zwk-shc-icon {
+  color: #ffffff;
+  animation: zwkShortcutIconJitter 0.22s linear infinite;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-item:active {
+  animation: none;
+  background-color: #2d661c;
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-icon {
+  position: relative;
+  z-index: 1;
+  font-size: 16px;
+  color: #3c8527;
+  flex-shrink: 0;
+  transition: color 0.14s ease;
+}
+
+.zwk-shc-box.zwk-shc-wiki .zwk-shc-label {
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .zwk-shc-box.zwk-shc-wiki .zwk-shc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .zwk-shc-box.zwk-shc-wiki {
+    padding: 24px 18px;
+  }
+
+  .zwk-shc-box.zwk-shc-wiki .zwk-shc-inner {
+    padding: 6px;
+  }
+
+  .zwk-shc-box.zwk-shc-wiki .zwk-shc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+section#zwkBannerVerde.zwk-banner-verde {
+  display: block !important;
+  width: 100% !important;
+  min-height: 220px !important;
+  padding: 54px 40px !important;
+  background: #3c8527 none !important;
+  background-color: #3c8527 !important;
+  border-top: 2px solid #245716 !important;
+  border-bottom: 2px solid #245716 !important;
+  border-left: none !important;
+  border-right: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  color: #ffffff !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+section#zwkBannerVerde.zwk-banner-verde,
+section#zwkBannerVerde.zwk-banner-verde *,
+section#zwkBannerVerde.zwk-banner-verde *::before,
+section#zwkBannerVerde.zwk-banner-verde *::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+  background: transparent !important;
+}
+
+section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__titulo {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__texto {
+  margin: 0;
+  max-width: 740px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.95) !important;
+  background: transparent !important;
+}
+
+@media (max-width: 768px) {
+  section#zwkBannerVerde.zwk-banner-verde {
+    min-height: 185px !important;
+    padding: 38px 22px !important;
+  }
+
+  section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__container {
+    padding: 8px;
+  }
+
+  section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__titulo {
+    font-size: 22px;
+  }
+
+  section#zwkBannerVerde.zwk-banner-verde .zwk-banner-verde__texto {
+    font-size: 13px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   COMPARAR PLANOS + TOOLTIPS NOS ÍCONES "?" (WIKI CLARA)
+   ========================================================== */
+.zwk-rlm-box.zwk-rlm-wiki {
+  position: relative;
+  width: 100%;
+  padding: 40px 38px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki,
+.zwk-rlm-box.zwk-rlm-wiki *,
+.zwk-rlm-box.zwk-rlm-wiki *::before,
+.zwk-rlm-box.zwk-rlm-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+/* Cabeçalho e alternador de edição */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-accent-bar {
+  width: 5px;
+  height: 24px;
+  background-color: #3c8527;
+  flex-shrink: 0;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-heading {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-switcher {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab {
+  height: 48px;
+  padding: 0 18px;
+  background-color: #eef1f5;
+  border: 1px solid #9aa3ae;
+  box-shadow: 0 4px 0 #54595d;
+  color: #111315;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.09s ease, box-shadow 0.09s ease, background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab:hover {
+  background-color: #e2e7ed;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #54595d;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #54595d;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab.is-active {
+  background-color: #3c8527;
+  border-color: #245716;
+  box-shadow: 0 4px 0 #183c0e;
+  color: #ffffff;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab.is-active:hover {
+  background-color: #357622;
+  box-shadow: 0 6px 0 #183c0e;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tab.is-active:active {
+  box-shadow: 0 1px 0 #183c0e;
+}
+
+/* Subcabeçalho da tabela */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-panel {
+  display: none;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-panel.is-active {
+  display: block;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-subhead {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-sub-title {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.25;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-platform {
+  margin: 0;
+  font-size: 12.5px;
+  color: #4a5058;
+}
+
+/* Tabela comparativa */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #aeb6c0;
+  background-color: #f8f9fa;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  color: #111315;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table thead th {
+  padding: 15px 18px;
+  background-color: #e4e9ef;
+  border-bottom: 2px solid #9aa3ae;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  text-align: left;
+  color: #111315;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table thead th.is-center,
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody td.is-center {
+  text-align: center;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody tr {
+  border-bottom: 1px solid #dce2e8;
+  background-color: #f8f9fa;
+  transition: background-color 0.14s ease;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody tr:hover {
+  background-color: #ffffff;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody td {
+  padding: 15px 18px;
+  vertical-align: middle;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-feat-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* Botão "?" com efeito 3D isolado */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-qmark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  background-color: #e4e9ef;
+  border: 1px solid #7d8690;
+  box-shadow: 0 2px 0 #54595d;
+  color: #111315;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.14s ease;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-qmark:hover,
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-qmark:focus-visible,
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-qmark.is-open {
+  background-color: #3c8527;
+  border-color: #245716;
+  box-shadow: 0 2px 0 #183c0e;
+  color: #ffffff;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-qmark:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #183c0e;
+}
+
+/* Ícones de check e cross */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-check {
+  color: #2f6f1e;
+  font-size: 14px;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-cross {
+  color: #c62828;
+  font-size: 14px;
+}
+
+/* Tooltip flutuante */
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tooltip {
+  position: fixed;
+  z-index: 9999;
+  max-width: 280px;
+  padding: 10px 12px;
+  background-color: #111315;
+  border: 1px solid #54595d;
+  border-top: 3px solid #3c8527;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.45;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-tooltip.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .zwk-rlm-box.zwk-rlm-wiki {
+    padding: 26px 18px;
+  }
+
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-inner {
+    padding: 6px;
+  }
+
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-heading {
+    font-size: 20px;
+  }
+
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-switcher {
+    grid-template-columns: 1fr;
+  }
+
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-sub-title {
+    font-size: 15px;
+  }
+
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table thead th,
+  .zwk-rlm-box.zwk-rlm-wiki .zwk-rlm-table tbody td {
+    padding: 12px;
+    font-size: 12.5px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   DOWNLOADS DE TESTE + SUPORTE (PESQUISA + EXPANSÍVEIS)
+   ========================================================== */
+.zwk-sup-box.zwk-sup-wiki {
+  width: 100%;
+  padding: 40px 38px;
+  background-color: #ffffff;
+  border: 2px solid #54595d;
+  box-shadow: 0 4px 0 #8c939b;
+  border-radius: 0;
+  color: #111315;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.zwk-sup-box.zwk-sup-wiki,
+.zwk-sup-box.zwk-sup-wiki *,
+.zwk-sup-box.zwk-sup-wiki *::before,
+.zwk-sup-box.zwk-sup-wiki *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+/* Botões centrais */
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn {
+  min-height: 48px;
+  padding: 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.09s ease, box-shadow 0.09s ease, background-color 0.14s ease;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--primary {
+  background-color: #3c8527;
+  border: 1px solid #245716;
+  box-shadow: 0 4px 0 #183c0e;
+  color: #ffffff;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--primary:hover {
+  background-color: #357622;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #183c0e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #183c0e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--secondary {
+  background-color: #eef1f5;
+  border: 1px solid #9aa3ae;
+  box-shadow: 0 4px 0 #54595d;
+  color: #111315;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--secondary:hover {
+  background-color: #e2e7ed;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #54595d;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn--secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #54595d;
+}
+
+/* Cards de downloads */
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-downloads {
+  padding-bottom: 34px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid #dce2e8;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-dl-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 22px;
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  border-top: 3px solid #54595d;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-dl-card:hover {
+  background-color: #ffffff;
+  border-top-color: #3c8527;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-accent-bar {
+  width: 5px;
+  height: 22px;
+  background-color: #3c8527;
+  flex-shrink: 0;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-card-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.2;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-card-sub {
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: #4a5058;
+  line-height: 1.45;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-platform-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-platform-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background-color: #ffffff;
+  border: 1px solid #c2cad4;
+  color: #111315;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-platform-btn:hover {
+  background-color: #eef1f5;
+  border-color: #3c8527;
+  color: #2f6f1e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-platform-btn .zwk-sup-ext {
+  margin-left: auto;
+  font-size: 11px;
+  color: #54595d;
+}
+
+/* Área de suporte */
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-help-header {
+  margin-bottom: 28px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-section-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.15;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-help-sub {
+  margin: 0 0 18px;
+  font-size: 13.5px;
+  color: #4a5058;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 560px;
+  background-color: #f8f9fa;
+  border: 1px solid #9aa3ae;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-box:focus-within {
+  background-color: #ffffff;
+  border-color: #3c8527;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-icon {
+  padding-left: 14px;
+  font-size: 14px;
+  color: #54595d;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-input {
+  width: 100%;
+  height: 44px;
+  padding: 0 38px 0 12px;
+  background: transparent;
+  border: none;
+  color: #111315;
+  font-family: inherit;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-clear {
+  position: absolute;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #54595d;
+  cursor: pointer;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-search-clear:hover {
+  color: #111315;
+}
+
+/* Blocos de artigos e FAQ expansíveis */
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-block {
+  margin-top: 26px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-block[hidden] {
+  display: none;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-block-title {
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dce2e8;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111315;
+  line-height: 1.25;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-item {
+  border: 1px solid #aeb6c0;
+  background-color: #f8f9fa;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-item[hidden] {
+  display: none;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  background-color: #f8f9fa;
+  border: none;
+  color: #111315;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-trigger:hover {
+  background-color: #eef1f5;
+  color: #2f6f1e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-trigger[aria-expanded="true"] {
+  background-color: #eef1f5;
+  border-bottom: 1px solid #dce2e8;
+  color: #2f6f1e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-icon {
+  font-size: 12px;
+  color: #54595d;
+  flex-shrink: 0;
+  transition: transform 0.16s ease;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-trigger[aria-expanded="true"] .zwk-sup-acc-icon {
+  transform: rotate(180deg);
+  color: #2f6f1e;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-panel {
+  padding: 14px 18px 16px;
+  background-color: #ffffff;
+  font-size: 13.5px;
+  color: #4a5058;
+  line-height: 1.55;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-acc-panel p {
+  margin: 0;
+}
+
+.zwk-sup-box.zwk-sup-wiki .zwk-sup-empty {
+  margin: 22px 0 0;
+  padding: 18px;
+  background-color: #f8f9fa;
+  border: 1px solid #aeb6c0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #4a5058;
+  text-align: center;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .zwk-sup-box.zwk-sup-wiki .zwk-sup-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .zwk-sup-box.zwk-sup-wiki {
+    padding: 26px 18px;
+  }
+
+  .zwk-sup-box.zwk-sup-wiki .zwk-sup-inner {
+    padding: 6px;
+  }
+
+  .zwk-sup-box.zwk-sup-wiki .zwk-sup-hero-btn {
+    width: 100%;
+  }
+
+  .zwk-sup-box.zwk-sup-wiki .zwk-sup-section-title {
+    font-size: 20px;
+  }
+}
