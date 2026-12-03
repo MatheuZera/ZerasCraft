@@ -63,1264 +63,1457 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
     <!-- CSS Globais -->
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="CSS/home/styles.css" />
+    <link rel="stylesheet" href="CSS/home/styles2.css" />
+    <link rel="stylesheet" href="CSS/home/nav-header.css" />
+    <link rel="stylesheet" href="CSS/home/elements.css" />
+    <link rel="stylesheet" href="CSS/home/nav-headerv2.css" />
     <title>Zera's Craft Home</title>
 </head>
 
 <body>
 
-    <!-- OVERLAY ESCURO -->
-    <div id="zc-drawer-backdrop" class="zc-drawer-backdrop" onclick="closeAllDrawers()"></div>
+    <div id="auto-load_navigation-desktop"></div>
+    <div id="auto-load_navigation-mobile"></div>
 
-    <!-- ==========================================================
-   GAVETA 1: PAINEL PRINCIPAL (ZERA'S CRAFT)
-   ========================================================== -->
-    <aside id="drawer-primary" class="zc-slide-drawer primary-drawer">
+    <!-- BACKDROP E GAVETA DO BOTÃO MENU (3 NÍVEIS: 2 TEXTO + 1 COM IMAGENS SUTIS) -->
+    <div id="zc-drawer-backdrop" class="zc-drawer-backdrop" onclick="toggleDrawer(false)"></div>
+    <aside id="drawer-primary" class="zc-slide-drawer" aria-label="Menu principal">
         <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
+            <img class="zc-drawer-brand-img" src="assets/images/minecraft_wiki_logo.png" alt="Zera's Craft">
+            <button type="button" class="zc-drawer-close-btn" onclick="toggleDrawer(false)"
+                title="Fechar menu">✕</button>
         </div>
 
-        <div class="zc-drawer-body">
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-inicio')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Início">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">INÍCIO</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-novidades')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Book_and_Quill.png" alt="Novidades">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">NOVIDADES</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-oficial')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Emerald.png" alt="Oficial">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">OFICIAL</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-recursos')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Enchanted_Book.png" alt="Recursos">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">RECURSOS</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-suporte')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Golden_Apple.png" alt="Suporte">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">SUPORTE</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <div class="zc-drawer-divider"></div>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-pesquisar')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Compass.png" alt="Pesquisar">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">PESQUISAR</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <button class="zc-drawer-item" onclick="openSubMenu('drawer-links')">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Redstone_Dust.png" alt="Links">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">LINKS EXTERNOS</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </button>
-
-            <div class="zc-drawer-divider"></div>
-
-            <a href="#discord" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Diamond_Sword.png" alt="Discord">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">NOSSO DISCORD</span>
-                </div>
-                <span class="zc-arrow-right">›</span>
-            </a>
-        </div>
-
-        <!-- RODAPÉ PERMANENTE FIXO NA BASE DO MENU PRINCIPAL -->
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU INÍCIO (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-inicio" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-inicio')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">DESTAQUES DO INÍCIO</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Início">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Página Inicial</span>
-                    <span class="zc-item-sub">Volte para a página principal da wiki</span>
-                </div>
-            </a>
-
-            <!-- Botão com partículas sutis da esquerda para a direita -->
-            <a href="#" class="zc-drawer-item particle-btn" data-particles="#2ea043,#54aeff,#8250df"
-                onclick="closeAllDrawers()">
-                <div class="zc-particles-canvas"></div>
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Player_Head.png" alt="Comunidade">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Comunidade em Foco</span>
-                    <span class="zc-item-sub">Participe dos eventos e chats oficiais</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Diamond_Sword.png" alt="Pixel Legends">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Pixel Legends</span>
-                    <span class="zc-item-sub">Explore o novo modo RPG de masmorras</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Enchanted_Book.png" alt="Recursos">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Recursos & Guias</span>
-                    <span class="zc-item-sub">Manuais completos de sobrevivência</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU NOVIDADES (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-novidades" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-novidades')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">ATUALIZAÇÕES RECENTES</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Book_and_Quill.png" alt="Patch">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Patch 1.21.4</span>
-                    <span class="zc-item-sub">Novos itens e correções de segurança</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Golden_Apple.png" alt="Eventos">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Eventos de Natal</span>
-                    <span class="zc-item-sub">Confira a premiação da semana</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU OFICIAL (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-oficial" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-oficial')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">LINKS OFICIAIS</div>
-
-            <a href="https://minecraft.wiki" target="_blank" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Emerald.png" alt="Site">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Site Oficial</span>
-                    <span class="zc-item-sub">Visite nosso portal na web</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Diamond.png" alt="Loja">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Loja VIP</span>
-                    <span class="zc-item-sub">Adquira vantagens exclusivas</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU RECURSOS (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-recursos" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-recursos')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">FERRAMENTAS & WIKI</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Compass.png" alt="Mapa">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Mapa Online</span>
-                    <span class="zc-item-sub">Visualizador de mundo em tempo real</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Crafting_Table.png" alt="Banco">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Banco de Dados</span>
-                    <span class="zc-item-sub">Lista de receitas e itens</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU SUPORTE (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-suporte" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-suporte')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">ATENDIMENTO AO JOGADOR</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Redstone_Dust.png" alt="Ticket">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Abrir Ticket</span>
-                    <span class="zc-item-sub">Suporte técnico e denúncias</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Paper.png" alt="Regras">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Regras do Servidor</span>
-                    <span class="zc-item-sub">Diretrizes de convivência</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU PESQUISAR (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-pesquisar" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-pesquisar')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">BUSCA RÁPIDA</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Compass.png" alt="Busca">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Pesquisar na Wiki</span>
-                    <span class="zc-item-sub">Encontre itens, tutoriais e regras</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-    <!-- ==========================================================
-   GAVETA 2: SUBMENU LINKS EXTERNOS (EM CASCATA - SOBREPOSTO)
-   ========================================================== -->
-    <aside id="drawer-links" class="zc-slide-drawer secondary-drawer">
-        <div class="zc-drawer-header">
-            <span class="zc-brand-title">ZERA'S CRAFT</span>
-            <button class="zc-drawer-close" onclick="closeAllDrawers()" aria-label="Fechar Menu">✕</button>
-        </div>
-
-        <div class="zc-submenu-toolbar">
-            <button class="zc-drawer-back" onclick="closeSubMenu('drawer-links')">
-                <span>❮</span> VOLTAR
-            </button>
-        </div>
-
-        <div class="zc-drawer-body">
-            <div class="zc-drawer-section-label">PARCEIROS & REDES</div>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Golden_Pickaxe.png" alt="YouTube">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Canal do YouTube</span>
-                    <span class="zc-item-sub">Vídeos e tutoriais da staff</span>
-                </div>
-            </a>
-
-            <a href="#" class="zc-drawer-item" onclick="closeAllDrawers()">
-                <div class="zc-icon-square">
-                    <img src="https://minecraft.wiki/images/Painting.png" alt="Instagram">
-                </div>
-                <div class="zc-item-info">
-                    <span class="zc-item-title">Instagram Oficial</span>
-                    <span class="zc-item-sub">Siga bastidores da equipe</span>
-                </div>
-            </a>
-        </div>
-
-        <div class="zc-drawer-footer">
-            <a href="#termos" onclick="closeAllDrawers()"><span>📄</span> Termos de Compra</a>
-            <a href="#carrinho" onclick="closeAllDrawers()"><span>🛒</span> Ver Carrinho</a>
-        </div>
-    </aside>
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- BARRA LATERAL ESQUERDA REESTRUTURADA -->
-    <aside class="wiki-left-sidebar">
-        <div class="wiki-left-logo-box">
-            <img src="https://minecraft.wiki/images/Minecraft_Wiki_Logo.png" alt="Minecraft Wiki">
-        </div>
-
-        <div class="wiki-left-stats-bar">
-            <div><span>18.5k</span> páginas</div>
-            <div><span>177.5k</span> edições</div>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Navegação</button>
-            <div class="wiki-left-links">
-                <a href="#ajuda">Como ajudar</a>
-                <a href="#recentes">Alterações recentes</a>
-                <a href="#aleatoria">Página aleatória</a>
-                <a href="https://discord.com" target="_blank" class="wiki-left-discord-btn">💬 Wiki Discord</a>
-            </div>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle collapsed" onclick="toggleSidebarSection(this)">Comunidade Wiki</button>
-            <div class="wiki-left-links collapsed">
-                <a href="#">Portal da Comunidade</a>
-                <a href="#">Regras da Comunidade</a>
-                <a href="#">Discussões</a>
-            </div>
-        </div>
-
-        <div class="wiki-left-promo-box">
-            <span class="wiki-left-promo-close" onclick="this.parentElement.style.display='none'">×</span>
-            <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Grass Block">
-            <p>Tired of seeing Fandom results on Google?</p>
-            <span class="wiki-left-promo-highlight">Hide them forever with two clicks</span>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Franquia</button>
-            <div class="wiki-left-links">
-                <a href="#">Minecraft</a>
-                <a href="#">Minecraft Dungeons</a>
-                <a href="#">Um filme de Minecraft</a>
-                <a href="#">Lendas do Minecraft</a>
-                <a href="#">Minecraft: Modo História</a>
-                <a href="#">Minecraft Terra</a>
-            </div>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Versões recentes</button>
-            <div class="wiki-left-links">
-                <a href="#java">Edição Java: 26.3</a>
-                <a href="#bedrock">Edição Bedrock: 26.63</a>
-            </div>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle collapsed" onclick="toggleSidebarSection(this)">Páginas úteis</button>
-            <div class="wiki-left-links collapsed">
-                <a href="#comercio">Negociação</a>
-                <a href="#fermentacao">Cervejaria</a>
-                <a href="#encantamento">Encantamentos</a>
-                <a href="#tutoriais">Tutoriais</a>
-            </div>
-        </div>
-
-        <div class="wiki-left-group">
-            <button class="wiki-left-toggle collapsed" onclick="toggleSidebarSection(this)">Ferramentas</button>
-            <div class="wiki-left-links collapsed">
-                <a href="#">Páginas afluentes</a>
-                <a href="#">Carregar arquivo</a>
-                <a href="#">Páginas especiais</a>
-            </div>
-        </div>
-
-    </aside>
-
-    <!-- CONTAINER PRINCIPAL -->
-    <div class="main-container">
-
-        <!-- CABEÇALHO SUPERIOR REORDENADO -->
-        <header class="wiki-header" data-bg="https://media.forgecdn.net/attachments/1951/255/plains_village_3-jpg.jpg">
-            <!-- seus botões e conteúdo -->
-
-            <div class="header-left-group">
-                <!-- Botão Hambúrguer Principal alinhado e estruturado igual ao Minecraft Wiki -->
-                <button class="wiki-header-btn zc-hamburger-btn" onclick="openPrimaryDrawer()" aria-label="Abrir Menu">
-                    <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Menu"
-                        style="width: 18px; height: 18px; image-rendering: pixelated; margin-right: 4px;">
-                    <span>Menu</span>
+        <div class="zc-drawer-stage">
+            <!-- NÍVEL 1: MENU PRINCIPAL -->
+            <div id="drawer-main-view" class="zc-drawer-body">
+                <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-jogos-text')">
+                    <span>JOGOS</span>
+                    <span class="zc-menu-item-chevron">›</span>
                 </button>
 
-                <button class="wiki-header-btn active" onclick="setActiveNav(this)">Página principal</button>
-                <button class="wiki-header-btn" onclick="setActiveNav(this)">Falar</button>
+                <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-loja-text')">
+                    <span>LOJA</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </button>
+
+                <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-explorar-text')">
+                    <span>EXPLORAR</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </button>
+
+                <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-comunidade-text')">
+                    <span>COMUNIDADE</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </button>
+
+                <a href="#secao-sobre" class="zc-menu-list-item" onclick="toggleDrawer(false)">
+                    <span>SUPORTE</span>
+                </a>
+
+                <button type="button" class="zc-menu-list-item" onclick="focusDrawerSearch()">
+                    <span class="zc-menu-item-left">
+                        <img class="zc-menu-item-icon" src="assets/images/search_icon.png" alt="">
+                        <span>PESQUISAR</span>
+                    </span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </button>
+
+                <a href="#secao-sobre" class="zc-menu-list-item" onclick="toggleDrawer(false)">
+                    <span class="zc-menu-item-left">
+                        <img class="zc-menu-item-icon" src="assets/images/player_head.png" alt="">
+                        <span>CONTA</span>
+                    </span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
             </div>
 
-            <div class="header-right-group">
-                <button class="wiki-header-btn" onclick="setActiveNav(this)">Ler</button>
-                <button class="wiki-header-btn" onclick="setActiveNav(this)">Ver código-fonte</button>
+            <!-- NÍVEL 2 (SEÇÃO 1 APENAS TEXTO): JOGOS -->
+            <div id="layer-jogos-text" class="zc-drawer-layer level-text">
+                <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-jogos-text')">
+                    <span>‹</span>
+                    <span>VOLTAR</span>
+                </button>
+                <div class="zc-layer-heading">JOGOS</div>
 
-                <div class="dropdown-historico">
-                    <button class="wiki-header-btn" title="Páginas revisadas desta página [h]" accesskey="h">
-                        <span>Ver histórico</span>
-                    </button>
+                <button type="button" class="zc-menu-text-item" onclick="openDrawerLayer('layer-java-bedrock-media')">
+                    <span>Minecraft Java &amp; Bedrock</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </button>
 
-                    <!-- Card Flutuante Estilizado -->
-                    <div class="card-historico-dropdown">
-                        <div class="grid-ferramentas">
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🔔</span>
-                                <span class="texto-item">Status de servidor</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🧥</span>
-                                <span class="texto-item">Criador de skins</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🧪</span>
-                                <span class="texto-item">Gerador de conquistas</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">💰</span>
-                                <span class="texto-item">Calculadora de recursos</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🌾</span>
-                                <span class="texto-item">Trocas e presentes</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🧭</span>
-                                <span class="texto-item">Qual é o seu quadrante?</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">📦</span>
-                                <span class="texto-item">Blocos e itens para baixar</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🗺️</span>
-                                <span class="texto-item">Mapa da seed</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">📖</span>
-                                <span class="texto-item">Encantamentos</span>
-                            </a>
-                            <a href="#" class="item-ferramenta">
-                                <span class="icone-box">🛡️</span>
-                                <span class="texto-item">Armaduras e enfeites</span>
-                            </a>
-                        </div>
-                        <div class="rodape-card">
-                            <a href="#">Ver todas as ferramentas &rarr;</a>
-                        </div>
-                    </div>
-                </div>
+                <a href="#right-wiki-rest-cards" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Minecraft Dungeons II</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
 
-                <div class="more-dropdown">
-                    <button class="wiki-header-btn" onclick="toggleMoreModal(event)">Mais ▾</button>
-                    <div id="moreModal" class="more-modal">
-                        <a href="https://minecraft.wiki" target="_blank">🌐 Wiki Oficial Global</a>
-                        <a href="https://mojang.com" target="_blank">📦 Mojang Studios</a>
-                        <a href="https://xbox.com" target="_blank">🎮 Xbox Game Pass</a>
-                    </div>
-                </div>
+                <a href="#secao-franquia-ativa" class="zc-menu-text-item"
+                    onclick="toggleDrawer(false); selectFranchise('masmorras');">
+                    <span>Minecraft Dungeons</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
 
-                <!-- Barra de Pesquisa Ordenada -->
-                <div class="header-search-box">
-                    <input type="text" id="searchInput" placeholder="Pesquisar no Zera's Craft..."
-                        onkeyup="filterPageStrings()">
-                    <svg viewBox="0 0 24 24">
-                        <path
-                            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
-                    </svg>
+                <a href="#secao-franquia-ativa" class="zc-menu-text-item"
+                    onclick="toggleDrawer(false); selectFranchise('lendas');">
+                    <span>Minecraft Legends</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+
+                <a href="#secao-all-versions" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Minecraft Education</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+
+                <div class="zc-layer-green-bar"></div>
+                <div class="zc-layer-quick-links">
+                    <a href="#secao-versoes" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Baixar o
+                        Minecraft</a>
+                    <a href="#secao-criadores" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Resgatar um
+                        código de presente</a>
                 </div>
             </div>
-        </header>
 
-        <!-- SUB-TOPO IDIOMAS -->
-        <div class="top-sub-header">
-            <a href="#">Português</a>
-            <span style="color:#c8cbd1;">|</span>
-            <button class="lang-dropdown-btn">🌐 14 idiomas ▾</button>
+            <!-- NÍVEL 2 (SEÇÃO 2 APENAS TEXTO): LOJA / EXPLORAR / COMUNIDADE -->
+            <div id="layer-loja-text" class="zc-drawer-layer level-text">
+                <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-loja-text')">
+                    <span>‹</span>
+                    <span>VOLTAR</span>
+                </button>
+                <div class="zc-layer-heading">LOJA</div>
+                <a href="#secao-criadores" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Marketplace</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <a href="#secao-sobre" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Realms Pro</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <div class="zc-layer-green-bar"></div>
+                <div class="zc-layer-quick-links">
+                    <a href="#secao-criadores" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Ver pacotes e
+                        add-ons</a>
+                </div>
+            </div>
+
+            <div id="layer-explorar-text" class="zc-drawer-layer level-text">
+                <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-explorar-text')">
+                    <span>‹</span>
+                    <span>VOLTAR</span>
+                </button>
+                <div class="zc-layer-heading">EXPLORAR</div>
+                <a href="#secao-herois" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Rumo à natureza selvagem</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <a href="#secao-categorias" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Guias, Biomas &amp; Redstone</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <div class="zc-layer-green-bar"></div>
+                <div class="zc-layer-quick-links">
+                    <a href="#secao-idiomas" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Outros idiomas da
+                        Wiki</a>
+                </div>
+            </div>
+
+            <div id="layer-comunidade-text" class="zc-drawer-layer level-text">
+                <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-comunidade-text')">
+                    <span>‹</span>
+                    <span>VOLTAR</span>
+                </button>
+                <div class="zc-layer-heading">COMUNIDADE</div>
+                <a href="https://discord.com" target="_blank" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Discord Oficial</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <a href="#secao-criadores" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+                    <span>Criadores e Projetos</span>
+                    <span class="zc-menu-item-chevron">›</span>
+                </a>
+                <div class="zc-layer-green-bar"></div>
+                <div class="zc-layer-quick-links">
+                    <a href="#secao-sobre" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Portal da
+                        Comunidade</a>
+                </div>
+            </div>
+
+            <!-- NÍVEL 3 (DEFINITIVO DOS LINKS COM IMAGENS SUTIS): MINECRAFT JAVA & BEDROCK -->
+            <div id="layer-java-bedrock-media" class="zc-drawer-layer level-media">
+                <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-java-bedrock-media')">
+                    <span>‹</span>
+                    <span>JOGOS</span>
+                </button>
+
+                <div class="zc-layer-heading">MINECRAFT JAVA &amp; BEDROCK</div>
+
+                <a href="#secao-versoes" class="zc-media-link-row" onclick="toggleDrawer(false)">
+                    <img class="zc-media-thumb-subtle" src="assets/images/grass_block.png" alt="Minecraft">
+                    <span class="zc-media-link-copy">
+                        <span class="zc-media-link-title">Minecraft</span>
+                        <span class="zc-media-link-desc">Explore o seu próprio mundo, sobreviva à noite e crie tudo o
+                            que puder imaginar.</span>
+                    </span>
+                </a>
+
+                <a href="#secao-herois" class="zc-media-link-row" onclick="toggleDrawer(false)">
+                    <img class="zc-media-thumb-subtle" src="assets/images/oak_sapling.png" alt="Atualizações de jogo">
+                    <span class="zc-media-link-copy">
+                        <span class="zc-media-link-title">Atualizações de jogo</span>
+                        <span class="zc-media-link-desc">Explore o histórico das atualizações de Minecraft.</span>
+                    </span>
+                </a>
+
+                <a href="#secao-sobre" class="zc-media-link-row" onclick="toggleDrawer(false)">
+                    <img class="zc-media-thumb-subtle" src="assets/images/emerald.png" alt="Minecraft Realms">
+                    <span class="zc-media-link-copy">
+                        <span class="zc-media-link-title">Minecraft Realms</span>
+                        <span class="zc-media-link-desc">Jogue com seus amigos no seu próprio servidor pessoal.</span>
+                    </span>
+                </a>
+
+                <div class="zc-media-bottom-list">
+                    <a href="#secao-versoes" class="zc-media-bottom-link accent-green"
+                        onclick="toggleDrawer(false)">Comprar Minecraft</a>
+                    <a href="#secao-sobre" class="zc-media-bottom-link" onclick="toggleDrawer(false)">Novo no
+                        Minecraft?</a>
+                    <a href="#secao-all-versions" class="zc-media-bottom-link" onclick="toggleDrawer(false)">Experimente
+                        o Minecraft gratuitamente</a>
+                </div>
+            </div>
         </div>
+    </aside>
 
-        <!-- ABAS DE FRANQUIA (APENAS ÍCONES PNG LIMPOS) -->
-        <nav class="franchise-nav" aria-label="Franquias">
-            <a href="#minecraft" class="franchise-tab active" title="Minecraft">
-                <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Minecraft">
-            </a>
-            <a href="#masmorras" class="franchise-tab" title="Masmorras">
-                <img src="https://minecraft.wiki/images/Redstone_Dust.png" alt="Masmorras">
-            </a>
-            <a href="#filme" class="franchise-tab" title="Filme">
-                <img src="https://minecraft.wiki/images/Golden_Apple.png" alt="Filme">
-            </a>
-            <a href="#lendas" class="franchise-tab" title="Lendas">
-                <img src="https://minecraft.wiki/images/Diamond_Sword.png" alt="Lendas">
-            </a>
-            <a href="#modo-historia" class="franchise-tab" title="Modo História">
-                <img src="https://minecraft.wiki/images/Enchanted_Book.png" alt="Modo História">
-            </a>
-            <a href="#terra" class="franchise-tab" title="Terra">
-                <img src="https://minecraft.wiki/images/Oak_Sapling.png" alt="Terra">
-            </a>
-        </nav>
+    <!-- SHELL GERAL (PERMITE SCROLL INDEPENDENTE NO DESKTOP E REORDENAÇÃO NO MOBILE) -->
+    <div class="app-shell">
 
-        <!-- GRID DE CONTEÚDO CENTRALIZADO E ISOLADO EM QUADRADINHOS/CARDS -->
-        <div class="content-grid">
+        <!-- ABA LATERAL ESQUERDA (SCROLL SEPARADO E ÚNICO NO DESKTOP | BLOCO 5 NO MOBILE) -->
+        <aside class="wiki-left-sidebar">
+            <div class="wiki-left-logo-box">
+                <img src="assets/images/minecraft_wiki_logo.png" alt="Minecraft Wiki"
+                    url="assets/images/minecraft_wiki_logo.png">
+            </div>
 
-            <div class="left-column">
+            <div class="wiki-left-stats-bar">
+                <div><span>18.667</span> artigos</div>
+                <div><span>178.471</span> arquivos</div>
+            </div>
 
-                <!-- Section 1: Hero cards (Rumo à natureza selvagem & Quarta queda 2026) -->
-                <section class="searchable-section featured-hero-row">
-                    <div>
-                        <div class="hero-card-img"
-                            style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop');">
-                            <div class="hero-card-header">
-                                <h2>Rumo à natureza selvagem</h2>
-                                <span class="badge-recent">Mais recente</span>
-                            </div>
-                            <div class="hero-tags-overlay">
-                                <a href="#" class="hero-tag">🪵 Cama de palha</a>
-                                <a href="#" class="hero-tag">🛏️ Almofada</a>
-                                <a href="#" class="hero-tag">🍂 Floresta Salpicada</a>
-                                <a href="#" class="hero-tag">⛺ Acampamento abandonado</a>
-                            </div>
-                        </div>
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Navegação</button>
+                <div class="wiki-left-links">
+                    <a href="#secao-sobre">Como ajudar</a>
+                    <a href="#secao-sobre">Alterações recentes</a>
+                    <a href="#secao-categorias">Página aleatória</a>
+                    <a href="https://discord.com" target="_blank" class="wiki-left-discord-btn">💬 Wiki Discord</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Comunidade Wiki</button>
+                <div class="wiki-left-links">
+                    <a href="#secao-sobre">Portal da Comunidade</a>
+                    <a href="#secao-sobre">Fórum da Wiki</a>
+                    <a href="#secao-criadores">Projetos</a>
+                    <a href="#secao-sobre">Regras da Wiki</a>
+                    <a href="#secao-sobre">Guia de estilo</a>
+                    <a href="#secao-sobre">Notabilidade</a>
+                    <a href="#secao-sobre">Sandbox</a>
+                    <a href="#secao-sobre">Painel de administradores</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-promo-box">
+                <span class="wiki-left-promo-close" onclick="this.parentElement.style.display='none'">✕</span>
+                <img src="assets/images/grass_block.png" alt="Grass Block" url="assets/images/grass_block.png">
+                <p>Tired of seeing Fandom results on Google?</p>
+                <span class="wiki-left-promo-highlight">Hide them forever with two clicks</span>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Franquia</button>
+                <div class="wiki-left-links">
+                    <a href="#minecraft" onclick="selectFranchise('minecraft')">Minecraft</a>
+                    <a href="#masmorras" onclick="selectFranchise('masmorras')">Minecraft Dungeons</a>
+                    <a href="#filme" onclick="selectFranchise('filme')">A Minecraft Movie</a>
+                    <a href="#lendas" onclick="selectFranchise('lendas')">Minecraft Legends</a>
+                    <a href="#modo-historia" onclick="selectFranchise('modo-historia')">Minecraft: Story Mode</a>
+                    <a href="#terra" onclick="selectFranchise('terra')">Minecraft Earth</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Versões recentes</button>
+                <div class="wiki-left-links">
+                    <span class="sub-ver-label">Java Edition</span>
+                    <a href="#secao-versoes" class="sub-ver-meta">Latest: 26.3</a>
+                    <a href="#secao-versoes" class="sub-ver-meta">Dev: 26.4-snap-10</a>
+                    <a href="#secao-versoes" class="sub-ver-meta">Upcoming: 26.4</a>
+                    <span class="sub-ver-label">Bedrock Edition</span>
+                    <a href="#secao-versoes" class="sub-ver-meta">Latest: 26.66</a>
+                    <a href="#secao-versoes" class="sub-ver-meta">Preview: 26.70.26</a>
+                    <a href="#secao-versoes" class="sub-ver-meta">Upcoming: 26.70</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Páginas úteis</button>
+                <div class="wiki-left-links">
+                    <a href="#secao-categorias">Negociação</a>
+                    <a href="#secao-categorias">Cervejaria</a>
+                    <a href="#secao-categorias">Encantamentos</a>
+                    <a href="#secao-categorias">Mobs</a>
+                    <a href="#secao-categorias">Blocos</a>
+                    <a href="#secao-categorias">Itens</a>
+                    <a href="#secao-categorias">Artesanato</a>
+                    <a href="#secao-categorias">Fundição</a>
+                    <a href="#secao-categorias">Tutoriais</a>
+                    <a href="#secao-criadores">Pacotes de recursos</a>
+                    <a href="#secao-categorias">Circuitos de Redstone</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle collapsed" onclick="toggleSidebarSection(this)">Ferramentas</button>
+                <div class="wiki-left-links collapsed">
+                    <a href="#secao-categorias">Páginas afluentes</a>
+                    <a href="#secao-categorias">Carregar arquivo</a>
+                    <a href="#secao-categorias">Páginas especiais</a>
+                </div>
+            </div>
+
+            <div class="wiki-left-group">
+                <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Em outros idiomas</button>
+                <div class="wiki-left-links">
+                    <a href="#secao-idiomas">Deutsch</a>
+                    <a href="#secao-idiomas">Español</a>
+                    <a href="#secao-idiomas">Français</a>
+                    <a href="#secao-idiomas">Italiano</a>
+                    <a href="#secao-idiomas">日本語</a>
+                    <a href="#secao-idiomas">한국어</a>
+                    <a href="#secao-idiomas">Nederlands</a>
+                    <a href="#secao-idiomas">Português</a>
+                    <a href="#secao-idiomas">Русский</a>
+                    <a href="#secao-idiomas">Українська</a>
+                    <a href="#secao-idiomas">中文</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- CONTAINER PRINCIPAL -->
+        <div class="main-container">
+
+            <!-- CABEÇALHO COM IMAGEM DE FUNDO + CREATE ACCOUNT/LOG IN ACIMA + NAVEGAÇÃO JUNTINHA -->
+            <header class="wiki-header">
+                <!-- Banner cobrindo 100% do header até as bordas -->
+                <img src="https://media.forgecdn.net/attachments/1951/255/plains_village_3-jpg.jpg"
+                    alt="Banner Zera's Craft" class="wiki-header-bg-img" />
+
+                <!-- Create account e Log in ACIMA dos botões de navegação -->
+                <!--<div class="top-account-row">
+                    <div class="top-account-pill">
+                        <span title="Tema">🌙</span>
+                        <a href="#criar-conta" onclick="alert('Abrir cadastro de conta')">Create account</a>
+                        <a href="#entrar" onclick="alert('Abrir login')">Log in</a>
+                    </div>
+                </div>-->
+
+                <!-- Barra de Navegação Juntinha: Esquerda | Centro (Teste 1 e 2) | Direita + Pesquisa -->
+                <div class="header-nav-bar">
+                    <!-- Lado Esquerdo -->
+                    <div class="nav-group nav-group-left">
+                        <button type="button" class="wiki-header-btn" onclick="toggleDrawer(true)">
+                            <img src="assets/images/grass_block.png" width="15" height="15" alt=""
+                                url="assets/images/grass_block.png"> Menu
+                        </button>
+                        <button type="button" class="wiki-header-btn active" onclick="setActiveNav(this)">Página
+                            principal</button>
+                        <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Discussão</button>
                     </div>
 
-                    <div>
-                        <div class="hero-card-img"
-                            style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop');">
-                            <div class="hero-card-header">
-                                <h2>Quarta queda 2026</h2>
-                                <span class="badge-soon">Por vir</span>
-                            </div>
-                            <div class="hero-tags-overlay">
-                                <a href="#" class="hero-tag">❄️ Pingente</a>
-                                <a href="#" class="hero-tag">🧊 Cristal de gelo</a>
-                                <a href="#" class="hero-tag">🏔️ Cavernas de gelo</a>
-                                <a href="#" class="hero-tag">🥶 Congelamento</a>
-                                <a href="#" class="hero-tag">🔵 Bola de gelo</a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Section 2: Versões Java & Bedrock -->
-                <section class="searchable-section versions-row">
-                    <div class="version-box">
-                        <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Java">
-                        <div class="version-info">
-                            <h4>Edição Java</h4>
-                            <ul>
-                                <li><a href="#">26.3</a> <span>(atual)</span></li>
-                                <li><a href="#">26.4 Instantâneo 8</a> <span>(para <a href="#">26.4</a>)</span></li>
-                            </ul>
-                        </div>
+                    <!-- Centro: 2 Botões Teste 1 e Teste 2 -->
+                    <div class="nav-group nav-group-center">
+                        <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Teste 1</button>
+                        <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Teste 2</button>
                     </div>
 
-                    <div class="version-box">
-                        <img src="https://minecraft.wiki/images/Grass_Block.png" alt="Bedrock">
-                        <div class="version-info">
-                            <h4>Edição Bedrock</h4>
-                            <ul>
-                                <li><a href="#">26,63</a> <span>(atual)</span></li>
-                                <li><a href="#">Pré-visualização 26.70.24</a> <span>(para <a href="#">26.70</a>)</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <div class="all-versions-dropdown">
-                    <!-- Barra Superior / Botão de Expansão -->
-                    <button class="all-versions-bar"
-                        onclick="this.classList.toggle('open'); this.nextElementSibling.classList.toggle('open');">
-                        <span>Todas as versões</span>
-                        <svg viewBox="0 0 24 24">
-                            <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
-                        </svg>
-                    </button>
-
-                    <!-- Conteúdo Expansível -->
-                    <div class="all-versions-content">
-                        <!-- Grid principal de itens -->
-                        <div class="versions-sub-grid">
-                            <!-- Bloco 1 -->
-                            <div class="content-section-box" style="padding: 12px; margin: 0;">
-                                <div style="font-weight: 700; color: #0645ad; margin-bottom: 4px;">Editor de Base</div>
-                                <div style="font-size: 13px; color: #54595d;">26,60 <span
-                                        style="color: #72777d;">(atual)</span></div>
-                                <div style="font-size: 13px; color: #0645ad;">26.70.24 <span
-                                        style="color: #72777d;">(Beta)</span></div>
-                            </div>
-
-                            <!-- Bloco 2 -->
-                            <div class="content-section-box" style="padding: 12px; margin: 0;">
-                                <div style="font-weight: 700; color: #0645ad; margin-bottom: 4px;">Servidor Dedicado
-                                    Bedrock</div>
-                                <div style="font-size: 13px; color: #54595d;">1.26.63.1 <span
-                                        style="color: #72777d;">(atual)</span></div>
-                                <div style="font-size: 13px; color: #0645ad;">1.26.70.24 <span
-                                        style="color: #72777d;">(Pré-visualização)</span></div>
-                            </div>
-                        </div>
-
-                        <!-- Subtítulo de Seção Interna -->
-                        <div
-                            style="margin: 16px 0 8px 0; font-size: 13px; font-weight: 700; color: #202122; font-style: italic;">
-                            Plataformas da Edição Bedrock
-                        </div>
-
-                        <!-- Grid de Plataformas (Exemplo com Windows e iOS/iPadOS) -->
-                        <div class="versions-sub-grid">
-                            <!-- Windows -->
-                            <div class="content-section-box" style="padding: 12px; margin: 0;">
-                                <div style="font-weight: 700; color: #202122; margin-bottom: 4px;">Windows</div>
-                                <div style="font-size: 13px; color: #54595d; margin-bottom: 2px;">26,63 <span
-                                        style="color: #72777d;">(atual)</span></div>
-                                <div style="font-size: 13px;"><a href="#"
-                                        style="color: #0645ad; text-decoration: none;">Pré-visualização 26.70.24</a>
-                                    <span style="color: #72777d; font-size: 12px;">(para 26.70)</span>
+                    <!-- Lado Direito: Ler, Ver código-fonte, Ver histórico + Mais + Barra de Pesquisa -->
+                    <div class="nav-group nav-group-right">
+                        <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Ler</button>
+                        <div class="source-nav-wrapper" id="sourceNavWrapper">
+                            <button type="button" class="wiki-header-btn" id="verCodigoFonteBtn"
+                                onclick="setActiveNav(this); toggleSourcePopover(event);">Ver código-fonte</button>
+                            <div class="source-hover-popover" id="sourceHoverPopover">
+                                <div class="source-hover-grid">
+                                    <a href="#secao-versoes" class="source-hover-link" onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/compass.png"
+                                                alt="Status de servidor"></span>
+                                        <span class="source-hover-label">Status de servidor</span>
+                                    </a>
+                                    <a href="#secao-criadores" class="source-hover-link" onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/player_head.png"
+                                                alt="Criador de skins"></span>
+                                        <span class="source-hover-label">Criador de skins</span>
+                                    </a>
+                                    <a href="#secao-categorias" class="source-hover-link"
+                                        onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img
+                                                src="assets/images/potion_of_healing.png"
+                                                alt="Gerador de conquistas"></span>
+                                        <span class="source-hover-label">Gerador de conquistas</span>
+                                    </a>
+                                    <a href="#right-wiki-rest-cards" class="source-hover-link"
+                                        onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img
+                                                src="assets/images/experience_bottle.png"
+                                                alt="Calculadora de recursos"></span>
+                                        <span class="source-hover-label">Calculadora de<br>recursos</span>
+                                    </a>
+                                    <a href="#secao-categorias" class="source-hover-link"
+                                        onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/emerald.png"
+                                                alt="Trocas e presentes"></span>
+                                        <span class="source-hover-label">Trocas e presentes</span>
+                                    </a>
+                                    <a href="#secao-herois" class="source-hover-link" onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/painting.png"
+                                                alt="Qual é o seu quadrante?"></span>
+                                        <span class="source-hover-label">Qual é o seu<br>quadrante?</span>
+                                    </a>
+                                    <a href="#secao-criadores" class="source-hover-link" onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/chest.png"
+                                                alt="Blocos e itens para baixar"></span>
+                                        <span class="source-hover-label">Blocos e itens para<br>baixar</span>
+                                    </a>
+                                    <a href="#secao-herois" class="source-hover-link" onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/oak_sapling.png"
+                                                alt="Mapa da seed"></span>
+                                        <span class="source-hover-label">Mapa da seed</span>
+                                    </a>
+                                    <a href="#secao-categorias" class="source-hover-link"
+                                        onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/enchanted_book.png"
+                                                alt="Encantamentos"></span>
+                                        <span class="source-hover-label">Encantamentos</span>
+                                    </a>
+                                    <a href="#secao-categorias" class="source-hover-link"
+                                        onclick="closeSourcePopover()">
+                                        <span class="source-hover-icon-box"><img src="assets/images/diamond_sword.png"
+                                                alt="Armaduras e enfeites"></span>
+                                        <span class="source-hover-label">Armaduras e enfeites</span>
+                                    </a>
+                                </div>
+                                <div class="source-hover-divider"></div>
+                                <div class="source-hover-footer">
+                                    <a href="#right-wiki-rest-cards" class="source-hover-all-link"
+                                        onclick="closeSourcePopover()">Ver todas as ferramentas →</a>
                                 </div>
                             </div>
+                        </div>
 
-                            <!-- iOS e iPadOS -->
-                            <div class="content-section-box" style="padding: 12px; margin: 0;">
-                                <div style="font-weight: 700; color: #202122; margin-bottom: 4px;">iOS e iPadOS</div>
-                                <div style="font-size: 13px; color: #54595d; margin-bottom: 2px;">26,62 <span
-                                        style="color: #72777d;">(atual)</span></div>
-                                <div style="font-size: 13px;"><a href="#"
-                                        style="color: #0645ad; text-decoration: none;">Pré-visualização 26.70.24</a>
-                                    <span style="color: #72777d; font-size: 12px;">(para 26.70)</span>
+                        <div class="history-nav-wrapper" id="historyNavWrapper">
+                            <button type="button" class="wiki-header-btn" id="verHistoricoBtn"
+                                onclick="toggleHistoryClickCard(event)">Ver histórico</button>
+                            <div class="history-hover-card" id="historyHoverCard">
+                                <div class="history-hover-header">
+                                    <span>Histórico de revisões [h]</span>
+                                    <span id="historyModeBadge" style="font-size:10.5px; color:#3c8527;">Revisões</span>
                                 </div>
+                                <ul class="history-hover-list">
+                                    <li><a href="#secao-versoes"><span>Rev. #4829 — 26.3 /
+                                                26.66</span><span>Hoje</span></a></li>
+                                    <li><a href="#secao-herois"><span>Rev. #4828 — Natureza
+                                                Selvagem</span><span>Ontem</span></a></li>
+                                    <li><a href="#secao-categorias"><span>Rev. #4827 — Guias &amp;
+                                                Redstone</span><span>18 nov</span></a></li>
+                                </ul>
+                                <a href="#secao-versoes" id="historyClickableLink" class="history-hover-cta"
+                                    onclick="closeHistoryCard()">Abrir histórico completo da página →</a>
                             </div>
+                        </div>
+
+                        <div class="more-nav-wrapper" id="moreNavWrapper">
+                            <button type="button" class="wiki-header-btn" id="maisDropdownBtn"
+                                onclick="toggleMoreDropdown(event)">Mais ▾</button>
+                            <div class="more-links-dropdown" id="moreLinksDropdown">
+                                <a href="#secao-idiomas" class="more-links-item" onclick="closeMoreDropdown()">
+                                    <img src="assets/images/compass.png" alt="">
+                                    <span>Wiki Oficial Global</span>
+                                </a>
+                                <a href="https://minecraft.net" target="_blank" class="more-links-item"
+                                    onclick="closeMoreDropdown()">
+                                    <img src="assets/images/chest.png" alt="">
+                                    <span>Mojang Studios</span>
+                                </a>
+                                <a href="#secao-versoes" class="more-links-item" onclick="closeMoreDropdown()">
+                                    <img src="assets/images/diamond_sword.png" alt="">
+                                    <span>Xbox Game Pass</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- ABA PESQUISAR: PESQUISA POR TAGS HTML + STRING GLOBAL DA PÁGINA -->
+                        <div class="header-search-wrapper" id="searchWrapper">
+                            <div class="header-search-box">
+                                <input type="text" id="wikiSearchInput"
+                                    placeholder="Pesquisar texto ou tag HTML (ex: h2, section, button)..."
+                                    autocomplete="off" />
+                                <button type="button" id="wikiSearchModeBtn" class="search-mode-btn"
+                                    title="Modo normal: busca tags do começo ao fim | Clique para Modo avançado: filtra section/div pelas palavras digitadas">
+                                    <i class="fas fa-sliders"></i>
+                                </button>
+                                <button type="button" id="wikiClearSearch" class="search-clear-btn"
+                                    title="Limpar">✕</button>
+
+                                <img src="assets/images/search_icon.png" url="https://minecraft.wiki/images/Compass.png"
+                                    alt="Pesquisar" style="width:17px; height:17px; object-fit:contain; flex-shrink:0;">
+                            </div>
+                            <div id="wikiSearchSuggestions" class="wiki-search-suggestions"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- CORPO BRANCO DA WIKI -->
+            <main class="wiki-page-body">
+                <!-- SUB-TOPO IDIOMAS -->
+                <div class="top-sub-header">
+                    <a href="#secao-idiomas">Português</a>
+                    <span style="color:#c8cbd1;">|</span>
+                    <div class="lang-dropdown-wrapper" id="langDropdownWrapper">
+                        <button type="button" class="lang-dropdown-btn" id="langDropdownBtn"
+                            onclick="toggleLangDropdown(event)">🌐 14 idiomas ▾</button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu">
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Deutsch</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Español</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Français</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">עברית</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Italiano</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">日本語</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">한국어</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">文言</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Nederlands</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Português</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Русский</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">ไทย</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item"
+                                onclick="closeLangDropdown()">Українська</a>
+                            <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">中文</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Section 4: Grade de 16 Ícones de Atalhos -->
-                <section class="searchable-section categories-grid-16">
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Emerald.png" alt="Negociação">
-                        </div>
-                        <div class="cat-label-bottom">Negociação</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Potion_of_Healing.png"
-                                alt="Cervejaria"></div>
-                        <div class="cat-label-bottom">Cervejaria</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Enchanting_Table.png"
-                                alt="Encantador"></div>
-                        <div class="cat-label-bottom">Encantador</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Slimeball.png"
-                                alt="Multidões"></div>
-                        <div class="cat-label-bottom">Multidões</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Grass_Block.png" alt="Blocos">
-                        </div>
-                        <div class="cat-label-bottom">Blocos</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Diamond_Pickaxe.png"
-                                alt="Unid"></div>
-                        <div class="cat-label-bottom">Unid</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Pink_Petals.png" alt="Biomas">
-                        </div>
-                        <div class="cat-label-bottom">Biomas</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Experience_Bottle.png"
-                                alt="Efeitos"></div>
-                        <div class="cat-label-bottom">Efeitos</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Crafting_Table.png"
-                                alt="Artesanato"></div>
-                        <div class="cat-label-bottom">Artesanato</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Furnace.png" alt="Fundição">
-                        </div>
-                        <div class="cat-label-bottom">Fundição</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Smithing_Table.png"
-                                alt="Forja"></div>
-                        <div class="cat-label-bottom">Forja</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Sandstone.png"
-                                alt="Estruturas"></div>
-                        <div class="cat-label-bottom">Estruturas</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Redstone_Dust.png"
-                                alt="Pedra vermelha"></div>
-                        <div class="cat-label-bottom">Pedra vermelha</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Command_Block.png"
-                                alt="Comandos"></div>
-                        <div class="cat-label-bottom">Comandos</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Cobblestone.png"
-                                alt="História"></div>
-                        <div class="cat-label-bottom">História</div>
-                    </a>
-                    <a href="#" class="cat-card">
-                        <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Book_and_Quill.png"
-                                alt="Tutoriais"></div>
-                        <div class="cat-label-bottom">Tutoriais</div>
-                    </a>
-                </section>
+                <!-- ABAS DE FRANQUIA 3D GRANDES (NO MOBILE APENAS O ACIONADO MOSTRA O NOME) -->
+                <nav class="franchise-nav" aria-label="Franquias">
+                    <button type="button" class="franchise-tab active" data-tab="minecraft"
+                        onclick="selectFranchise('minecraft')">
+                        <img src="assets/images/grass_block.png" alt="Minecraft" url="assets/images/grass_block.png">
+                        <span>Minecraft</span>
+                    </button>
+                    <button type="button" class="franchise-tab" data-tab="masmorras"
+                        onclick="selectFranchise('masmorras')">
+                        <img src="assets/images/redstone_dust.png" alt="Dungeons" url="assets/images/redstone_dust.png">
+                        <span>Dungeons</span>
+                    </button>
+                    <button type="button" class="franchise-tab" data-tab="filme" onclick="selectFranchise('filme')">
+                        <img src="assets/images/golden_apple.png" alt="Filme" url="assets/images/golden_apple.png">
+                        <span>Movie</span>
+                    </button>
+                    <button type="button" class="franchise-tab" data-tab="lendas" onclick="selectFranchise('lendas')">
+                        <img src="assets/images/diamond_sword.png" alt="Legends" url="assets/images/diamond_sword.png">
+                        <span>Legends</span>
+                    </button>
+                    <button type="button" class="franchise-tab" data-tab="modo-historia"
+                        onclick="selectFranchise('modo-historia')">
+                        <img src="assets/images/enchanted_book.png" alt="Story Mode"
+                            url="assets/images/enchanted_book.png">
+                        <span>Story Mode</span>
+                    </button>
+                    <button type="button" class="franchise-tab" data-tab="terra" onclick="selectFranchise('terra')">
+                        <img src="assets/images/oak_sapling.png" alt="Earth" url="assets/images/oak_sapling.png">
+                        <span>Earth</span>
+                    </button>
+                </nav>
 
-                <!-- Section 5: Sobre o jogo & Notícias -->
-                <section class="searchable-section grid-2-cols">
-                    <div class="content-section-box" style="margin:0;">
-                        <div>
-                            <h3>Sobre o jogo</h3>
-                            <p><strong>Minecraft</strong>é um jogo de aventura sandbox em 3D desenvolvido pela <a
-                                    href="#">Mojang Studios</a>, onde <a href="#">os jogadores</a> podem interagir com
-                                um mundo tridimensional totalmente personalizável, feito de <a href="#">blocos</a> e <a
-                                    href="#">entidades</a>. Suas diversas <a href="#">opções de jogabilidade</a>
-                                permitem que os jogadores escolham a maneira como jogam, criando infinitas
-                                possibilidades.</p>
-                            <p>Existem diversas <a href="#">edições</a> do <em>Minecraft</em> que recebem manutenção
-                                ativa[cite: 32] :</p>
-                            <ul>
-                                <li><a href="#"><strong>Java Edition</strong></a> para Windows, macOS e Linux</li>
-                                <li><a href="#"><strong>Bedrock Edition</strong></a> para Windows, dispositivos móveis e
-                                    consoles
-                                    <ul>
-                                        <li><a href="#"><em>Minecraft Education</em></a> é uma variante da <em>Bedrock
-                                                Edition</em> para salas de aula.</li>
-                                    </ul>
-                                </li>
-                                <li><a href="#"><strong>A Edição Chinesa</strong></a> é uma versão localizada de ambas
-                                    as edições para a China continental.</li>
-                            </ul>
-                        </div>
-                        <div class="btn-row">
-                            <a href="https://minecraft.net" target="_blank" class="wiki-action-btn green">Sobre <em>o
-                                    Minecraft</em></a>
-                            <a href="#" class="wiki-action-btn">Guia para iniciantes</a>
-                        </div>
-                        <div class="btn-row" style="margin-top:8px;">
-                            <a href="#" class="wiki-action-btn">Obtenha <em>o Minecraft</em></a>
-                        </div>
-                    </div>
+                <!-- GRID CENTRAL -->
+                <div class="content-grid">
+                    <!-- COLUNA CENTRAL DE CONTEÚDO (BLOCO 3 NO MOBILE) -->
+                    <div class="left-column">
 
-                    <div class="content-section-box" style="margin:0;">
-                        <div>
-                            <h3>Notícias sobre franquias</h3>
-                            <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>9 de novembro de
-                                    2026</em></p>
-                            <p>📱 <a href="#"><strong>O Realms Pro</strong></a> foi lançado, permitindo até 50 jogadores
-                                em um <em>Realm da Edição Bedrock</em> . Um painel de controle de desempenho e <a
-                                    href="#"><em>integrações com o Editor Bedrock</em></a> estão disponíveis.</p>
-                            <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>28 de outubro de
-                                    2026</em></p>
-                            <p>🎵 O <a href="#">pacote de efeitos sonoros <strong>Wilderness Bound: Haunts and
-                                        Harvest</strong></a> será lançado para a <em>Bedrock Edition</em> .</p>
-                            <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>27 de outubro de
-                                    2026</em></p>
-                            <p>🎮 <a href="#"><strong><em>Minecraft para Nintendo Switch 2</em></strong></a> será
-                                lançado juntamente com <a href="#">a Bedrock Edition 26.60</a> .</p>
-                            <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>26 de outubro de
-                                    2026</em></p>
-                            <p>🍕 A <a href="#"><strong>capa Slice Slayer</strong></a> , o herói <a
-                                    href="#"><strong>Pizza Cook</strong></a> e <a href="#"><strong>o mascote cubo de
-                                        queijo</strong></a> serão lançados pela <a href="#">Domino's</a> , e um <a
-                                    href="#"><strong>sorteio</strong></a> de 20.000 cópias <em>de Dungeons II</em>
-                                começa nos Estados Unidos.</p>
-                            <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>20 de outubro de
-                                    2026</em></p>
-                            <p>🎵 <a href="#"><strong>Um complemento de recursos musicais</strong></a> integrado foi
-                                anunciado para a <em>Bedrock Edition</em> e já está disponível em <a href="#">versão
-                                    prévia</a> .</p>
-                        </div>
-                        <div class="btn-row">
-                            <button class="wiki-action-btn">Mais...</button>
-                        </div>
-                    </div>
-                </section>
 
-                <!-- Section 6: Linha do tempo & Para criadores -->
-                <section class="searchable-section grid-2-cols">
-                    <div class="content-section-box" style="margin:0;">
-                        <div>
-                            <h3>Vai voltar ao jogo?</h3>
-                            <p>Confira as atualizações mais recentes:</p>
-                            <div class="timeline-list">
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>🍂 <a href="#">Rumo à natureza selvagem</a><span>–
-                                        Setembro de 2026</span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <section class="zc-faq-section" id="perguntas-frequentes" aria-labelledby="zc-faq-heading">
+                            <div class="zc-faq-header">
+                                <h2 id="zc-faq-heading" class="zc-faq-title">PERGUNTAS FREQUENTES</h2>
+                                <p class="zc-faq-subtitle">Confira as respostas para as dúvidas mais comuns sobre o
+                                    Zera's Craft.</p>
+                            </div>
+
+                            <div class="zc-faq-list">
+                                <div class="zc-faq-item">
+                                    <h3 class="zc-faq-question">TICKETS</h3>
+                                    <p class="zc-faq-answer">
+                                        Você pode tanto criar Tickets Públicos como Privados também, a diferença entre
+                                        um e outro é que o Público todos podem lhe responder, enquanto o Privado apenas
+                                        você e os Administradores podem ter acesso. Use em casos de dúvidas, avisando
+                                        algo e etc..
+                                    </p>
                                 </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>✨ <a href="#">Caos ao Cubo</a><span>– Junho de
-                                        2026</span>
+
+                                <div class="zc-faq-item">
+                                    <h3 class="zc-faq-question">SUGESTÕES DE NOVOS RECURSOS</h3>
+                                    <p class="zc-faq-answer">
+                                        Temos vários canais para abraçar novas sugestões, incluindo Sugestões para ser
+                                        implementadas dentro de nosso Servidor Discord, Eventos, Pixel Legends e etc..
+                                    </p>
                                 </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>👑 <a href="#">Pequena tomada de poder</a><span>–
-                                        Março de 2026</span>
+
+                                <div class="zc-faq-item">
+                                    <h3 class="zc-faq-question">FEEDBACKS</h3>
+                                    <p class="zc-faq-answer">
+                                        Caso tiver algo incomodando você, não tenha vergonha e fale conosco, caso quiser
+                                        comversar por meio de Tickets não tem problemas.
+                                    </p>
                                 </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>🗡️ <a href="#">Montes da Devastação</a><span>–
-                                        Dezembro de 2025</span>
+
+                                <div class="zc-faq-item">
+                                    <h3 class="zc-faq-question">DENÚNCIAS</h3>
+                                    <p class="zc-faq-answer">
+                                        Ser viu algo que você achou muito errado como por exemplo: Membros
+                                        desrespeitando os outros, ou quebrando as Regras, nos avise imediatamente por
+                                        meio de Tickets Privados!
+                                    </p>
                                 </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>🧱 <a href="#">A Idade do Cobre</a><span>– Setembro
-                                        de 2025</span>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-dot"></div>☁️ <a href="#">Persiga os Céus</a><span>– Junho de
-                                        2025</span>
+
+                                <div class="zc-faq-item">
+                                    <h3 class="zc-faq-question">PARCERIAS</h3>
+                                    <p class="zc-faq-answer">
+                                        Temos um sistema de parcerias dentro do nosso Servidor, baseado no sistema de
+                                        Tickets a Solicitação de Parcerias funciona de uma maneira direta e prática &gt;
+                                        Você cria um Ticket solicitando a Parceria do seu Servidor/Comunidade, preencha
+                                        algumas coisinhas, então apenas aguarde a resposta de algum Admin, e pronto!
+                                    </p>
                                 </div>
                             </div>
-                        </div>
-                        <div class="btn-row" style="margin-top:14px;">
-                            <button class="wiki-action-btn">Guias da Edição Java</button>
-                            <button class="wiki-action-btn">Guias da Edição Bedrock</button>
-                        </div>
-                    </div>
+                        </section>
 
-                    <div class="content-section-box" style="margin:0;">
-                        <div>
-                            <h3>Para criadores</h3>
-                            <p>Além do jogo base, <em>o Minecraft</em> pode ser modificado de diversas maneiras pelos
-                                jogadores, como ajustes na jogabilidade, adição de novos recursos ou até mesmo a criação
-                                de algo totalmente novo a partir do jogo!</p>
-                            <div class="creators-grid-6">
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Chest.png"
-                                            alt="Mercado"></div>
-                                    <div class="cat-label-bottom">Mercado</div>
-                                </a>
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Command_Block.png"
-                                            alt="Complementos"></div>
-                                    <div class="cat-label-bottom">Complementos</div>
-                                </a>
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Brush.png"
-                                            alt="Pacotes de recursos"></div>
-                                    <div class="cat-label-bottom">Pacotes de recursos</div>
-                                </a>
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img
-                                            src="https://minecraft.wiki/images/Structure_Void.png"
-                                            alt="Pacotes de dados"></div>
-                                    <div class="cat-label-bottom">Pacotes de dados</div>
-                                </a>
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Player_Head.png"
-                                            alt="Mods"></div>
-                                    <div class="cat-label-bottom">Mods</div>
-                                </a>
-                                <a href="#" class="creator-item">
-                                    <div class="cat-icon-top"><img
-                                            src="https://minecraft.wiki/images/Book_and_Quill.png" alt="Protocolo">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <!-- 1. THUMBS HERO COM TAGS BONITAS E ORGANIZADAS -->
+                        <section id="secao-herois" class="featured-hero-row">
+                            <article class="hero-card">
+                                <div class="hero-card-img"
+                                    style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=700&auto=format&fit=crop');">
+                                    <div class="hero-card-header">
+                                        <h2>Rumo à natureza selvagem</h2>
+                                        <span class="badge-recent">Mais recente</span>
                                     </div>
-                                    <div class="cat-label-bottom">Protocolo</div>
-                                </a>
+                                    <div class="hero-tags-overlay">
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/white_wool.png" alt=""
+                                                url="assets/images/white_wool.png"> Almofada
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/oak_sapling.png" alt=""
+                                                url="assets/images/oak_sapling.png"> Floresta Salpicada
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/campfire.png" alt=""
+                                                url="assets/images/campfire.png"> Acampamento abandonado
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/hay_bale.png" alt=""
+                                                url="assets/images/hay_bale.png"> Cama de palha
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="hero-card">
+                                <div class="hero-card-img"
+                                    style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=700&auto=format&fit=crop');">
+                                    <div class="hero-card-header">
+                                        <h2>Quarta queda 2026</h2>
+                                        <span class="badge-soon">Por vir</span>
+                                    </div>
+                                    <div class="hero-tags-overlay">
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/blue_ice.png" alt=""
+                                                url="assets/images/blue_ice.png"> Cristal de gelo
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/packed_ice.png" alt=""
+                                                url="assets/images/packed_ice.png"> Cavernas de gelo
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/powder_snow_bucket.png" alt=""
+                                                url="assets/images/powder_snow_bucket.png"> Congelamento
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/snowball.png" alt=""
+                                                url="assets/images/snowball.png"> Bola de gelo
+                                        </a>
+                                        <a href="#secao-categorias" class="hero-tag">
+                                            <img src="assets/images/pointed_dripstone.png" alt=""
+                                                url="assets/images/pointed_dripstone.png"> Pingente
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </section>
+
+                        <!-- 2A. JAVA EDITION & BEDROCK EDITION -->
+                        <section id="secao-versoes" class="versions-container">
+                            <div class="versions-row">
+                                <div class="version-box">
+                                    <div class="version-icon-frame">
+                                        <img src="assets/images/grass_block.png" alt="Java Edition"
+                                            url="assets/images/grass_block.png">
+                                    </div>
+                                    <div class="version-info">
+                                        <h4>Java Edition</h4>
+                                        <ul>
+                                            <li>
+                                                <a href="#secao-versoes">26.3</a>
+                                                <span class="ver-pill">atual</span>
+                                            </li>
+                                            <li>
+                                                <a href="#secao-versoes">26.4 Snapshot 10</a>
+                                                <span class="ver-pill dev">para 26.4</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="version-box">
+                                    <div class="version-icon-frame">
+                                        <img src="assets/images/grass_block.png" alt="Bedrock Edition"
+                                            url="assets/images/grass_block.png">
+                                    </div>
+                                    <div class="version-info">
+                                        <h4>Bedrock Edition</h4>
+                                        <ul>
+                                            <li>
+                                                <a href="#secao-versoes">26.66</a>
+                                                <span class="ver-pill">atual</span>
+                                            </li>
+                                            <li>
+                                                <a href="#secao-versoes">Preview 26.70.26</a>
+                                                <span class="ver-pill dev">para 26.70</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 2B. SEÇÃO ALL VERSIONS SEPARADA DE JAVA E BEDROCK E COM ESTILO DIFERENTE -->
+                        <section id="secao-all-versions" class="all-versions-separated-block"
+                            data-wiki-tags="all versions todas as versoes education launcher bedrock editor dedicated server windows ios android fire os">
+                            <button type="button" class="all-versions-bar"
+                                onclick="this.classList.toggle('open'); this.nextElementSibling.classList.toggle('open');">
+                                <span>All versions</span>
+                                <span class="arrow">▲</span>
+                            </button>
+
+                            <div class="all-versions-content">
+                                <div class="versions-sub-grid">
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/enchanting_table.png"
+                                                alt="Minecraft Education" url="assets/images/enchanting_table.png">
+                                        </div>
+                                        <div class="sub-ver-details">
+                                            <strong>Minecraft Education</strong>
+                                            <div><a href="#secao-all-versions">26.33</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">Preview 26.33.0</a> <span
+                                                    class="sub-ver-meta-inline">(Preview)</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/player_head.png"
+                                                alt="Minecraft Launcher" url="assets/images/player_head.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>Minecraft Launcher</strong>
+                                            <div><a href="#secao-all-versions">3.44.1</a></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/diamond_pickaxe.png"
+                                                alt="Bedrock Editor" url="assets/images/diamond_pickaxe.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>Bedrock Editor</strong>
+                                            <div><a href="#secao-all-versions">26.60</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">26.70.24</a> <span
+                                                    class="sub-ver-meta-inline">(Beta)</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/chest.png"
+                                                alt="Bedrock Dedicated Server" url="assets/images/chest.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>Bedrock Dedicated Server</strong>
+                                            <div><a href="#secao-all-versions">1.26.66.1</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">1.26.70.26</a> <span
+                                                    class="sub-ver-meta-inline">(Preview)</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="all-ver-group-title">Bedrock Edition platforms</div>
+                                <div class="versions-sub-grid">
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon" style="color:#0078d4;">⊞</div>
+                                        <div class="sub-ver-details">
+                                            <strong>Windows</strong>
+                                            <div><a href="#secao-all-versions">26.65</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">Preview 26.70.26</a> <span
+                                                    class="sub-ver-meta-inline">(for <a
+                                                        href="#secao-all-versions">26.70</a>)</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/compass.png"
+                                                alt="iOS & iPadOS" url="assets/images/compass.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>iOS &amp; iPadOS</strong>
+                                            <div><a href="#secao-all-versions">26.62</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">Preview 26.70.26</a> <span
+                                                    class="sub-ver-meta-inline">(for <a
+                                                        href="#secao-all-versions">26.70</a>)</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/emerald.png"
+                                                alt="Android & ChromeOS" url="assets/images/emerald.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>Android &amp; ChromeOS</strong>
+                                            <div><a href="#secao-all-versions">26.66</a> <span
+                                                    class="sub-ver-meta-inline">(current)</span></div>
+                                            <div><a href="#secao-all-versions">beta 26.70.26</a> <span
+                                                    class="sub-ver-meta-inline">(for <a
+                                                        href="#secao-all-versions">26.70</a>)</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-ver-card">
+                                        <div class="sub-ver-icon"><img src="assets/images/redstone_dust.png"
+                                                alt="Fire OS" url="assets/images/redstone_dust.png"></div>
+                                        <div class="sub-ver-details">
+                                            <strong>Fire OS</strong>
+                                            <div><a href="#secao-all-versions">26.62</a></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 3. GRADE DE 16 ATALHOS 3D GRANDES -->
+                        <section id="secao-categorias" class="categories-grid-16">
+                            <a data-tt-thumb="assets/images/emerald.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Trading</strong> is a mechanic that allows players to trade items such as emeralds and books with villagers and wandering traders."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/emerald.png" alt="Trading"
+                                        url="assets/images/emerald.png"></div>
+                                <div class="cat-label-bottom">Trading</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/potion_of_healing.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Brewing</strong> is the process of creating potions, splash potions, and lingering potions using a brewing stand and ingredients."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/potion_of_healing.png" alt="Brewing"
+                                        url="assets/images/potion_of_healing.png"></div>
+                                <div class="cat-label-bottom">Brewing</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/enchanting_table.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Enchanting</strong> adds special properties to tools, weapons, and armor using an enchanting table or anvil and experience levels."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/enchanting_table.png" alt="Enchanting"
+                                        url="assets/images/enchanting_table.png"></div>
+                                <div class="cat-label-bottom">Enchanting</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/slimeball.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Mobs</strong> are living, moving entities in Minecraft, including passive animals, neutral creatures, and hostile monsters."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/slimeball.png" alt="Mobs"
+                                        url="assets/images/slimeball.png"></div>
+                                <div class="cat-label-bottom">Mobs</div>
+                            </a>
+                            <a data-tt-thumb="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop"
+                                data-tt-pixel="false"
+                                data-tt-text="<strong>Blocks</strong> are the basic units of structure in Minecraft that make up the game's world and can be placed or mined anywhere."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/grass_block.png" alt="Blocks"
+                                        url="assets/images/grass_block.png"></div>
+                                <div class="cat-label-bottom">Blocks</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/diamond_pickaxe.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Items</strong> are objects that exist only within the player's inventory, hotbar, containers, or dropped on the ground."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/diamond_pickaxe.png" alt="Items"
+                                        url="assets/images/diamond_pickaxe.png"></div>
+                                <div class="cat-label-bottom">Items</div>
+                            </a>
+                            <a data-tt-thumb="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop"
+                                data-tt-pixel="false"
+                                data-tt-text="<strong>Biomes</strong> are regions in a Minecraft world with distinct terrain generation, climate, foliage colors, and mob spawns."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/pink_petals.png" alt="Biomes"
+                                        url="assets/images/pink_petals.png"></div>
+                                <div class="cat-label-bottom">Biomes</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/experience_bottle.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Status effects</strong> alter how entities behave, move, take damage, or regenerate health for a set duration."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/experience_bottle.png" alt="Effects"
+                                        url="assets/images/experience_bottle.png"></div>
+                                <div class="cat-label-bottom">Effects</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/crafting_table.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Crafting</strong> is the process of constructing tools, items, and blocks via inventory, crafting table, or crafter."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/crafting_table.png" alt="Crafting"
+                                        url="assets/images/crafting_table.png"></div>
+                                <div class="cat-label-bottom">Crafting</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/furnace.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Smelting</strong> uses a furnace, blast furnace, or smoker with fuel to cook food or refine ores and raw materials."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/furnace.png" alt="Smelting"
+                                        url="assets/images/furnace.png"></div>
+                                <div class="cat-label-bottom">Smelting</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/smithing_table.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Smithing</strong> upgrades diamond gear to netherite and applies armor trims using a smithing table."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/smithing_table.png" alt="Smithing"
+                                        url="assets/images/smithing_table.png"></div>
+                                <div class="cat-label-bottom">Smithing</div>
+                            </a>
+                            <a data-tt-thumb="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop"
+                                data-tt-pixel="false"
+                                data-tt-text="<strong>Structures</strong> are naturally generated formations such as villages, wikiles, bastions, and ancient cities."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/sandstone.png" alt="Structures"
+                                        url="assets/images/sandstone.png"></div>
+                                <div class="cat-label-bottom">Structures</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/redstone_dust.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Redstone</strong> is a mechanic used to transmit power and build automated contraptions, logic gates, and farms."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/redstone_dust.png" alt="Redstone"
+                                        url="assets/images/redstone_dust.png"></div>
+                                <div class="cat-label-bottom">Redstone</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/command_block.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Commands</strong> are advanced text instructions entered in chat or command blocks to control world mechanics."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/command_block.png" alt="Commands"
+                                        url="assets/images/command_block.png"></div>
+                                <div class="cat-label-bottom">Commands</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/cobblestone.png" data-tt-pixel="true"
+                                data-tt-text="<strong>History</strong> documents how features, blocks, mobs, and mechanics evolved across versions of Minecraft."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/cobblestone.png" alt="History"
+                                        url="assets/images/cobblestone.png"></div>
+                                <div class="cat-label-bottom">History</div>
+                            </a>
+                            <a data-tt-thumb="assets/images/book_and_quill.png" data-tt-pixel="true"
+                                data-tt-text="<strong>Tutorials</strong> provide step-by-step guides for survival progression, building, redstone, and technical setups."
+                                href="#secao-categorias" class="cat-card">
+                                <div class="cat-icon-top"><img src="assets/images/book_and_quill.png" alt="Tutorials"
+                                        url="assets/images/book_and_quill.png"></div>
+                                <div class="cat-label-bottom">Tutorials</div>
+                            </a>
+                        </section>
+
+                        <!-- 4. SOBRE O JOGO & FRANCHISE NEWS -->
+                        <section id="secao-sobre" class="grid-2-cols">
+                            <div class="wiki-box">
+                                <div>
+                                    <h3>About the game</h3>
+                                    <p><strong>Minecraft</strong> is a 3D sandbox adventure game developed by <a
+                                            href="#">Mojang Studios</a>, where <a href="#">players</a> can interact with
+                                        a fully customizable three-dimensional world made of <a href="#">blocks</a> and
+                                        <a href="#">entities</a>. Its diverse <a href="#">gameplay</a> options allow
+                                        players to choose the way they play, creating infinite possibilities.
+                                    </p>
+                                    <p>There are several actively maintained <a href="#">editions</a> of
+                                        <em>Minecraft</em>:
+                                    </p>
+                                    <ul>
+                                        <li><a href="#"><strong>Java Edition</strong></a> for Windows, macOS, and Linux
+                                        </li>
+                                        <li><a href="#"><strong>Bedrock Edition</strong></a> for Windows, mobile, and
+                                            consoles
+                                            <ul>
+                                                <li><a href="#"><em>Minecraft Education</em></a> is a variant of
+                                                    <em>Bedrock Edition</em> for classrooms
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="#"><strong>China Edition</strong></a> is a localized release of
+                                            both editions for mainland China</li>
+                                    </ul>
+                                </div>
+                                <div class="btn-row">
+                                    <a href="https://minecraft.net" target="_blank" class="btn-3d green">About
+                                        Minecraft</a>
+                                    <a href="#secao-categorias" class="btn-3d">Beginner's guide</a>
+                                    <a href="#secao-versoes" class="btn-3d">Get Minecraft</a>
+                                </div>
+                            </div>
+
+                            <div class="wiki-box">
+                                <div>
+                                    <h3>Franchise news</h3>
+                                    <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>November
+                                            15, 2026</em></p>
+                                    <p>⛄ The <a href="#"><strong>Snow Golem Cape</strong></a> is announced, and <a
+                                            href="#"><em>The Humblers Awaken</em></a> footage is released.</p>
+                                    <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>November
+                                            14, 2026</em></p>
+                                    <p>💿 The <a href="#"><strong>first drop of 2027</strong></a> is announced with <a
+                                            href="#"><strong>throwing discs</strong></a> and more <a
+                                            href="#"><strong>off-hand</strong></a> uses for <em>Bedrock Edition</em>.
+                                    </p>
+                                    <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>November
+                                            13, 2026</em></p>
+                                    <p>📺 <a href="#"><strong>TwitchCon</strong></a> starts, featuring <a
+                                            href="#"><strong>Lifesteal</strong></a> and PVP.</p>
+                                    <p style="font-size:12px; color:var(--text-muted); margin-bottom:2px;"><em>November
+                                            9, 2026</em></p>
+                                    <p>📱 <a href="#"><strong>Realms Pro</strong></a> is released, allowing for 50
+                                        players in a <em>Bedrock Edition Realm</em>.</p>
+                                </div>
+                                <div class="btn-row">
+                                    <button type="button" class="btn-3d"
+                                        onclick="alert('Mostrando todas as notícias')">More...</button>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 5. COMING BACK TO THE GAME & FOR CREATORS -->
+                        <section id="secao-criadores" class="grid-2-cols">
+                            <div class="wiki-box">
+                                <div>
+                                    <h3>Coming back to the game?</h3>
+                                    <p>Check out the most recent updates:</p>
+                                    <div class="timeline-list">
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>🍂 <a href="#">Wilderness Bound</a> <span>–
+                                                September 2026</span>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>✨ <a href="#">Chaos Cubed</a> <span>– June
+                                                2026</span>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>👑 <a href="#">Tiny Takeover</a> <span>–
+                                                March 2026</span>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>🗡️ <a href="#">Mounts of Mayhem</a> <span>–
+                                                December 2025</span>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>🧱 <a href="#">The Copper Age</a> <span>–
+                                                September 2025</span>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-dot"></div>☁️ <a href="#">Chase the Skies</a> <span>–
+                                                June 2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="btn-row">
+                                    <button type="button" class="btn-3d">Java Edition guides</button>
+                                    <button type="button" class="btn-3d">Bedrock Edition guides</button>
+                                </div>
+                            </div>
+
+                            <div class="wiki-box">
+                                <div>
+                                    <h3>For creators</h3>
+                                    <p>Beyond the base game, <em>Minecraft</em> can be modified in various ways by
+                                        players, like tweaking gameplay, adding new features, or even making something
+                                        entirely new out of the game!</p>
+                                    <div class="creators-grid-6">
+                                        <a data-tt-thumb="assets/images/chest.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Marketplace</strong> offers official community worlds, mash-up packs, skin packs, and add-ons for Bedrock Edition."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/chest.png"
+                                                    alt="Marketplace" url="assets/images/chest.png"></div>
+                                            <div class="cat-label-bottom">Marketplace</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/command_block.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Add-ons</strong> customize Bedrock Edition by adding new entities, blocks, items, behaviors, and textures."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/command_block.png"
+                                                    alt="Add-ons" url="assets/images/command_block.png"></div>
+                                            <div class="cat-label-bottom">Add-ons</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/brush.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Resource packs</strong> change textures, models, sounds, shaders, and UI visuals without altering core gameplay."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/brush.png"
+                                                    alt="Resource packs" url="assets/images/brush.png"></div>
+                                            <div class="cat-label-bottom">Resource packs</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/structure_void.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Data packs</strong> customize Java Edition worlds with new recipes, loot tables, advancements, structures, and functions."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/structure_void.png"
+                                                    alt="Data packs" url="assets/images/structure_void.png"></div>
+                                            <div class="cat-label-bottom">Data packs</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/player_head.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Mods</strong> modify Java Edition code to introduce new dimensions, mechanics, tooling, and performance improvements."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/player_head.png"
+                                                    alt="Mods" url="assets/images/player_head.png"></div>
+                                            <div class="cat-label-bottom">Mods</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/book_and_quill.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Protocol</strong> details client-server network packets and communication standards used in multiplayer."
+                                            href="#secao-criadores" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/book_and_quill.png"
+                                                    alt="Protocol" url="assets/images/book_and_quill.png"></div>
+                                            <div class="cat-label-bottom">Protocol</div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- SEÇÃO IN OTHER LANGUAGES: PONTO FINAL ENTRE ABA CENTRAL E ABA LATERAL DIREITA -->
+                        <section id="secao-idiomas" class="wiki-box" style="border-bottom: 4px solid #3c8527;">
+                            <h3>In other languages</h3>
+                            <p>The Minecraft Wiki is an <a href="#">international community</a>. Visit or contribute to
+                                wikis in other languages to help share <em>Minecraft</em> knowledge worldwide!</p>
+                            <div class="langs-grid">
+                                <a href="#secao-idiomas" class="btn-3d">Deutsch</a>
+                                <a href="#secao-idiomas" class="btn-3d">Español</a>
+                                <a href="#secao-idiomas" class="btn-3d">Français</a>
+                                <a href="#secao-idiomas" class="btn-3d">עברית</a>
+                                <a href="#secao-idiomas" class="btn-3d">Italiano</a>
+                                <a href="#secao-idiomas" class="btn-3d">日本語</a>
+                                <a href="#secao-idiomas" class="btn-3d">한국어</a>
+                                <a href="#secao-idiomas" class="btn-3d">文言</a>
+                                <a href="#secao-idiomas" class="btn-3d">Nederlands</a>
+                                <a href="#secao-idiomas" class="btn-3d green">Português</a>
+                                <a href="#secao-idiomas" class="btn-3d">Русский</a>
+                                <a href="#secao-idiomas" class="btn-3d">ไทย</a>
+                                <a href="#secao-idiomas" class="btn-3d">Українська</a>
+                                <a href="#secao-idiomas" class="btn-3d">中文</a>
+                            </div>
+                            <div style="text-align:center; margin-top:8px;">
+                                <button type="button" class="btn-3d green" style="padding:14px 36px;">Translation
+                                    projects</button>
+                            </div>
+                            <div style="text-align:right; font-size:12px; font-style:italic; margin-top:10px;">
+                                <a href="#">Changes for the main page can be proposed here.</a>
+                            </div>
+                        </section>
+
+                    </div>
+
+                    <!-- ABA LATERAL DIREITA (SCROLL SEPARADO E ÚNICO NO DESKTOP | DIVIDIDA EM BLOCO 2 E 4 NO MOBILE) -->
+                    <aside class="right-column">
+                        <div id="right-sticky-scroll" class="right-sticky-scroll">
+                            <!-- BLOCO 2 NO MOBILE: SEÇÃO MINECRAFT WIKI -->
+                            <div id="right-wiki-intro-card" class="right-wiki-box" style="text-align:center;">
+                                <div class="right-logo-banner">
+                                    <span class="r-main">MINECRAFT</span>
+                                    <span class="r-sub">WIKI</span>
+                                </div>
+                                <p style="font-size:13px; line-height:1.45;">
+                                    Welcome to the most comprehensive <a href="#">wiki</a> about the <a
+                                        href="#"><em>Minecraft</em> franchise</a>, proudly community-run since 2009.<br>
+                                    <a href="#"><strong>Anyone can contribute!</strong></a>
+                                </p>
+                                <div
+                                    style="font-size:12.5px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border-light);">
+                                    <strong style="color:var(--link-blue);">18,667</strong> articles •
+                                    <strong style="color:var(--link-blue);">178,471</strong> files •
+                                    <strong style="color:var(--link-blue);">2,525</strong> active users
+                                </div>
+                                <div class="social-icons-grid">
+                                    <a href="https://bsky.app" target="_blank" class="social-btn-3d s-bluesky"
+                                        title="Bluesky">🦋</a>
+                                    <a href="https://twitter.com" target="_blank" class="social-btn-3d s-twitter"
+                                        title="Twitter">🐦</a>
+                                    <a href="https://mastodon.social" target="_blank" class="social-btn-3d s-mastodon"
+                                        title="Mastodon">🐘</a>
+                                    <a href="https://zotero.org" target="_blank" class="social-btn-3d s-zotero"
+                                        title="Zotero">Z</a>
+                                    <a href="https://discord.com" target="_blank" class="social-btn-3d s-discord"
+                                        title="Discord">💬</a>
+                                </div>
+                            </div>
+
+                            <!-- BLOCO 4 NO MOBILE: RESTO DO CONTEÚDO DA ABA LATERAL DIREITA -->
+                            <div id="right-wiki-rest-cards" style="display:flex; flex-direction:column; gap:16px;">
+                                <div class="right-wiki-box">
+                                    <h4>Did you know...</h4>
+                                    <ul
+                                        style="padding-left:18px; font-size:13px; line-height:1.5; display:flex; flex-direction:column; gap:7px;">
+                                        <li>... that <a href="#">sculk sensors</a> were made because Brandon Pearce
+                                            wondered
+                                            what would happen if he applied the sculk mechanic to a block?</li>
+                                        <li>... that when <a href="#">saturation</a> is not at zero, <a
+                                                href="#">health</a>
+                                            regenerates much faster in <a href="#">Java Edition</a> than in <a
+                                                href="#">Bedrock Edition</a>?</li>
+                                        <li>... that <a href="#">fish</a>, <a href="#">axolotls</a> and <a
+                                                href="#">tadpoles</a> can be renamed by catching them in <a
+                                                href="#">buckets</a> and renaming them in an <a href="#">anvil</a>?</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <button type="button" class="btn-3d">More facts!</button>
+                                    </div>
+                                </div>
+
+                                <div class="right-wiki-box">
+                                    <h4>Help improve the wiki!</h4>
+                                    <p style="font-size:13px; line-height:1.45;">The wiki is made by people like you. If
+                                        you
+                                        see something you think could be improved on a page, just click the
+                                        <strong>"Edit"</strong> or <strong>"Edit source"</strong> button.
+                                    </p>
+                                    <div class="btn-row">
+                                        <button type="button" class="btn-3d green">Start here</button>
+                                        <button type="button" class="btn-3d">Need help?</button>
+                                    </div>
+                                </div>
+
+                                <div class="right-wiki-box">
+                                    <h4>Wiki tools</h4>
+                                    <div class="tools-grid-3">
+                                        <a data-tt-thumb="assets/images/experience_bottle.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Calculators</strong> help compute Nether portal coordinates, enchanting odds, beacon ranges, and resource ratios."
+                                            href="#secao-categorias" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/experience_bottle.png"
+                                                    alt="Calculators" url="assets/images/experience_bottle.png"></div>
+                                            <div class="cat-label-bottom">Calculators</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/player_head.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Hey Wiki mod</strong> lets you look up wiki articles directly inside Minecraft while playing."
+                                            href="#secao-categorias" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/player_head.png"
+                                                    alt="Hey Wiki mod" url="assets/images/player_head.png"></div>
+                                            <div class="cat-label-bottom">Hey Wiki mod</div>
+                                        </a>
+                                        <a data-tt-thumb="assets/images/compass.png" data-tt-pixel="true"
+                                            data-tt-text="<strong>Indie Wiki Buddy</strong> redirects search results from Fandom toward independent community wikis."
+                                            href="#secao-categorias" class="cat-card">
+                                            <div class="cat-icon-top"><img src="assets/images/compass.png"
+                                                    alt="Indie Wiki Buddy" url="assets/images/compass.png"></div>
+                                            <div class="cat-label-bottom">Indie Wiki Buddy</div>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="right-wiki-box">
+                                    <h4>Wiki news</h4>
+                                    <p style="font-size:12.5px; line-height:1.45; margin-bottom:8px;"><strong>August 30,
+                                            2026</strong> – The English Minecraft Wiki is <a href="#">now available
+                                            offline</a> as a single downloadable file.</p>
+                                    <p style="font-size:12.5px; line-height:1.45; margin-bottom:8px;"><strong>May 27,
+                                            2026</strong> – The <em>Dungeons II</em> namespace has been created, the
+                                        home
+                                        for pages about <a href="#"><em>Minecraft Dungeons II</em></a>.</p>
+                                    <p style="font-size:12.5px; line-height:1.45;"><strong>April 20, 2026</strong> – The
+                                        Hypixel SkyBlock Wiki has moved to hypixelskyblock.minecraft.wiki after <a
+                                            href="#">forking from Fandom</a>.</p>
+                                </div>
+
+                                <div id="related-communities-box" class="right-wiki-box">
+                                    <h4>Related communities</h4>
+                                    <div class="communities-grid-2">
+                                        <div>
+                                            <strong style="display:block; margin-bottom:4px;">Websites</strong>
+                                            <ul>
+                                                <li><a href="#">Hypixel SkyBlock Wiki</a></li>
+                                                <li><a href="#">Feed The Beast Wiki</a> <span
+                                                        style="color:var(--text-muted);">(mods)</span></li>
+                                                <li><a href="#">Minecraft Discontinued Features Wiki</a></li>
+                                                <li><a href="#">Bedrock Wiki</a> <span
+                                                        style="color:var(--text-muted);">(technical)</span></li>
+                                                <li><a href="#">Omniarchive</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <strong style="display:block; margin-bottom:4px;">Official sites</strong>
+                                            <ul>
+                                                <li><a href="#">Website</a></li>
+                                                <li><a href="#">Discord server</a></li>
+                                                <li><a href="#">Social media</a></li>
+                                                <li><a href="#">Feedback</a> (<a href="#">Discord</a>)</li>
+                                                <li><a href="#">Help Center</a> (<a href="#">Education</a>)</li>
+                                                <li><a href="#">Bug Tracker</a> (<a href="#">Discord</a>)</li>
+                                                <li><a href="#">Creator documentation</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <strong style="display:block; margin-bottom:4px;">Reddit
+                                                communities</strong>
+                                            <ul>
+                                                <li><a href="#">r/Minecraft</a></li>
+                                                <li><a href="#">r/realms</a></li>
+                                                <li><a href="#">r/feedthebeast</a> <span
+                                                        style="color:var(--text-muted);">(mods)</span></li>
+                                                <li><a href="#">r/admincraft</a> <span
+                                                        style="color:var(--text-muted);">(server admin)</span></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <strong style="display:block; margin-bottom:4px;">Discord servers</strong>
+                                            <ul>
+                                                <li><a href="#">Minecraft Commands</a></li>
+                                                <li><a href="#">Community support</a></li>
+                                                <li><a href="#">Minecraft Protocol</a></li>
+                                                <li><a href="#">Bedrock Add-Ons</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </section>
+                    </aside>
+                </div>
 
-                <!-- Section 7: Em outros idiomas -->
-                <section class="searchable-section content-section-box">
-                    <h3 style="font-size:16px; font-weight:700; margin-bottom:8px;">Em outros idiomas</h3>
-                    <p style="font-size:13.5px; margin-bottom:12px;">A Minecraft Wiki é uma <a href="#">comunidade
-                            internacional</a> . Visite ou contribua para wikis em outros idiomas para ajudar a
-                        compartilhar conhecimento <em>sobre Minecraft com o mundo todo!</em></p>
-                    <div class="langs-grid">
-                        <a href="#" class="lang-badge">Alemão</a>
-                        <a href="#" class="lang-badge">Espanhol</a>
-                        <a href="#" class="lang-badge">Francês</a>
-                        <a href="#" class="lang-badge">עברית</a>
-                        <a href="#" class="lang-badge">Italiano</a>
-                        <a href="#" class="lang-badge">日本語</a>
-                        <a href="#" class="lang-badge">한국어</a>
-                        <a href="#" class="lang-badge">文言</a>
-                        <a href="#" class="lang-badge">Países Baixos</a>
-                        <a href="#" class="lang-badge">Português</a>
-                        <a href="#" class="lang-badge">Русский</a>
-                        <a href="#" class="lang-badge">Tailandês</a>
-                        <a href="#" class="lang-badge">Ucraniano</a>
-                        <a href="#" class="lang-badge">中文</a>
-                    </div>
-                    <div style="text-align:center; margin-top:10px;">
-                        <button class="wiki-action-btn green" style="width:auto; padding:10px 32px;">Projetos de
-                            tradução</button>
-                    </div>
-                    <div class="bottom-proposal-bar">
-                        <a href="#">As alterações para a página principal podem ser propostas aqui.</a>
-                    </div>
-                </section>
-
-                <section class="searchable-section content-section-box">
-                    <a href="#">Categoria</a>: <a href="#">Wiki do Minecraft</a>
-                </section>
-
-            </div>
-
-            <!-- MENU LATERAL DIREITO -->
-            <aside class="right-column">
-                <div class="wiki-card-box">
-                    <div class="wiki-main-logo-box">
-                        <div class="right-logo-banner">
-                            <span class="r-main">MINECRAFT</span>
-                            <span class="r-sub">WIKI</span>
-                        </div>
-                        <p>Bem-vindo(a) à <a href="#">wiki</a> mais completa sobre <a href="#">a franquia
-                                <em>Minecraft</em></a>, orgulhosamente administrada pela comunidade desde 2009.<br><a
-                                href="#"><strong>Qualquer pessoa pode contribuir!</strong></a></p>
-                        <div class="wiki-stats-summary">
-                            <strong>18.528</strong> artigos • <strong>177.551</strong> arquivos • <strong>2.561</strong>
-                            usuários ativos
-                        </div>
-                    </div>
-
-                    <div class="social-icons-grid">
-                        <a href="https://bsky.app" target="_blank" class="social-btn s-bluesky" title="Bluesky">🦋</a>
-                        <a href="https://twitter.com" target="_blank" class="social-btn s-twitter"
-                            title="Twitter">🐦</a>
-                        <a href="https://mastodon.social" target="_blank" class="social-btn s-mastodon"
-                            title="Mastodon">🐘</a>
-                        <a href="https://zotero.org" target="_blank" class="social-btn s-zotero" title="Zotero">Z</a>
-                        <a href="https://discord.com" target="_blank" class="social-btn s-discord"
-                            title="Discord">💬</a>
+                <!-- CATEGORIA ABRANGENDO TODA A LARGURA (CENTRAL + DIREITA) -->
+                <div class="full-width-bottom-section">
+                    <div class="wiki-box" style="padding:10px 14px; font-size:12.5px;">
+                        <div><a href="#">Category</a>: <a href="#">Minecraft Wiki</a></div>
                     </div>
                 </div>
 
-                <div class="wiki-card-box">
-                    <h4 style="font-size:15px; font-weight:700; margin-bottom:10px;">Você sabia...</h4>
-                    <ul
-                        style="padding-left:16px; font-size:13px; display:flex; flex-direction:column; gap:7px; line-height:1.45;">
-                        <li>... que as texturas da <a href="#"
-                                style="color:var(--link-blue); text-decoration:none;">prismarina</a> e <a href="#"
-                                style="color:var(--link-blue); text-decoration:none;">das lanternas-do-mar</a> são
-                            animadas?</li>
-                        <li>... que o nome original do <a href="#"
-                                style="color:var(--link-blue); text-decoration:none;">bioma do Fim</a> era "Céu"?</li>
-                        <li>... que a textura original <a href="#"
-                                style="color:var(--link-blue); text-decoration:none;">da espada de ferro</a> foi tirada
-                            do jogo abandonado de <a href="#"
-                                style="color:var(--link-blue); text-decoration:none;">Notch, <em>Legend of the
-                                    Chambered</em></a>?</li>
-                    </ul>
-                    <div class="btn-row" style="margin-top:12px;">
-                        <button class="wiki-action-btn">Mais fatos!</button>
-                    </div>
-                </div>
+            </main>
 
-                <div class="wiki-card-box">
-                    <h4 style="font-size:15px; font-weight:700; margin-bottom:8px;">Ajude a melhorar a wiki!</h4>
-                    <p style="font-size:13px; color:var(--text-dark); line-height:1.45; margin-bottom:10px;">A wiki é
-                        feita por pessoas como você. Se você vir algo que acha que pode ser melhorado em uma página,
-                        basta clicar no botão <strong>"Editar"</strong> ou <strong>"Editar código-fonte"</strong>.</p>
-                    <div class="btn-row">
-                        <button class="wiki-action-btn green">Comece aqui</button>
-                        <button class="wiki-action-btn">Precisar de ajuda?</button>
-                    </div>
-                </div>
-
-                <div class="wiki-card-box">
-                    <h4 style="font-size:15px; font-weight:700; margin-bottom:10px;">Ferramentas Wiki</h4>
-                    <div class="tools-grid-3">
-                        <a href="#" class="tool-card-item">
-                            <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Experience_Bottle.png"
-                                    alt="Calc"></div>
-                            <div class="cat-label-bottom">Calculadoras</div>
-                        </a>
-                        <a href="#" class="tool-card-item">
-                            <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Player_Head.png"
-                                    alt="Mod"></div>
-                            <div class="cat-label-bottom">Olá, mod Wiki</div>
-                        </a>
-                        <a href="#" class="tool-card-item">
-                            <div class="cat-icon-top"><img src="https://minecraft.wiki/images/Compass.png" alt="Indie">
-                            </div>
-                            <div class="cat-label-bottom">Indie Wiki Buddy</div>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="wiki-card-box">
-                    <h4 style="font-size:15px; font-weight:700; margin-bottom:10px;">Notícias da Wiki</h4>
-                    <p style="font-size:12.5px; line-height:1.45; margin-bottom:9px;"><strong>30 de agosto de
-                            2026</strong> – A Wiki de Minecraft em inglês <a href="#"
-                            style="color:var(--link-blue); text-decoration:none;">agora está disponível offline</a> como
-                        um único arquivo para download.</p>
-                    <p style="font-size:12.5px; line-height:1.45; margin-bottom:9px;"><strong>27 de maio de
-                            2026</strong> – O espaço de nomes <em>Dungeons II</em> foi criado, sendo o local para
-                        páginas sobre <a href="#" style="color:var(--link-blue); text-decoration:none;"><em>Minecraft
-                                Dungeons II</em></a>.</p>
-                    <p style="font-size:12.5px; line-height:1.45;"><strong>20 de abril de 2026</strong> – O Hypixel
-                        SkyBlock Wiki foi transferido para hypixelskyblock.minecraft.wiki após <a href="#"
-                            style="color:var(--link-blue); text-decoration:none;">ser derivado do Fandom</a>.</p>
-                </div>
-
-                <div class="communities-box">
-                    <div class="communities-inner">
-                        <h4 style="font-size:15px; font-weight:700; margin-bottom:8px;">Comunidades relacionadas</h4>
-                        <div class="communities-grid-2">
-                            <div>
-                                <strong style="font-size:12.5px; display:block; margin-bottom:5px;">Sites da
-                                    Web</strong>
-                                <ul>
-                                    <li><a href="#">Wiki do Hypixel SkyBlock</a></li>
-                                    <li><a href="#">Wiki de Feed The Beast</a> ( <a href="#">mods</a> )</li>
-                                    <li><a href="#">Wiki de Recursos Descontinuados do Minecraft</a></li>
-                                    <li><a href="#">Wiki do Bedrock</a> <span
-                                            style="color:var(--text-muted);">(técnico)</span></li>
-                                    <li><a href="#">Omniarquivo</a></li>
-                                </ul>
-                            </div>
-                            <div>
-                                <strong style="font-size:12.5px; display:block; margin-bottom:5px;">Sites
-                                    oficiais</strong>
-                                <ul>
-                                    <li><a href="#">Site</a></li>
-                                    <li><a href="#">Servidor do Discord</a></li>
-                                    <li><a href="#">mídias sociais</a></li>
-                                    <li><a href="#">Feedback</a> ( <a href="#">Discord</a> )</li>
-                                    <li><a href="#">Central de Ajuda</a> ( <a href="#">Educação</a> )</li>
-                                    <li><a href="#">Rastreador de bugs</a> ( <a href="#">Discord</a> )</li>
-                                    <li><a href="#">Documentação do criador</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="communities-full-width-section">
-                        <div class="communities-grid-2" style="margin-top:0;">
-                            <div>
-                                <strong style="display:block; margin-bottom:5px; font-size:12.5px;">Comunidades do
-                                    Reddit</strong>
-                                <ul>
-                                    <li><a href="#">r/Minecraft</a></li>
-                                    <li><a href="#">r/realms</a></li>
-                                    <li><a href="#">r/feedthebeast</a> ( <a href="#">mods</a> )</li>
-                                    <li><a href="#">r/admincraft</a> ( <a href="#">administrador do servidor</a> )</li>
-                                </ul>
-                            </div>
-                            <div>
-                                <strong style="display:block; margin-bottom:5px; font-size:12.5px;">Servidores do
-                                    Discord</strong>
-                                <ul>
-                                    <li><a href="#">Comandos do Minecraft</a></li>
-                                    <li><a href="#">Apoio comunitário</a></li>
-                                    <li><a href="#">Protocolo Minecraft</a></li>
-                                    <li><a href="#">Complementos para Bedrock</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </aside>
+            <!-- BLOCO 6 NO MOBILE: FOOTER INTEGRADO AO VISUAL DA WIKI -->
+            <div id="auto-load_footer" translate="yes"></div>
 
         </div>
-
-        <!-- RODAPÉ DA PÁGINA -->
-        <footer class="wiki-root-footer">
-            <div class="footer-content">
-                <div class="footer-text-col">
-                    <p>Esta página foi editada pela última vez em 8 de novembro de 2026, às 06:03.</p>
-                    <p>O conteúdo deste site está licenciado sob <strong>CC BY-NC-SA 3.0</strong>, salvo indicação em
-                        contrário; <a href="#" style="color:#79b8ff; text-decoration:none;">termos adicionais podem ser
-                            aplicados</a>.<br>Este não é um site oficial do Minecraft. Não temos qualquer ligação com a
-                        Mojang ou a Microsoft.</p>
-                    <div class="footer-links-row">
-                        <a href="#">Política de Privacidade</a>
-                        <a href="#">Sobre a Wiki do Minecraft</a>
-                        <a href="#">Avisos legais</a>
-                        <a href="#">Termos de Uso</a>
-                        <a href="#">Contate a gosma estranha</a>
-                        <a href="#">Visualização em dispositivos móveis</a>
-                    </div>
-                </div>
-                <div class="footer-badges-col">
-                    <div class="footer-badge-pill">CC BY-NC-SA<br><span style="font-weight:400; font-size:9px;">3.0
-                            Unported</span></div>
-                    <div class="footer-badge-pill">hosted by<br><span style="font-size:11px;">Weird Gloop</span></div>
-                </div>
-            </div>
-        </footer>
     </div>
 
-    <script src="script.js"></script>
+    <data id="wiki-search-config" data-empty-title="Todos os elementos HTML da página"
+        data-query-title-prefix="Resultados para" data-items-suffix="itens"
+        data-sub-label="Clique para ir até este elemento"
+        data-footer-empty-hint="Dica: digite uma tag (ex: &lt;strong&gt;h3&lt;/strong&gt;, &lt;strong&gt;button&lt;/strong&gt;) ou qualquer texto"
+        data-footer-query-prefix="Ir para o primeiro resultado de"></data>
+
+    <!-- JAVASCRIPT UNIFICADO E OTIMIZADO -->
+    <script src="JavaScript/home/effects.js"></script>
+    <script src="JavaScript/home/load-html.js"></script>
+    <script src="JavaScript/home/player.js"></script>
+    <script src="JavaScript/home/base-website.js"></script>
+    <script src="JavaScript/home/nav-header-global.js"></script>
 </body>
 
 </html>

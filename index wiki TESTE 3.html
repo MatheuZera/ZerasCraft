@@ -1,0 +1,3785 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!--Estas tags são a base do seu site. O charset="UTF-8" garante que todos os caracteres, como acentos e emojis, sejam exibidos corretamente.-->
+  <meta charset="UTF-8" />
+  <!--Diz ao navegador para ajustar a largura da página à largura do dispositivo, tornando seu site responsivo em celulares e tablets.-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!---->
+  <!--A primeira é para o favicon, o pequeno ícone que aparece na aba do navegador-->
+  <link rel="icon" href="assets/images/geral/icone.png" type="image/x-icon" />
+
+  <!---->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!---->
+
+  <!--é a breve descrição da sua página que pode aparecer no Google-->
+  <meta name="description"
+    content="Seu universo Minecraft para construir, aventurar e criar memórias inesquecíveis no Mundo Zera's Craft. Junte-se à nossa comunidade vibrante!" />
+  <!--são palavras-chave que ajudam a categorizar o conteúdo-->
+  <meta name="keywords"
+    content="Minecraft, Servidor Minecraft, Zera's Craft, comunidade, eventos, multiplayer, sobrevivência, construções, mods, jogo" />
+  <!--Identifica o autor do documento HTML.-->
+  <meta name="author" content="Seu Nome ou Nome da Equipe Zera's Craft" />
+  <!--instrui o Google a "indexar" (adicionar aos resultados de busca) e "seguir" os links da sua página-->
+  <meta name="robots" content="index, follow" />
+
+  <!--A URL da imagem que aparecerá como miniatura. Esta é a tag mais importante para criar uma pré-visualização visualmente atraente.-->
+  <!--O título que aparece na pré-visualização.-->
+  <meta property="og:title" content="Mundo Zera's Craft - Início Oficial" />
+  <!--A descrição que aparece na pré-visualização.-->
+  <meta property="og:description"
+    content="Seu universo Minecraft para construir, aventurar e criar memórias inesquecíveis no Mundo Zera's Craft. Junte-se à nossa comunidade vibrante!" />
+  <!--A URL da imagem que aparecerá como miniatura. Esta é a tag mais importante para criar uma pré-visualização visualmente atraente.-->
+  <meta property="og:image" content="https://matheuzera.github.io/ZerasCraft/assets/images/1.site/og-image-home.jpg" />
+  <!--A URL da página.-->
+  <meta property="og:url" content="https://seusite.com.br/index.html" />
+
+  <!--Fornecem contexto adicional sobre o tipo de conteúdo (p. ex., "website"), o nome do site e o idioma.-->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mundo Zera's Craft" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!--Elas garantem que, mesmo em uma plataforma diferente, a pré-visualização do seu link seja profissional e visualmente atraente.-->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@SeuTwitterHandle" />
+  <meta name="twitter:creator" content="@SeuTwitterHandle" />
+  <meta name="twitter:title" content="Mundo Zera's Craft - O Melhor Servidor de Minecraft!" />
+  <meta name="twitter:description"
+    content="Aventure-se em um mundo épico, construa, explore e faça amigos. Junte-se à comunidade do Zera's Craft!" />
+  <!---->
+  <meta name="twitter:image"
+    content="https://matheuzera.github.io/ZerasCraft/assets/images/1.site/twitter-card-home.jpg" />
+  <!--Ela define a cor da barra de endereço em navegadores de celular Android, como o Chrome-->
+  <meta name="theme-color" content="#347C2F" />
+  <!-- Links para ScrollReveal e CountUp.js -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.0.7/countUp.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS Globais -->
+  <link rel="stylesheet" href="CSS/home/styles.css" />
+  <link rel="stylesheet" href="CSS/home/styles2.css" />
+  <link rel="stylesheet" href="CSS/home/nav-header.css" />
+  <link rel="stylesheet" href="CSS/home/elements.css" />
+  <link rel="stylesheet" href="CSS/home/nav-headerv2.css" />
+  <link rel="stylesheet" href="CSS/home/NEW3.css" />
+  <title>Zera's Craft Home</title>
+</head>
+
+<body>
+
+  <div id="auto-load_navigation-desktop"></div>
+  <div id="auto-load_navigation-menu"></div>
+  <div id="auto-load_navigation-mobile"></div>
+
+  <!-- BACKDROP E GAVETA DO BOTÃO MENU (3 NÍVEIS: 2 TEXTO + 1 COM IMAGENS SUTIS) -->
+  <div id="zc-drawer-backdrop" class="zc-drawer-backdrop" onclick="toggleDrawer(false)"></div>
+  <aside id="drawer-primary" class="zc-slide-drawer" aria-label="Menu principal">
+    <div class="zc-drawer-header">
+      <img class="zc-drawer-brand-img" src="assets/images/minecraft_wiki_logo.png" alt="Zera's Craft">
+      <button type="button" class="zc-drawer-close-btn" onclick="toggleDrawer(false)" title="Fechar menu">✕</button>
+    </div>
+
+    <div class="zc-drawer-stage">
+      <!-- NÍVEL 1: MENU PRINCIPAL -->
+      <div id="drawer-main-view" class="zc-drawer-body">
+        <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-jogos-text')">
+          <span>JOGOS</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-loja-text')">
+          <span>LOJA</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-explorar-text')">
+          <span>EXPLORAR</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <button type="button" class="zc-menu-list-item" onclick="openDrawerLayer('layer-comunidade-text')">
+          <span>COMUNIDADE</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <a href="#secao-sobre" class="zc-menu-list-item" onclick="toggleDrawer(false)">
+          <span>SUPORTE</span>
+        </a>
+
+        <button type="button" class="zc-menu-list-item" onclick="focusDrawerSearch()">
+          <span class="zc-menu-item-left">
+            <img class="zc-menu-item-icon" src="assets/images/search_icon.png" alt="">
+            <span>PESQUISAR</span>
+          </span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <a href="#secao-sobre" class="zc-menu-list-item" onclick="toggleDrawer(false)">
+          <span class="zc-menu-item-left">
+            <img class="zc-menu-item-icon" src="assets/images/player_head.png" alt="">
+            <span>CONTA</span>
+          </span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+      </div>
+
+      <!-- NÍVEL 2 (SEÇÃO 1 APENAS TEXTO): JOGOS -->
+      <div id="layer-jogos-text" class="zc-drawer-layer level-text">
+        <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-jogos-text')">
+          <span>‹</span>
+          <span>VOLTAR</span>
+        </button>
+        <div class="zc-layer-heading">JOGOS</div>
+
+        <button type="button" class="zc-menu-text-item" onclick="openDrawerLayer('layer-java-bedrock-media')">
+          <span>Minecraft Java &amp; Bedrock</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </button>
+
+        <a href="#right-wiki-rest-cards" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Minecraft Dungeons II</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+
+        <a href="#secao-franquia-ativa" class="zc-menu-text-item"
+          onclick="toggleDrawer(false); selectFranchise('masmorras');">
+          <span>Minecraft Dungeons</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+
+        <a href="#secao-franquia-ativa" class="zc-menu-text-item"
+          onclick="toggleDrawer(false); selectFranchise('lendas');">
+          <span>Minecraft Legends</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+
+        <a href="#secao-all-versions" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Minecraft Education</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+
+        <div class="zc-layer-green-bar"></div>
+        <div class="zc-layer-quick-links">
+          <a href="#secao-versoes" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Baixar o
+            Minecraft</a>
+          <a href="#secao-criadores" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Resgatar um
+            código de presente</a>
+        </div>
+      </div>
+
+      <!-- NÍVEL 2 (SEÇÃO 2 APENAS TEXTO): LOJA / EXPLORAR / COMUNIDADE -->
+      <div id="layer-loja-text" class="zc-drawer-layer level-text">
+        <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-loja-text')">
+          <span>‹</span>
+          <span>VOLTAR</span>
+        </button>
+        <div class="zc-layer-heading">LOJA</div>
+        <a href="#secao-criadores" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Marketplace</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <a href="#secao-sobre" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Realms Pro</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <div class="zc-layer-green-bar"></div>
+        <div class="zc-layer-quick-links">
+          <a href="#secao-criadores" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Ver pacotes e
+            add-ons</a>
+        </div>
+      </div>
+
+      <div id="layer-explorar-text" class="zc-drawer-layer level-text">
+        <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-explorar-text')">
+          <span>‹</span>
+          <span>VOLTAR</span>
+        </button>
+        <div class="zc-layer-heading">EXPLORAR</div>
+        <a href="#secao-herois" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Rumo à natureza selvagem</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <a href="#secao-categorias" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Guias, Biomas &amp; Redstone</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <div class="zc-layer-green-bar"></div>
+        <div class="zc-layer-quick-links">
+          <a href="#secao-idiomas" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Outros idiomas da
+            Wiki</a>
+        </div>
+      </div>
+
+      <div id="layer-comunidade-text" class="zc-drawer-layer level-text">
+        <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-comunidade-text')">
+          <span>‹</span>
+          <span>VOLTAR</span>
+        </button>
+        <div class="zc-layer-heading">COMUNIDADE</div>
+        <a href="https://discord.com" target="_blank" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Discord Oficial</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <a href="#secao-criadores" class="zc-menu-text-item" onclick="toggleDrawer(false)">
+          <span>Criadores e Projetos</span>
+          <span class="zc-menu-item-chevron">›</span>
+        </a>
+        <div class="zc-layer-green-bar"></div>
+        <div class="zc-layer-quick-links">
+          <a href="#secao-sobre" class="zc-layer-quick-link" onclick="toggleDrawer(false)">Portal da
+            Comunidade</a>
+        </div>
+      </div>
+
+      <!-- NÍVEL 3 (DEFINITIVO DOS LINKS COM IMAGENS SUTIS): MINECRAFT JAVA & BEDROCK -->
+      <div id="layer-java-bedrock-media" class="zc-drawer-layer level-media">
+        <button type="button" class="zc-layer-back-btn" onclick="closeDrawerLayer('layer-java-bedrock-media')">
+          <span>‹</span>
+          <span>JOGOS</span>
+        </button>
+
+        <div class="zc-layer-heading">MINECRAFT JAVA &amp; BEDROCK</div>
+
+        <a href="#secao-versoes" class="zc-media-link-row" onclick="toggleDrawer(false)">
+          <img class="zc-media-thumb-subtle" src="assets/images/grass_block.png" alt="Minecraft">
+          <span class="zc-media-link-copy">
+            <span class="zc-media-link-title">Minecraft</span>
+            <span class="zc-media-link-desc">Explore o seu próprio mundo, sobreviva à noite e crie tudo o
+              que puder imaginar.</span>
+          </span>
+        </a>
+
+        <a href="#secao-herois" class="zc-media-link-row" onclick="toggleDrawer(false)">
+          <img class="zc-media-thumb-subtle" src="assets/images/oak_sapling.png" alt="Atualizações de jogo">
+          <span class="zc-media-link-copy">
+            <span class="zc-media-link-title">Atualizações de jogo</span>
+            <span class="zc-media-link-desc">Explore o histórico das atualizações de Minecraft.</span>
+          </span>
+        </a>
+
+        <a href="#secao-sobre" class="zc-media-link-row" onclick="toggleDrawer(false)">
+          <img class="zc-media-thumb-subtle" src="assets/images/emerald.png" alt="Minecraft Realms">
+          <span class="zc-media-link-copy">
+            <span class="zc-media-link-title">Minecraft Realms</span>
+            <span class="zc-media-link-desc">Jogue com seus amigos no seu próprio servidor pessoal.</span>
+          </span>
+        </a>
+
+        <div class="zc-media-bottom-list">
+          <a href="#secao-versoes" class="zc-media-bottom-link accent-green" onclick="toggleDrawer(false)">Comprar
+            Minecraft</a>
+          <a href="#secao-sobre" class="zc-media-bottom-link" onclick="toggleDrawer(false)">Novo no
+            Minecraft?</a>
+          <a href="#secao-all-versions" class="zc-media-bottom-link" onclick="toggleDrawer(false)">Experimente
+            o Minecraft gratuitamente</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- SHELL GERAL (PERMITE SCROLL INDEPENDENTE NO DESKTOP E REORDENAÇÃO NO MOBILE) -->
+  <div class="app-shell">
+
+    <!-- ABA LATERAL ESQUERDA (SCROLL SEPARADO E ÚNICO NO DESKTOP | BLOCO 5 NO MOBILE) -->
+    <aside class="wiki-left-sidebar">
+      <div class="wiki-left-logo-box">
+        <img src="assets/images/minecraft_wiki_logo.png" alt="Minecraft Wiki"
+          url="assets/images/minecraft_wiki_logo.png">
+      </div>
+
+      <div class="wiki-left-stats-bar">
+        <div><span>18.667</span> artigos</div>
+        <div><span>178.471</span> arquivos</div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Navegação</button>
+        <div class="wiki-left-links">
+          <a href="#secao-sobre">Como ajudar</a>
+          <a href="#secao-sobre">Alterações recentes</a>
+          <a href="#secao-categorias">Página aleatória</a>
+          <a href="https://discord.com" target="_blank" class="wiki-left-discord-btn">💬 Wiki Discord</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Comunidade Wiki</button>
+        <div class="wiki-left-links">
+          <a href="#secao-sobre">Portal da Comunidade</a>
+          <a href="#secao-sobre">Fórum da Wiki</a>
+          <a href="#secao-criadores">Projetos</a>
+          <a href="#secao-sobre">Regras da Wiki</a>
+          <a href="#secao-sobre">Guia de estilo</a>
+          <a href="#secao-sobre">Notabilidade</a>
+          <a href="#secao-sobre">Sandbox</a>
+          <a href="#secao-sobre">Painel de administradores</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-promo-box">
+        <span class="wiki-left-promo-close" onclick="this.parentElement.style.display='none'">✕</span>
+        <img src="assets/images/grass_block.png" alt="Grass Block" url="assets/images/grass_block.png">
+        <p>Tired of seeing Fandom results on Google?</p>
+        <span class="wiki-left-promo-highlight">Hide them forever with two clicks</span>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Franquia</button>
+        <div class="wiki-left-links">
+          <a href="#minecraft" onclick="selectFranchise('minecraft')">Minecraft</a>
+          <a href="#masmorras" onclick="selectFranchise('masmorras')">Minecraft Dungeons</a>
+          <a href="#filme" onclick="selectFranchise('filme')">A Minecraft Movie</a>
+          <a href="#lendas" onclick="selectFranchise('lendas')">Minecraft Legends</a>
+          <a href="#modo-historia" onclick="selectFranchise('modo-historia')">Minecraft: Story Mode</a>
+          <a href="#terra" onclick="selectFranchise('terra')">Minecraft Earth</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Versões recentes</button>
+        <div class="wiki-left-links">
+          <span class="sub-ver-label">Java Edition</span>
+          <a href="#secao-versoes" class="sub-ver-meta">Latest: 26.3</a>
+          <a href="#secao-versoes" class="sub-ver-meta">Dev: 26.4-snap-10</a>
+          <a href="#secao-versoes" class="sub-ver-meta">Upcoming: 26.4</a>
+          <span class="sub-ver-label">Bedrock Edition</span>
+          <a href="#secao-versoes" class="sub-ver-meta">Latest: 26.66</a>
+          <a href="#secao-versoes" class="sub-ver-meta">Preview: 26.70.26</a>
+          <a href="#secao-versoes" class="sub-ver-meta">Upcoming: 26.70</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Páginas úteis</button>
+        <div class="wiki-left-links">
+          <a href="#secao-categorias">Negociação</a>
+          <a href="#secao-categorias">Cervejaria</a>
+          <a href="#secao-categorias">Encantamentos</a>
+          <a href="#secao-categorias">Mobs</a>
+          <a href="#secao-categorias">Blocos</a>
+          <a href="#secao-categorias">Itens</a>
+          <a href="#secao-categorias">Artesanato</a>
+          <a href="#secao-categorias">Fundição</a>
+          <a href="#secao-categorias">Tutoriais</a>
+          <a href="#secao-criadores">Pacotes de recursos</a>
+          <a href="#secao-categorias">Circuitos de Redstone</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle collapsed" onclick="toggleSidebarSection(this)">Ferramentas</button>
+        <div class="wiki-left-links collapsed">
+          <a href="#secao-categorias">Páginas afluentes</a>
+          <a href="#secao-categorias">Carregar arquivo</a>
+          <a href="#secao-categorias">Páginas especiais</a>
+        </div>
+      </div>
+
+      <div class="wiki-left-group">
+        <button class="wiki-left-toggle" onclick="toggleSidebarSection(this)">Em outros idiomas</button>
+        <div class="wiki-left-links">
+          <a href="#secao-idiomas">Deutsch</a>
+          <a href="#secao-idiomas">Español</a>
+          <a href="#secao-idiomas">Français</a>
+          <a href="#secao-idiomas">Italiano</a>
+          <a href="#secao-idiomas">日本語</a>
+          <a href="#secao-idiomas">한국어</a>
+          <a href="#secao-idiomas">Nederlands</a>
+          <a href="#secao-idiomas">Português</a>
+          <a href="#secao-idiomas">Русский</a>
+          <a href="#secao-idiomas">Українська</a>
+          <a href="#secao-idiomas">中文</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CONTAINER PRINCIPAL -->
+    <div class="main-container">
+
+      <!-- CABEÇALHO COM IMAGEM DE FUNDO + CREATE ACCOUNT/LOG IN ACIMA + NAVEGAÇÃO JUNTINHA -->
+      <header class="wiki-header">
+        <!-- Banner cobrindo 100% do header até as bordas -->
+        <img src="https://media.forgecdn.net/attachments/1951/255/plains_village_3-jpg.jpg" alt="Banner Zera's Craft"
+          class="wiki-header-bg-img" />
+
+        <!-- Create account e Log in ACIMA dos botões de navegação -->
+        <!--<div class="top-account-row">
+                    <div class="top-account-pill">
+                        <span title="Tema">🌙</span>
+                        <a href="#criar-conta" onclick="alert('Abrir cadastro de conta')">Create account</a>
+                        <a href="#entrar" onclick="alert('Abrir login')">Log in</a>
+                    </div>
+                </div>-->
+
+        <!-- Barra de Navegação Juntinha: Esquerda | Centro (Teste 1 e 2) | Direita + Pesquisa -->
+        <div class="header-nav-bar">
+          <!-- Lado Esquerdo -->
+          <div class="nav-group nav-group-left">
+            <button type="button" class="wiki-header-btn" onclick="toggleDrawer(true)">
+              <img src="assets/images/grass_block.png" width="15" height="15" alt=""
+                url="assets/images/grass_block.png"> Menu
+            </button>
+            <button type="button" class="wiki-header-btn active" onclick="setActiveNav(this)">Página
+              principal</button>
+            <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Discussão</button>
+          </div>
+
+          <!-- Centro: 2 Botões Teste 1 e Teste 2 -->
+          <div class="nav-group nav-group-center">
+            <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Teste 1</button>
+            <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Teste 2</button>
+          </div>
+
+          <!-- Lado Direito: Ler, Ver código-fonte, Ver histórico + Mais + Barra de Pesquisa -->
+          <div class="nav-group nav-group-right">
+            <button type="button" class="wiki-header-btn" onclick="setActiveNav(this)">Ler</button>
+            <div class="source-nav-wrapper" id="sourceNavWrapper">
+              <button type="button" class="wiki-header-btn" id="verCodigoFonteBtn"
+                onclick="setActiveNav(this); toggleSourcePopover(event);">Ver código-fonte</button>
+              <div class="source-hover-popover" id="sourceHoverPopover">
+                <div class="source-hover-grid">
+                  <a href="#secao-versoes" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/compass.png"
+                        alt="Status de servidor"></span>
+                    <span class="source-hover-label">Status de servidor</span>
+                  </a>
+                  <a href="#secao-criadores" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/player_head.png"
+                        alt="Criador de skins"></span>
+                    <span class="source-hover-label">Criador de skins</span>
+                  </a>
+                  <a href="#secao-categorias" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/potion_of_healing.png"
+                        alt="Gerador de conquistas"></span>
+                    <span class="source-hover-label">Gerador de conquistas</span>
+                  </a>
+                  <a href="#right-wiki-rest-cards" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/experience_bottle.png"
+                        alt="Calculadora de recursos"></span>
+                    <span class="source-hover-label">Calculadora de<br>recursos</span>
+                  </a>
+                  <a href="#secao-categorias" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/emerald.png"
+                        alt="Trocas e presentes"></span>
+                    <span class="source-hover-label">Trocas e presentes</span>
+                  </a>
+                  <a href="#secao-herois" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/painting.png"
+                        alt="Qual é o seu quadrante?"></span>
+                    <span class="source-hover-label">Qual é o seu<br>quadrante?</span>
+                  </a>
+                  <a href="#secao-criadores" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/chest.png"
+                        alt="Blocos e itens para baixar"></span>
+                    <span class="source-hover-label">Blocos e itens para<br>baixar</span>
+                  </a>
+                  <a href="#secao-herois" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/oak_sapling.png"
+                        alt="Mapa da seed"></span>
+                    <span class="source-hover-label">Mapa da seed</span>
+                  </a>
+                  <a href="#secao-categorias" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/enchanted_book.png"
+                        alt="Encantamentos"></span>
+                    <span class="source-hover-label">Encantamentos</span>
+                  </a>
+                  <a href="#secao-categorias" class="source-hover-link" onclick="closeSourcePopover()">
+                    <span class="source-hover-icon-box"><img src="assets/images/diamond_sword.png"
+                        alt="Armaduras e enfeites"></span>
+                    <span class="source-hover-label">Armaduras e enfeites</span>
+                  </a>
+                </div>
+                <div class="source-hover-divider"></div>
+                <div class="source-hover-footer">
+                  <a href="#right-wiki-rest-cards" class="source-hover-all-link" onclick="closeSourcePopover()">Ver
+                    todas as ferramentas →</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="history-nav-wrapper" id="historyNavWrapper">
+              <button type="button" class="wiki-header-btn" id="verHistoricoBtn"
+                onclick="toggleHistoryClickCard(event)">Ver histórico</button>
+              <div class="history-hover-card" id="historyHoverCard">
+                <div class="history-hover-header">
+                  <span>Histórico de revisões [h]</span>
+                  <span id="historyModeBadge" style="font-size:10.5px; color:#3c8527;">Revisões</span>
+                </div>
+                <ul class="history-hover-list">
+                  <li><a href="#secao-versoes"><span>Rev. #4829 — 26.3 /
+                        26.66</span><span>Hoje</span></a></li>
+                  <li><a href="#secao-herois"><span>Rev. #4828 — Natureza
+                        Selvagem</span><span>Ontem</span></a></li>
+                  <li><a href="#secao-categorias"><span>Rev. #4827 — Guias &amp;
+                        Redstone</span><span>18 nov</span></a></li>
+                </ul>
+                <a href="#secao-versoes" id="historyClickableLink" class="history-hover-cta"
+                  onclick="closeHistoryCard()">Abrir histórico completo da página →</a>
+              </div>
+            </div>
+
+            <div class="more-nav-wrapper" id="moreNavWrapper">
+              <button type="button" class="wiki-header-btn" id="maisDropdownBtn"
+                onclick="toggleMoreDropdown(event)">Mais ▾</button>
+              <div class="more-links-dropdown" id="moreLinksDropdown">
+                <a href="#secao-idiomas" class="more-links-item" onclick="closeMoreDropdown()">
+                  <img src="assets/images/compass.png" alt="">
+                  <span>Wiki Oficial Global</span>
+                </a>
+                <a href="https://minecraft.net" target="_blank" class="more-links-item" onclick="closeMoreDropdown()">
+                  <img src="assets/images/chest.png" alt="">
+                  <span>Mojang Studios</span>
+                </a>
+                <a href="#secao-versoes" class="more-links-item" onclick="closeMoreDropdown()">
+                  <img src="assets/images/diamond_sword.png" alt="">
+                  <span>Xbox Game Pass</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- ABA PESQUISAR: PESQUISA POR TAGS HTML + STRING GLOBAL DA PÁGINA -->
+            <div class="header-search-wrapper" id="searchWrapper">
+              <div class="header-search-box">
+                <input type="text" id="wikiSearchInput"
+                  placeholder="Pesquisar texto ou tag HTML (ex: h2, section, button)..." autocomplete="off" />
+                <button type="button" id="wikiSearchModeBtn" class="search-mode-btn"
+                  title="Modo normal: busca tags do começo ao fim | Clique para Modo avançado: filtra section/div pelas palavras digitadas">
+                  <i class="fas fa-sliders"></i>
+                </button>
+                <button type="button" id="wikiClearSearch" class="search-clear-btn" title="Limpar">✕</button>
+
+                <img src="assets/images/search_icon.png" url="https://minecraft.wiki/images/Compass.png" alt="Pesquisar"
+                  style="width:17px; height:17px; object-fit:contain; flex-shrink:0;">
+              </div>
+              <div id="wikiSearchSuggestions" class="wiki-search-suggestions"></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- CORPO BRANCO DA WIKI -->
+      <main class="wiki-page-body">
+        <!-- SUB-TOPO IDIOMAS -->
+        <div class="top-sub-header">
+          <a href="#secao-idiomas">Português</a>
+          <span style="color:#c8cbd1;">|</span>
+          <div class="lang-dropdown-wrapper" id="langDropdownWrapper">
+            <button type="button" class="lang-dropdown-btn" id="langDropdownBtn" onclick="toggleLangDropdown(event)">🌐
+              14 idiomas ▾</button>
+            <div class="lang-dropdown-menu" id="langDropdownMenu">
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Deutsch</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Español</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Français</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">עברית</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Italiano</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">日本語</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">한국어</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">文言</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Nederlands</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Português</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Русский</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">ไทย</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">Українська</a>
+              <a href="#secao-idiomas" class="lang-dropdown-item" onclick="closeLangDropdown()">中文</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABAS DE FRANQUIA 3D GRANDES (NO MOBILE APENAS O ACIONADO MOSTRA O NOME) -->
+        <nav class="franchise-nav" aria-label="Franquias">
+          <button type="button" class="franchise-tab active" data-tab="minecraft"
+            onclick="selectFranchise('minecraft')">
+            <img src="assets/images/grass_block.png" alt="Minecraft" url="assets/images/grass_block.png">
+            <span>Minecraft</span>
+          </button>
+          <button type="button" class="franchise-tab" data-tab="masmorras" onclick="selectFranchise('masmorras')">
+            <img src="assets/images/redstone_dust.png" alt="Dungeons" url="assets/images/redstone_dust.png">
+            <span>Dungeons</span>
+          </button>
+          <button type="button" class="franchise-tab" data-tab="filme" onclick="selectFranchise('filme')">
+            <img src="assets/images/golden_apple.png" alt="Filme" url="assets/images/golden_apple.png">
+            <span>Movie</span>
+          </button>
+          <button type="button" class="franchise-tab" data-tab="lendas" onclick="selectFranchise('lendas')">
+            <img src="assets/images/diamond_sword.png" alt="Legends" url="assets/images/diamond_sword.png">
+            <span>Legends</span>
+          </button>
+          <button type="button" class="franchise-tab" data-tab="modo-historia"
+            onclick="selectFranchise('modo-historia')">
+            <img src="assets/images/enchanted_book.png" alt="Story Mode" url="assets/images/enchanted_book.png">
+            <span>Story Mode</span>
+          </button>
+          <button type="button" class="franchise-tab" data-tab="terra" onclick="selectFranchise('terra')">
+            <img src="assets/images/oak_sapling.png" alt="Earth" url="assets/images/oak_sapling.png">
+            <span>Earth</span>
+          </button>
+        </nav>
+
+        <!-- GRID CENTRAL -->
+        <div class="content-grid">
+          <!-- COLUNA CENTRAL DE CONTEÚDO (BLOCO 3 NO MOBILE) -->
+          <div class="left-column">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <section class="zc-faq-section" id="perguntas-frequentes" aria-labelledby="zc-faq-heading">
+              <div class="zc-faq-header">
+                <h2 id="zc-faq-heading" class="zc-faq-title">PERGUNTAS FREQUENTES</h2>
+                <p class="zc-faq-subtitle">Confira as respostas para as dúvidas mais comuns sobre o
+                  Zera's Craft.</p>
+              </div>
+
+              <div class="zc-faq-list">
+                <div class="zc-faq-item">
+                  <h3 class="zc-faq-question">TICKETS</h3>
+                  <p class="zc-faq-answer">
+                    Você pode tanto criar Tickets Públicos como Privados também, a diferença entre
+                    um e outro é que o Público todos podem lhe responder, enquanto o Privado apenas
+                    você e os Administradores podem ter acesso. Use em casos de dúvidas, avisando
+                    algo e etc..
+                  </p>
+                </div>
+
+                <div class="zc-faq-item">
+                  <h3 class="zc-faq-question">SUGESTÕES DE NOVOS RECURSOS</h3>
+                  <p class="zc-faq-answer">
+                    Temos vários canais para abraçar novas sugestões, incluindo Sugestões para ser
+                    implementadas dentro de nosso Servidor Discord, Eventos, Pixel Legends e etc..
+                  </p>
+                </div>
+
+                <div class="zc-faq-item">
+                  <h3 class="zc-faq-question">FEEDBACKS</h3>
+                  <p class="zc-faq-answer">
+                    Caso tiver algo incomodando você, não tenha vergonha e fale conosco, caso quiser
+                    comversar por meio de Tickets não tem problemas.
+                  </p>
+                </div>
+
+                <div class="zc-faq-item">
+                  <h3 class="zc-faq-question">DENÚNCIAS</h3>
+                  <p class="zc-faq-answer">
+                    Ser viu algo que você achou muito errado como por exemplo: Membros
+                    desrespeitando os outros, ou quebrando as Regras, nos avise imediatamente por
+                    meio de Tickets Privados!
+                  </p>
+                </div>
+
+                <div class="zc-faq-item">
+                  <h3 class="zc-faq-question">PARCERIAS</h3>
+                  <p class="zc-faq-answer">
+                    Temos um sistema de parcerias dentro do nosso Servidor, baseado no sistema de
+                    Tickets a Solicitação de Parcerias funciona de uma maneira direta e prática &gt;
+                    Você cria um Ticket solicitando a Parceria do seu Servidor/Comunidade, preencha
+                    algumas coisinhas, então apenas aguarde a resposta de algum Admin, e pronto!
+                  </p>
+                </div>
+              </div>
+            </section>
+
+
+
+            <!-- 1. DEPOIMENTOS DE PARCEIROS -->
+            <section class="zc-section-frame" id="zcPartnersPanel" aria-label="Depoimentos de parceiros">
+              <div class="zc-partners-wrap">
+                <header class="zc-partners-head">
+                  <h2 class="zc-partners-title">O QUE NOSSOS PARCEIROS ESTÃO DIZENDO</h2>
+                </header>
+
+                <div class="zc-partners-grid">
+                  <div class="zc-partner-banner">
+                    <img
+                      src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80"
+                      alt="Fundo espacial do parceiro Novaegg" class="zc-partner-banner-img" />
+                    <div class="zc-partner-banner-scrim" aria-hidden="true"></div>
+                    <span class="zc-partner-banner-label">NOVAEGG</span>
+                  </div>
+
+                  <article class="zc-partner-quote-card">
+                    <h3 class="zc-partner-name">NOVAEGG</h3>
+                    <blockquote class="zc-partner-quote">
+                      "Ter as ferramentas desde o início para criar uma quantidade enorme de aventuras e diversão é o
+                      que nos motivou a criar conteúdo há mais de dez anos. As limitações físicas do computador são a
+                      única coisa que deve nos limitar como criadores. E essa sempre foi nossa dinâmica com o
+                      Minecraft."
+                    </blockquote>
+                  </article>
+
+                  <article class="zc-partner-quote-card zc-partner-quote-card--order-2">
+                    <h3 class="zc-partner-name">TOMHMAGIC CREATIONS</h3>
+                    <blockquote class="zc-partner-quote">
+                      "Ser um parceiro do Marketplace me permitiu ter um negócio sem ter que sair de casa, conectar-me
+                      com pessoas do mundo inteiro e criar alguns projetos fantásticos que são muito divertidos. Eu
+                      comecei com a edição do PS4, que passou para o Bedrock, e fiquei apaixonado pelos comandos."
+                    </blockquote>
+                  </article>
+
+                  <div class="zc-partner-banner zc-partner-banner--order-1">
+                    <img
+                      src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80"
+                      alt="Fundo retrô de hardware do parceiro Tomhmagic" class="zc-partner-banner-img" />
+                    <div class="zc-partner-banner-scrim" aria-hidden="true"></div>
+                    <span class="zc-partner-banner-label">TOMHMAGIC</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 2. PERGUNTAS FREQUENTES EM DUAS COLUNAS -->
+            <section class="zc-section-frame" id="zcFaqGridPanel"
+              aria-label="Perguntas frequentes sobre complementos e pacotes">
+              <div class="zc-faqg-wrap">
+                <header class="zc-faqg-head">
+                  <h2 class="zc-faqg-title">PERGUNTAS FREQUENTES</h2>
+                </header>
+
+                <div class="zc-faqg-grid">
+                  <div class="zc-faqg-col">
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">COMO SE ADICIONA COMPLEMENTOS AO MINECRAFT?</h3>
+                      <p class="zc-faqg-a">
+                        Depois de escolher os complementos que deseja utilizar, basta instalar e aplicá-los a diferentes
+                        mundos no seu jogo. Siga as instruções para <a href="#instalar-complementos"
+                          class="zc-faqg-link">instalar complementos do Minecraft</a> e veja como começar a usá-los.
+                      </p>
+                    </article>
+
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">ONDE CONSIGO COMPLEMENTOS DO MINECRAFT?</h3>
+                      <p class="zc-faqg-a">
+                        Existem vários complementos gratuitos e mundos personalizados que você pode usar, além de
+                        criações disponíveis na loja da comunidade. Se quiser montar os seus próprios complementos,
+                        explore pacotes de recursos e comportamentos.
+                      </p>
+                    </article>
+
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">É POSSÍVEL MODIFICAR O MINECRAFT: BEDROCK EDITION?</h3>
+                      <p class="zc-faqg-a">
+                        Você pode usar complementos de pacotes de recursos e de comportamentos para alterar criaturas,
+                        blocos e itens. Saiba mais em <a href="#comecar-complementos" class="zc-faqg-link">Começar a
+                          usar complementos do Minecraft</a>.
+                      </p>
+                    </article>
+                  </div>
+
+                  <div class="zc-faqg-col">
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">COMO FAÇO PARA CRIAR UM PACOTE DE TEXTURAS DO MINECRAFT NO BEDROCK?</h3>
+                      <p class="zc-faqg-a">
+                        Leia a <a href="#intro-pacotes-recursos" class="zc-faqg-link">Introdução aos pacotes de
+                          recursos</a> para entender como criar pacotes de texturas e modificar o visual do seu mundo.
+                      </p>
+                    </article>
+
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">COMO FAÇO PARA CRIAR UM PACOTE DE COMPORTAMENTOS DO MINECRAFT NO BEDROCK?
+                      </h3>
+                      <p class="zc-faqg-a">
+                        Comece a personalizar a sua experiência criando complementos de pacotes de comportamentos. Veja
+                        o guia <a href="#intro-pacotes-comportamentos" class="zc-faqg-link">Introdução aos pacotes de
+                          comportamentos</a> para saber mais.
+                      </p>
+                    </article>
+
+                    <article class="zc-faqg-item">
+                      <h3 class="zc-faqg-q">COMO FAÇO PARA ADICIONAR UM NOVO BLOCO NO MINECRAFT: BEDROCK EDITION?</h3>
+                      <p class="zc-faqg-a">
+                        Adicione novos blocos combinando pacotes de recursos e de comportamentos. Confira <a
+                          href="#bloco-personalizado" class="zc-faqg-link">Como adicionar um bloco personalizado</a>
+                        para ver os passos.
+                      </p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 3. REDES SOCIAIS COM TOOLTIP -->
+            <section class="zc-section-frame" id="zcSocialFollowPanel" aria-label="Siga o servidor nas redes sociais">
+              <div class="zc-social-wrap">
+                <h2 class="zc-social-title">SIGA O ZERA'S CRAFT</h2>
+
+                <div class="zc-social-row" role="list">
+                  <a href="#youtube" class="zc-social-btn zc-social-btn--youtube" role="listitem"
+                    data-tooltip="Zera's Craft no YouTube" aria-label="Zera's Craft no YouTube">
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#instagram" class="zc-social-btn zc-social-btn--instagram" role="listitem"
+                    data-tooltip="Zera's Craft no Instagram" aria-label="Zera's Craft no Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#facebook" class="zc-social-btn zc-social-btn--facebook" role="listitem"
+                    data-tooltip="Zera's Craft no Facebook" aria-label="Zera's Craft no Facebook">
+                    <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#x-twitter" class="zc-social-btn zc-social-btn--x" role="listitem"
+                    data-tooltip="Zera's Craft no X" aria-label="Zera's Craft no X">
+                    <i class="fab fa-x-twitter" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#tiktok" class="zc-social-btn zc-social-btn--tiktok" role="listitem"
+                    data-tooltip="Zera's Craft no TikTok" aria-label="Zera's Craft no TikTok">
+                    <i class="fab fa-tiktok" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#whatsapp" class="zc-social-btn zc-social-btn--whatsapp" role="listitem"
+                    data-tooltip="Zera's Craft no WhatsApp" aria-label="Zera's Craft no WhatsApp">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#discord" class="zc-social-btn zc-social-btn--discord" role="listitem"
+                    data-tooltip="Zera's Craft no Discord" aria-label="Zera's Craft no Discord">
+                    <i class="fab fa-discord" aria-hidden="true"></i>
+                  </a>
+
+                  <a href="#spotify" class="zc-social-btn zc-social-btn--spotify" role="listitem"
+                    data-tooltip="Zera's Craft no Spotify" aria-label="Zera's Craft no Spotify">
+                    <i class="fab fa-spotify" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+
+
+
+
+            <section class="zc-section-frame" id="zcPortalHeroPanel" aria-label="Banner principal do portal">
+              <div class="zc-portal-hero" id="zcPortalHero" tabindex="0" data-active-index="0" data-total-slides="2">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+                  alt="Vista orbital da Terra iluminada à noite" class="zc-portal-bg" id="zcPortalBg" />
+                <div class="zc-portal-scrim" aria-hidden="true"></div>
+
+                <button type="button" class="zc-portal-arrow zc-portal-arrow--prev" id="zcPortalPrev"
+                  aria-label="Slide anterior">
+                  <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                </button>
+
+                <div class="zc-portal-center" id="zcPortalCenter">
+                  <h2 class="zc-portal-title" id="zcPortalTitle" data-field="title">CRIADOR</h2>
+                  <p class="zc-portal-sub" id="zcPortalSub" data-field="subtitle">PORTAL DE APRENDIZAGEM</p>
+                </div>
+
+                <button type="button" class="zc-portal-arrow zc-portal-arrow--next" id="zcPortalNext"
+                  aria-label="Próximo slide">
+                  <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+
+                <span class="zc-portal-caption" id="zcPortalCaption" data-field="caption">
+                  Naves Espaciais e Alienígenas por Noxcrew
+                </span>
+
+                <data id="zcPortalSlidesData" value="2" hidden>
+                  <span class="zc-slide-record" data-index="0"
+                    data-src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+                    data-alt="Vista orbital da Terra iluminada à noite" data-title="CRIADOR"
+                    data-subtitle="PORTAL DE APRENDIZAGEM"
+                    data-caption="Naves Espaciais e Alienígenas por Noxcrew"></span>
+                  <span class="zc-slide-record" data-index="1"
+                    data-src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80"
+                    data-alt="Nebulosa e estrelas no espaço profundo" data-title="ZERA WIKI"
+                    data-subtitle="GUIAS, MODOS E COMUNIDADE" data-caption="Acervo da Comunidade • Zera’s Craft"></span>
+                </data>
+              </div>
+            </section>
+
+
+
+
+
+
+            <section class="zc-section-frame" id="zcRecursosSectionPanel" aria-label="Recursos">
+              <div class="zc-rec-wrap">
+                <h2 class="zc-rec-title">RECURSOS</h2>
+
+                <div class="zc-rec-grid">
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80"
+                        alt="Jogador a jogar com amigos no computador" class="zc-rec-img" />
+                    </div>
+                    <h3 class="zc-rec-heading">JOGUE COM AMIGOS A QUALQUER HORA</h3>
+                    <p class="zc-rec-text">
+                      O seu mundo dispõe de espaços permanentes para a comunidade. Os amigos convidados podem jogar no
+                      mundo ativo em qualquer dispositivo, a qualquer hora, mesmo quando você não estiver online.
+                    </p>
+                  </article>
+
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80"
+                        alt="Servidor seguro e privado" class="zc-rec-img" />
+                    </div>
+                    <h3 class="zc-rec-heading">UM SERVIDOR SEGURO E PRIVADO</h3>
+                    <p class="zc-rec-text">
+                      Não precisa de conhecimentos técnicos avançados para configurar o espaço ou alternar entre mundos
+                      e modos ativos em apenas alguns cliques.
+                    </p>
+                  </article>
+
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=80"
+                        alt="Jogo entre dispositivos" class="zc-rec-img" />
+                    </div>
+                    <h3 class="zc-rec-heading">JOGO ENTRE DISPOSITIVOS</h3>
+                    <p class="zc-rec-text">
+                      Permite jogar entre diferentes dispositivos e manter o progresso sincronizado com facilidade no
+                      computador, consola ou telemóvel.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+
+
+
+            <section class="zc-section-frame" id="zcRecursosSectionPanel" aria-label="Recursos">
+              <div class="zc-rec-wrap">
+                <div class="zc-rec-top">
+                  <h2 class="zc-rec-title">
+                    <i class="fas fa-cubes" aria-hidden="true"></i>
+                    <span>RECURSOS</span>
+                  </h2>
+                  <p class="zc-rec-subtitle">
+                    Visão geral da infraestrutura, privacidade e sincronização disponível nos mundos e servidores da
+                    comunidade.
+                  </p>
+                </div>
+
+                <div class="zc-rec-grid">
+                  <!-- CARTÃO 1 -->
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-card-head">
+                      <div class="zc-rec-thumb-box">
+                        <img
+                          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80"
+                          alt="Jogador a jogar com amigos no computador" class="zc-rec-img" />
+                        <span class="zc-rec-thumb-badge" aria-hidden="true">
+                          <i class="fas fa-users"></i>
+                        </span>
+                      </div>
+
+                      <div class="zc-rec-title-group">
+                        <span class="zc-rec-tag">
+                          <i class="fas fa-clock" aria-hidden="true"></i>
+                          <span>DISPONIBILIDADE 24/7</span>
+                        </span>
+                        <h3 class="zc-rec-heading">JOGUE COM AMIGOS A QUALQUER HORA</h3>
+                      </div>
+                    </div>
+
+                    <p class="zc-rec-text">
+                      O seu mundo dispõe de espaços permanentes para a comunidade. Os amigos convidados podem jogar no
+                      mundo ativo em qualquer dispositivo, a qualquer hora, mesmo quando você não estiver online.
+                    </p>
+
+                    <ul class="zc-rec-details">
+                      <li>
+                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                        <span>Sessões ativas sem depender de um anfitrião ligado.</span>
+                      </li>
+                      <li>
+                        <i class="fas fa-layer-group" aria-hidden="true"></i>
+                        <span>Slots organizados para mundos, eventos e testes.</span>
+                      </li>
+                    </ul>
+                  </article>
+
+                  <!-- CARTÃO 2 -->
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-card-head">
+                      <div class="zc-rec-thumb-box">
+                        <img
+                          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80"
+                          alt="Servidor seguro e privado" class="zc-rec-img" />
+                        <span class="zc-rec-thumb-badge" aria-hidden="true">
+                          <i class="fas fa-shield-alt"></i>
+                        </span>
+                      </div>
+
+                      <div class="zc-rec-title-group">
+                        <span class="zc-rec-tag">
+                          <i class="fas fa-lock" aria-hidden="true"></i>
+                          <span>CONTROLE E REGRAS</span>
+                        </span>
+                        <h3 class="zc-rec-heading">UM SERVIDOR SEGURO E PRIVADO</h3>
+                      </div>
+                    </div>
+
+                    <p class="zc-rec-text">
+                      Não precisa de conhecimentos técnicos avançados para configurar o espaço ou alternar entre mundos
+                      e modos ativos em apenas alguns cliques.
+                    </p>
+
+                    <ul class="zc-rec-details">
+                      <li>
+                        <i class="fas fa-user-shield" aria-hidden="true"></i>
+                        <span>Acesso restrito a convidados e cargos definidos.</span>
+                      </li>
+                      <li>
+                        <i class="fas fa-sliders-h" aria-hidden="true"></i>
+                        <span>Alternância rápida entre mapas e regras de jogo.</span>
+                      </li>
+                    </ul>
+                  </article>
+
+                  <!-- CARTÃO 3 -->
+                  <article class="zc-rec-card">
+                    <div class="zc-rec-card-head">
+                      <div class="zc-rec-thumb-box">
+                        <img
+                          src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=80"
+                          alt="Jogo entre dispositivos" class="zc-rec-img" />
+                        <span class="zc-rec-thumb-badge" aria-hidden="true">
+                          <i class="fas fa-laptop-code"></i>
+                        </span>
+                      </div>
+
+                      <div class="zc-rec-title-group">
+                        <span class="zc-rec-tag">
+                          <i class="fas fa-sync-alt" aria-hidden="true"></i>
+                          <span>MULTIPLATAFORMA</span>
+                        </span>
+                        <h3 class="zc-rec-heading">JOGO ENTRE DISPOSITIVOS</h3>
+                      </div>
+                    </div>
+
+                    <p class="zc-rec-text">
+                      Permite jogar entre diferentes dispositivos e manter o progresso sincronizado com facilidade no
+                      computador, consola ou telemóvel.
+                    </p>
+
+                    <ul class="zc-rec-details">
+                      <li>
+                        <i class="fas fa-desktop" aria-hidden="true"></i>
+                        <span>Continuidade entre PC, dispositivos móveis e comandos.</span>
+                      </li>
+                      <li>
+                        <i class="fas fa-cloud-upload-alt" aria-hidden="true"></i>
+                        <span>Progresso e configurações preservados entre sessões.</span>
+                      </li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+
+
+
+            <section class="zc-section-frame" id="zcRealmsPromoPanel" aria-label="Partilha de conteúdo e assinatura">
+              <div class="zc-promo-box" id="zcPromoBox"
+                data-bg-url="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+                data-bg-alt="Imagem de fundo de mundos e servidores da comunidade">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+                  alt="Imagem de fundo de mundos e servidores da comunidade" class="zc-promo-bg-img"
+                  id="zcPromoBgImg" />
+                <div class="zc-promo-bg-scrim" aria-hidden="true"></div>
+                <div class="zc-promo-particles" id="zcPromoParticles" aria-hidden="true"></div>
+
+                <div class="zc-promo-content">
+                  <div class="zc-promo-header-row">
+                    <div class="zc-promo-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=360&q=80"
+                        alt="Ilustração de mundos, servidores e partilha com a comunidade" class="zc-promo-thumb-img" />
+                      <span class="zc-promo-thumb-icon" aria-hidden="true">
+                        <i class="fas fa-server"></i>
+                      </span>
+                    </div>
+
+                    <div class="zc-promo-heading-col">
+                      <span class="zc-promo-kicker">
+                        <i class="fas fa-sparkles" aria-hidden="true"></i>
+                        <span>ESPAÇO DA COMUNIDADE • ZERA'S CRAFT</span>
+                      </span>
+                      <h2 class="zc-promo-title">
+                        COMPARTILHE O SEU CONTEÚDO COM UM ESPAÇO DEDICADO DO ZERA'S CRAFT
+                      </h2>
+                    </div>
+                  </div>
+
+                  <p class="zc-promo-desc">
+                    Administre o seu próprio espaço no servidor e partilhe mapas, pacotes e aventuras com a comunidade!
+                    Você define as regras: quem pode participar e como jogar. Os membros entram com facilidade, mesmo
+                    quando não estiver online. Simples de configurar, gerir e aceder a partir de qualquer dispositivo.
+                  </p>
+
+                  <div class="zc-promo-perks">
+                    <div class="zc-promo-perk">
+                      <i class="fas fa-user-friends" aria-hidden="true"></i>
+                      <span>Regras e convites sob o seu controlo</span>
+                    </div>
+                    <div class="zc-promo-perk">
+                      <i class="fas fa-moon" aria-hidden="true"></i>
+                      <span>Acesso contínuo mesmo com você offline</span>
+                    </div>
+                    <div class="zc-promo-perk">
+                      <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                      <span>Gestão rápida em vários dispositivos</span>
+                    </div>
+                  </div>
+
+                  <a href="#saiba-mais-servidores" class="zc-promo-cta">
+                    <i class="fas fa-play-circle" aria-hidden="true"></i>
+                    <span>SAIBA MAIS SOBRE OS ESPAÇOS</span>
+                    <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+
+
+            <section class="zwk-section-box" id="zwkVersionsPanel" aria-label="Versões e plataformas">
+              <div class="zwk-ver-container">
+                <!-- 1. DESTAQUES VISUAIS -->
+                <div class="zwk-ver-banners">
+                  <article class="zwk-ver-banner">
+                    <img
+                      src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+                      alt="Floresta outonal e acampamento para o destaque Wilderness Bound"
+                      class="zwk-ver-banner-photo" />
+                    <div class="zwk-ver-banner-overlay" aria-hidden="true"></div>
+
+                    <div class="zwk-ver-banner-head">
+                      <h2 class="zwk-ver-banner-heading">Wilderness Bound</h2>
+                      <span class="zwk-ver-status zwk-ver-status--latest">Latest</span>
+                    </div>
+
+                    <div class="zwk-ver-banner-tags">
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-couch" aria-hidden="true"></i>
+                        <span>Cushion</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-tree" aria-hidden="true"></i>
+                        <span>Dappled Forest</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-campground" aria-hidden="true"></i>
+                        <span>Abandoned Camp</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-bed" aria-hidden="true"></i>
+                        <span>Straw Bed</span>
+                      </span>
+                    </div>
+                  </article>
+
+                  <article class="zwk-ver-banner">
+                    <img
+                      src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80"
+                      alt="Caverna gelada e formações de gelo para o destaque Deep Freeze"
+                      class="zwk-ver-banner-photo" />
+                    <div class="zwk-ver-banner-overlay" aria-hidden="true"></div>
+
+                    <div class="zwk-ver-banner-head">
+                      <h2 class="zwk-ver-banner-heading">Deep Freeze</h2>
+                      <span class="zwk-ver-status zwk-ver-status--upcoming">Upcoming</span>
+                    </div>
+
+                    <div class="zwk-ver-banner-tags">
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-icicles" aria-hidden="true"></i>
+                        <span>Ice Caves</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-snowflake" aria-hidden="true"></i>
+                        <span>Frostbite</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-circle" aria-hidden="true"></i>
+                        <span>Ice Ball</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-caret-down" aria-hidden="true"></i>
+                        <span>Icicle</span>
+                      </span>
+                      <span class="zwk-ver-tag">
+                        <i class="fas fa-gem" aria-hidden="true"></i>
+                        <span>Ice Crystal</span>
+                      </span>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- 2. EDIÇÕES PRINCIPAIS -->
+                <div class="zwk-ver-editions-row">
+                  <article class="zwk-ver-entry">
+                    <div class="zwk-ver-entry-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=180&q=80"
+                        alt="Ícone de Java Edition" class="zwk-ver-entry-img" />
+                    </div>
+                    <div class="zwk-ver-entry-info">
+                      <h3 class="zwk-ver-entry-title">
+                        <a href="#java-edition" class="zwk-ver-anchor zwk-ver-anchor--italic">Java Edition</a>
+                      </h3>
+                      <p class="zwk-ver-row">
+                        <a href="#java-26-3" class="zwk-ver-anchor">26.3</a>
+                        <span class="zwk-ver-note">(current)</span>
+                      </p>
+                      <p class="zwk-ver-row">
+                        <a href="#java-26-4-pre-3" class="zwk-ver-anchor">26.4 Pre-Release 3</a>
+                        <span class="zwk-ver-note">(for <a href="#java-26-4" class="zwk-ver-anchor">26.4</a>)</span>
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="zwk-ver-entry">
+                    <div class="zwk-ver-entry-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=180&q=80"
+                        alt="Ícone de Bedrock Edition" class="zwk-ver-entry-img" />
+                    </div>
+                    <div class="zwk-ver-entry-info">
+                      <h3 class="zwk-ver-entry-title">
+                        <a href="#bedrock-edition" class="zwk-ver-anchor zwk-ver-anchor--italic">Bedrock Edition</a>
+                      </h3>
+                      <p class="zwk-ver-row">
+                        <a href="#bedrock-26-66" class="zwk-ver-anchor">26.66</a>
+                        <span class="zwk-ver-note">(current)</span>
+                      </p>
+                      <p class="zwk-ver-row">
+                        <a href="#bedrock-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                        <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                            class="zwk-ver-anchor">26.70</a>)</span>
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="zwk-ver-entry">
+                    <div class="zwk-ver-entry-thumb">
+                      <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=180&q=80"
+                        alt="Ícone de Minecraft Education" class="zwk-ver-entry-img" />
+                    </div>
+                    <div class="zwk-ver-entry-info">
+                      <h3 class="zwk-ver-entry-title">
+                        <a href="#education-edition" class="zwk-ver-anchor zwk-ver-anchor--italic">Minecraft
+                          Education</a>
+                      </h3>
+                      <p class="zwk-ver-row">
+                        <a href="#edu-26-33" class="zwk-ver-anchor">26.33</a>
+                        <span class="zwk-ver-note">(current)</span>
+                      </p>
+                      <p class="zwk-ver-row">
+                        <a href="#edu-preview-26-33-0" class="zwk-ver-anchor">Preview 26.33.0</a>
+                        <span class="zwk-ver-note">(Preview)</span>
+                      </p>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- 3. TODAS AS VERSÕES (EXPANSÍVEL) -->
+                <div class="zwk-ver-drawer">
+                  <button type="button" class="zwk-ver-drawer-trigger" id="zwkAllVersionsBtn" aria-expanded="true"
+                    aria-controls="zwkAllVersionsContent">
+                    <span>All versions</span>
+                    <i class="fas fa-chevron-up" id="zwkAllVersionsIcon" aria-hidden="true"></i>
+                  </button>
+
+                  <div class="zwk-ver-drawer-panel" id="zwkAllVersionsContent">
+                    <div class="zwk-ver-grid-3">
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--brand">
+                          <i class="fas fa-rocket" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h3 class="zwk-ver-entry-title">
+                            <a href="#launcher" class="zwk-ver-anchor zwk-ver-anchor--italic">Minecraft Launcher</a>
+                          </h3>
+                          <p class="zwk-ver-row">
+                            <a href="#launcher-3-45-2" class="zwk-ver-anchor">3.45.2</a>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--brand">
+                          <i class="fas fa-hammer" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h3 class="zwk-ver-entry-title">
+                            <a href="#bedrock-editor" class="zwk-ver-anchor zwk-ver-anchor--italic">Bedrock Editor</a>
+                          </h3>
+                          <p class="zwk-ver-row">
+                            <a href="#editor-26-60" class="zwk-ver-anchor">26.60</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#editor-26-70-24" class="zwk-ver-anchor">26.70.24</a>
+                            <span class="zwk-ver-note">(Beta)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--brand">
+                          <i class="fas fa-server" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h3 class="zwk-ver-entry-title">
+                            <a href="#bds" class="zwk-ver-anchor">Bedrock Dedicated Server</a>
+                          </h3>
+                          <p class="zwk-ver-row">
+                            <a href="#bds-1-26-66-1" class="zwk-ver-anchor">1.26.66.1</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#bds-1-26-70-26" class="zwk-ver-anchor">1.26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+                    </div>
+
+                    <h3 class="zwk-ver-group-label">
+                      <span class="zwk-ver-anchor zwk-ver-anchor--italic">Bedrock Edition</span> platforms
+                    </h3>
+
+                    <div class="zwk-ver-grid-3">
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--win">
+                          <i class="fab fa-windows" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Windows</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#win-26-65" class="zwk-ver-anchor">26.65</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#win-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--apple">
+                          <i class="fab fa-apple" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">iOS &amp; iPadOS</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#ios-26-62" class="zwk-ver-anchor">26.62</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#ios-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--android">
+                          <i class="fab fa-google-play" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Android &amp; ChromeOS</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#android-26-66" class="zwk-ver-anchor">26.66</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#android-beta-26-70-26" class="zwk-ver-anchor">beta 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--fire">
+                          <i class="fas fa-fire" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Fire OS</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#fire-26-62" class="zwk-ver-anchor">26.62</a>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--xbox">
+                          <i class="fab fa-xbox" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Xbox One &amp; Series X|S</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#xbox-26-62" class="zwk-ver-anchor">26.62</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#xbox-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--switch">
+                          <i class="fas fa-gamepad" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Nintendo Switch</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#switch-26-62" class="zwk-ver-anchor">26.62</a>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--switch">
+                          <i class="fas fa-tv" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">Nintendo Switch 2</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#switch2-26-60" class="zwk-ver-anchor">26.60</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#switch2-beta-26-70-24" class="zwk-ver-anchor">beta 26.70.24</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--ps">
+                          <i class="fab fa-playstation" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">PlayStation 4</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#ps4-26-62" class="zwk-ver-anchor">26.62</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#ps4-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+
+                      <article class="zwk-ver-entry">
+                        <div class="zwk-ver-entry-thumb zwk-ver-entry-thumb--ps">
+                          <i class="fab fa-playstation" aria-hidden="true"></i>
+                        </div>
+                        <div class="zwk-ver-entry-info">
+                          <h4 class="zwk-ver-entry-title">PlayStation 5</h4>
+                          <p class="zwk-ver-row">
+                            <a href="#ps5-26-63" class="zwk-ver-anchor">26.63</a>
+                            <span class="zwk-ver-note">(current)</span>
+                          </p>
+                          <p class="zwk-ver-row">
+                            <a href="#ps5-preview-26-70-26" class="zwk-ver-anchor">Preview 26.70.26</a>
+                            <span class="zwk-ver-note">(for <a href="#bedrock-26-70"
+                                class="zwk-ver-anchor">26.70</a>)</span>
+                          </p>
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+
+
+
+            <section class="zwk-section-box" id="zwkCategoriesPanel" aria-label="Categorias e mecânicas da wiki">
+              <div class="zwk-cat-wrap">
+                <!-- 1. ABAS DE CATEGORIAS -->
+                <nav class="zwk-cat-tabs" role="tablist" aria-label="Universos e categorias">
+                  <button type="button" class="zwk-cat-tab is-active" role="tab" aria-selected="true"
+                    data-category="minecraft">
+                    <img
+                      src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Minecraft" class="zwk-cat-tab-img" />
+                    <span>Minecraft</span>
+                  </button>
+
+                  <button type="button" class="zwk-cat-tab" role="tab" aria-selected="false" data-category="dungeons">
+                    <img
+                      src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Dungeons" class="zwk-cat-tab-img" />
+                    <span>Dungeons</span>
+                  </button>
+
+                  <button type="button" class="zwk-cat-tab" role="tab" aria-selected="false" data-category="movie">
+                    <img
+                      src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Movie" class="zwk-cat-tab-img" />
+                    <span>Movie</span>
+                  </button>
+
+                  <button type="button" class="zwk-cat-tab" role="tab" aria-selected="false" data-category="legends">
+                    <img
+                      src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Legends" class="zwk-cat-tab-img" />
+                    <span>Legends</span>
+                  </button>
+
+                  <button type="button" class="zwk-cat-tab" role="tab" aria-selected="false" data-category="story">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Story Mode" class="zwk-cat-tab-img" />
+                    <span>Story Mode</span>
+                  </button>
+
+                  <button type="button" class="zwk-cat-tab" role="tab" aria-selected="false" data-category="earth">
+                    <img
+                      src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=120&q=80"
+                      alt="Ícone de Earth" class="zwk-cat-tab-img" />
+                    <span>Earth</span>
+                  </button>
+                </nav>
+
+                <!-- 2. GRELHA DE MECÂNICAS COM TOOLTIP SOBREPOSTO ACIMA NO HOVER -->
+                <div class="zwk-cat-grid-stage" id="zwkCatStage">
+                  <div class="zwk-cat-grid" id="zwkCatGrid">
+                    <!-- Trading -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Trading"
+                      data-summary="Mecânica de troca de esmeraldas e recursos com aldeões ou mercadores ambulantes para obter itens raros, livros encantados e equipamentos."
+                      data-popup-img="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de troca e comércio na wiki" data-slot-a="Esmeralda"
+                      data-slot-b="Livro / Arco" data-result="Item Trocado" data-note="Troca com Aldeão">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Trading" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Trading</div>
+                    </article>
+
+                    <!-- Brewing -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Brewing"
+                      data-summary="Preparação de poções no suporte de poções usando água, fungo do Nether e modificadores para aplicar efeitos temporários ao jogador ou criaturas."
+                      data-popup-img="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de poções e preparação" data-slot-a="Fungo do Nether"
+                      data-slot-b="Frasco de Água" data-result="Poção Pronta" data-note="Suporte de Poções">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Brewing" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Brewing</div>
+                    </article>
+
+                    <!-- Biomes -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Biomes"
+                      data-summary="Regiões do mundo com clima, vegetação, iluminação, estruturas e criaturas próprias que moldam a exploração e a geração do terreno."
+                      data-popup-img="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de biomas e floresta" data-slot-a="Clima / Altura"
+                      data-slot-b="Vegetação" data-result="Bioma Gerado" data-note="Geração de Mundo">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Biomes" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Biomes</div>
+                    </article>
+
+                    <!-- Effects -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Effects"
+                      data-summary="Estados positivos ou negativos aplicados por poções, faróis, comida especial ou comandos, alterando velocidade, visão, resistência ou dano."
+                      data-popup-img="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de efeitos e energia" data-slot-a="Fonte / Poção" data-slot-b="Duração"
+                      data-result="Efeito Ativo" data-note="Status Temporário">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Effects" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Effects</div>
+                    </article>
+
+                    <!-- Crafting -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Crafting"
+                      data-summary="Criação de ferramentas, blocos, armas e utilitários combinando matérias-primas numa grade 2x2 ou na bancada de trabalho 3x3."
+                      data-popup-img="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de criação e bancada" data-slot-a="Grade 3x3" data-slot-b="Materiais"
+                      data-result="Item Criado" data-note="Bancada de Trabalho">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Crafting" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Crafting</div>
+                    </article>
+
+                    <!-- Smelting -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Smelting"
+                      data-summary="Fusão de minérios, alimentos crus e blocos usando combustível para obter barras metálicas, vidro, carvão vegetal ou alimentos cozidos."
+                      data-popup-img="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de fornalha e fusão" data-slot-a="Combustível"
+                      data-slot-b="Minério / Item" data-result="Item Fundido" data-note="Fornalha / Alto-Forno">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Smelting" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Smelting</div>
+                    </article>
+
+                    <!-- Smithing -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Smithing"
+                      data-summary="Smithing é uma mecânica de jogabilidade que permite melhorar ferramentas e armaduras tanto no material quanto no visual através da mesa de ferraria."
+                      data-popup-img="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de melhoria de equipamento na ferraria" data-slot-a="Modelo / Material"
+                      data-slot-b="Equipamento" data-result="Armadura Melhorada" data-note="Upgrade Gear">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Smithing" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Smithing</div>
+                    </article>
+
+                    <!-- Structures -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Structures"
+                      data-summary="Construções geradas naturalmente no mundo — como vilas, fortalezas, templos e bastiões — com baús, desafios e criaturas próprias."
+                      data-popup-img="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de estruturas e exploração" data-slot-a="Seed / Bioma"
+                      data-slot-b="Geração" data-result="Estrutura" data-note="Exploração do Mundo">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Structures" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Structures</div>
+                    </article>
+
+                    <!-- Redstone -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Redstone"
+                      data-summary="Sistema de transmissão de sinal e automação usando pó de redstone, repetidores, comparadores, pistões e observadores para circuitos e máquinas."
+                      data-popup-img="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de circuitos e sinais" data-slot-a="Sinal / Pulso"
+                      data-slot-b="Repetidor" data-result="Circuito Ativo" data-note="Automação e Lógica">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Redstone" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Redstone</div>
+                    </article>
+
+                    <!-- Commands -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Commands"
+                      data-summary="Instruções de texto e blocos de comando para administrar servidores, alterar o tempo, teleportar jogadores, dar itens e criar eventos."
+                      data-popup-img="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de comandos e administração" data-slot-a="Sintaxe / Seletor"
+                      data-slot-b="Parâmetros" data-result="Comando Executado" data-note="Administração e Scripts">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Commands" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Commands</div>
+                    </article>
+
+                    <!-- History -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="History"
+                      data-summary="Registo cronológico de atualizações, alterações de equilíbrio, versões prévias e mudanças visuais documentadas na wiki."
+                      data-popup-img="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de histórico e atualizações" data-slot-a="Versão / Data"
+                      data-slot-b="Changelog" data-result="Registo Histórico" data-note="Arquivo de Versões">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de History" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">History</div>
+                    </article>
+
+                    <!-- Tutorials -->
+                    <article class="zwk-cat-tile" tabindex="0" data-title="Tutorials"
+                      data-summary="Guias práticos passo a passo para iniciantes e criadores: sobrevivência inicial, construções, fazendas, servidores e pacotes."
+                      data-popup-img="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+                      data-popup-alt="Ilustração de tutoriais e guias" data-slot-a="Passo a Passo"
+                      data-slot-b="Boas Práticas" data-result="Guia Concluído" data-note="Aprendizagem Guiada">
+                      <div class="zwk-cat-tile-top">
+                        <img
+                          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=240&q=80"
+                          alt="Miniatura de Tutorials" class="zwk-cat-tile-img" />
+                      </div>
+                      <div class="zwk-cat-tile-footer">Tutorials</div>
+                    </article>
+                  </div>
+
+                  <!-- TOOLTIP SOBREPOSTO ACIMA DO ELEMENTO NO HOVER -->
+                  <aside class="zwk-cat-popover is-hidden" id="zwkCatPopover"
+                    aria-label="Detalhes da mecânica selecionada">
+                    <div class="zwk-cat-popover-top">
+                      <div class="zwk-cat-popup-media">
+                        <img src="" alt="" class="zwk-cat-popup-img" id="zwkCatPopupImg" />
+                      </div>
+
+                      <p class="zwk-cat-popover-text" id="zwkCatPopoverText"></p>
+
+                      <div class="zwk-cat-ui-box">
+                        <div class="zwk-cat-ui-header">
+                          <i class="fas fa-hammer" aria-hidden="true"></i>
+                          <span id="zwkCatUiNote">Upgrade Gear</span>
+                        </div>
+
+                        <div class="zwk-cat-ui-slots">
+                          <span class="zwk-cat-slot" id="zwkCatSlotA">Modelo / Material</span>
+                          <span class="zwk-cat-slot" id="zwkCatSlotB">Equipamento</span>
+                          <i class="fas fa-arrow-right zwk-cat-ui-arrow" aria-hidden="true"></i>
+                          <span class="zwk-cat-slot zwk-cat-slot--out" id="zwkCatSlotOut">Armadura Melhorada</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="zwk-cat-popover-foot">
+                      <button type="button" class="zwk-cat-gear-btn" id="zwkCatGearBtn" title="Alternar modo compacto"
+                        aria-label="Alternar modo compacto">
+                        <i class="fas fa-cog" aria-hidden="true"></i>
+                      </button>
+                    </div>
+
+                    <span class="zwk-cat-tooltip-arrow" aria-hidden="true"></span>
+                  </aside>
+                </div>
+              </div>
+            </section>
+
+
+
+
+
+
+
+
+
+            <section class="zwk-section-box" id="zwkGamesPanel" aria-label="Descubra nossos jogos">
+              <div class="zwk-games-wrap">
+                <h2 class="zwk-games-title">DESCUBRA NOSSOS JOGOS</h2>
+
+                <div class="zwk-games-grid">
+                  <!-- Jogo 1 -->
+                  <article class="zwk-games-card">
+                    <div class="zwk-games-cover-box">
+                      <img
+                        src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
+                        alt="Capa de Minecraft" class="zwk-games-cover-img" />
+                    </div>
+                    <h3 class="zwk-games-name">Minecraft</h3>
+                    <p class="zwk-games-genre">Sandbox de Sobrevivência, Aventura</p>
+                    <p class="zwk-games-mode">Um jogador + Multijogador</p>
+                    <div class="zwk-games-platforms" aria-label="Plataformas disponíveis">
+                      <i class="fab fa-windows" title="Windows" aria-hidden="true"></i>
+                      <i class="fab fa-linux" title="Linux" aria-hidden="true"></i>
+                      <i class="fab fa-xbox" title="Xbox" aria-hidden="true"></i>
+                      <i class="fab fa-playstation" title="PlayStation" aria-hidden="true"></i>
+                      <i class="fab fa-apple" title="macOS / iOS" aria-hidden="true"></i>
+                      <i class="fab fa-android" title="Android" aria-hidden="true"></i>
+                      <i class="fas fa-gamepad" title="Consoles" aria-hidden="true"></i>
+                      <i class="fas fa-fire" title="Fire OS" aria-hidden="true"></i>
+                    </div>
+                  </article>
+
+                  <!-- Jogo 2 -->
+                  <article class="zwk-games-card">
+                    <div class="zwk-games-cover-box">
+                      <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+                        alt="Capa de Minecraft Dungeons II" class="zwk-games-cover-img" />
+                    </div>
+                    <h3 class="zwk-games-name">Minecraft Dungeons II</h3>
+                    <p class="zwk-games-genre">Exploração de Masmorras, RPG de Ação</p>
+                    <p class="zwk-games-mode">Um jogador + Multijogador</p>
+                    <div class="zwk-games-platforms" aria-label="Plataformas disponíveis">
+                      <i class="fab fa-windows" title="Windows" aria-hidden="true"></i>
+                      <i class="fab fa-xbox" title="Xbox" aria-hidden="true"></i>
+                      <i class="fab fa-playstation" title="PlayStation" aria-hidden="true"></i>
+                      <i class="fas fa-gamepad" title="Consoles" aria-hidden="true"></i>
+                      <i class="fas fa-desktop" title="PC" aria-hidden="true"></i>
+                    </div>
+                  </article>
+
+                  <!-- Jogo 3 -->
+                  <article class="zwk-games-card">
+                    <div class="zwk-games-cover-box">
+                      <img
+                        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80"
+                        alt="Capa de Minecraft Dungeons" class="zwk-games-cover-img" />
+                    </div>
+                    <h3 class="zwk-games-name">Minecraft Dungeons</h3>
+                    <p class="zwk-games-genre">Exploração de Masmorras, RPG de Ação</p>
+                    <p class="zwk-games-mode">Um jogador + Multijogador</p>
+                    <div class="zwk-games-platforms" aria-label="Plataformas disponíveis">
+                      <i class="fab fa-windows" title="Windows" aria-hidden="true"></i>
+                      <i class="fab fa-xbox" title="Xbox" aria-hidden="true"></i>
+                      <i class="fab fa-playstation" title="PlayStation" aria-hidden="true"></i>
+                      <i class="fas fa-gamepad" title="Consoles" aria-hidden="true"></i>
+                      <i class="fas fa-desktop" title="PC" aria-hidden="true"></i>
+                    </div>
+                  </article>
+
+                  <!-- Jogo 4 -->
+                  <article class="zwk-games-card">
+                    <div class="zwk-games-cover-box">
+                      <img
+                        src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+                        alt="Capa de Minecraft Legends" class="zwk-games-cover-img" />
+                    </div>
+                    <h3 class="zwk-games-name">Minecraft Legends</h3>
+                    <p class="zwk-games-genre">RPG de Ação, Estratégia</p>
+                    <p class="zwk-games-mode">Um jogador + Multijogador</p>
+                    <div class="zwk-games-platforms" aria-label="Plataformas disponíveis">
+                      <i class="fab fa-windows" title="Windows" aria-hidden="true"></i>
+                      <i class="fab fa-xbox" title="Xbox" aria-hidden="true"></i>
+                      <i class="fab fa-playstation" title="PlayStation" aria-hidden="true"></i>
+                      <i class="fas fa-gamepad" title="Consoles" aria-hidden="true"></i>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+
+            <section class="zwk-section-box" id="zwkMarketplacePromoPanel"
+              aria-label="Oferta gratuita de pacote de skins">
+              <div class="zwk-promo-inner">
+                <div class="zwk-promo-left">
+                  <h2 class="zwk-promo-headline">
+                    NÃO PERCA ESSA CHANCE
+                  </h2>
+
+                  <p class="zwk-promo-copy">
+                    Atualize sua jogabilidade com o pacote da comunidade! Comece a explorar hoje mesmo com esta oferta
+                    gratuita do catálogo. Basta fazer login para aproveitá-la!
+                  </p>
+
+                  <div class="zwk-promo-actions">
+                    <a href="#entrar-e-obter" class="zwk-promo-btn">
+                      <span>ENTRAR E OBTER</span>
+                      <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#ver-pacotes" class="zwk-promo-secondary-link">
+                      <span>VER TUDO PACOTES DE CAPAS</span>
+                      <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="zwk-promo-right">
+                  <div class="zwk-promo-glow" aria-hidden="true"></div>
+                  <div class="zwk-promo-sparks" id="zwkPromoSparks" aria-hidden="true"></div>
+
+                  <article class="zwk-promo-card">
+                    <div class="zwk-promo-card-media">
+                      <img
+                        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                        alt="Capa do pacote Fantasias Travessas" class="zwk-promo-card-img" />
+                    </div>
+
+                    <div class="zwk-promo-card-body">
+                      <h3 class="zwk-promo-card-title">Fantasias Travessas</h3>
+
+                      <div class="zwk-promo-card-author-row">
+                        <span class="zwk-promo-type-pill">
+                          <i class="fas fa-tshirt" aria-hidden="true"></i>
+                          <span>Pacote de skins</span>
+                        </span>
+                        <span class="zwk-promo-author">por Zera's Craft</span>
+                      </div>
+
+                      <div class="zwk-promo-card-meta">
+                        <span class="zwk-promo-rating">
+                          <i class="fas fa-star" aria-hidden="true"></i>
+                          <span>4.4</span>
+                        </span>
+
+                        <span class="zwk-promo-free-badge">
+                          <i class="fas fa-coins" aria-hidden="true"></i>
+                          <span>GRÁTIS</span>
+                        </span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+
+
+
+            <section class="zwk-news-wrap" id="zwkRecentNews" aria-label="Notícias mais recentes">
+              <div class="zwk-news-header">
+                <h2 class="zwk-news-title">NOTÍCIAS MAIS RECENTES</h2>
+                <a href="#todas-as-noticias" class="zwk-news-all-link">
+                  <span>Ver todas as notícias</span>
+                  <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <div class="zwk-news-grid">
+                <!-- Card 1 -->
+                <a href="#noticia-1" class="zwk-news-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80"
+                    alt="Minecraft 26.4 Pre-Release 3" class="zwk-news-bg" />
+                  <div class="zwk-news-overlay">
+                    <span class="zwk-news-tag">NEWS</span>
+                    <h3 class="zwk-news-card-title">Minecraft 26.4 Pre-Release 3</h3>
+                    <p class="zwk-news-hover-text">
+                      A Minecraft Java Pre-Release traz ajustes de estabilidade, correções de bugs e novas mecânicas
+                      prontas para teste.
+                    </p>
+                  </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="#noticia-2" class="zwk-news-card">
+                  <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+                    alt="The Humblers Awaken out today" class="zwk-news-bg" />
+                  <div class="zwk-news-overlay">
+                    <span class="zwk-news-tag">NEWS</span>
+                    <h3 class="zwk-news-card-title">The Humblers Awaken out today</h3>
+                    <p class="zwk-news-hover-text">
+                      Descubra os novos desafios, criaturas e recompensas disponíveis a partir de hoje na comunidade.
+                    </p>
+                  </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="#noticia-3" class="zwk-news-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
+                    alt="New on Java Realms: Frankenstein's Map" class="zwk-news-bg" />
+                  <div class="zwk-news-overlay">
+                    <span class="zwk-news-tag">NEWS</span>
+                    <h3 class="zwk-news-card-title">New on Java Realms: Frankenstein's Map</h3>
+                    <p class="zwk-news-hover-text">
+                      Explore um mapa temático cheio de mistérios, enigmas e construções detalhadas no Java Realms.
+                    </p>
+                  </div>
+                </a>
+
+                <!-- Card 4 -->
+                <a href="#noticia-4" class="zwk-news-card">
+                  <img
+                    src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80"
+                    alt="Is it Block Friday yet?" class="zwk-news-bg" />
+                  <div class="zwk-news-overlay">
+                    <span class="zwk-news-tag">MARKETPLACE</span>
+                    <h3 class="zwk-news-card-title">Is it Block Friday yet?</h3>
+                    <p class="zwk-news-hover-text">
+                      Confira as ofertas, pacotes de texturas e mapas em destaque com condições especiais por tempo
+                      limitado.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </section>
+
+
+
+
+
+
+            <section class="zwk-trl-section zwk-trl-light" id="zwkTrailersPanel" aria-label="Trailers de jogabilidade">
+              <div class="zwk-trl-container">
+                <h2 class="zwk-trl-heading">TRAILERS DE JOGABILIDADE</h2>
+
+                <div class="zwk-trl-grid">
+                  <!-- COLUNA ESQUERDA: BOTÕES LATERAIS COM ESPAÇO LIVRE ABAIXO -->
+                  <div class="zwk-trl-sidebar" role="tablist" aria-label="Selecionar jogo">
+                    <button type="button" class="zwk-trl-tab is-active" role="tab" aria-selected="true" data-index="0">
+                      <img
+                        src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=160&q=80"
+                        alt="Ícone de Minecraft" class="zwk-trl-tab-icon" />
+                      <span class="zwk-trl-tab-label">Minecraft</span>
+                    </button>
+
+                    <button type="button" class="zwk-trl-tab" role="tab" aria-selected="false" data-index="1">
+                      <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=160&q=80"
+                        alt="Ícone de Minecraft Dungeons II" class="zwk-trl-tab-icon" />
+                      <span class="zwk-trl-tab-label">Minecraft Dungeons II</span>
+                    </button>
+
+                    <button type="button" class="zwk-trl-tab" role="tab" aria-selected="false" data-index="2">
+                      <img
+                        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=160&q=80"
+                        alt="Ícone de Minecraft Dungeons" class="zwk-trl-tab-icon" />
+                      <span class="zwk-trl-tab-label">Minecraft Dungeons</span>
+                    </button>
+
+                    <button type="button" class="zwk-trl-tab" role="tab" aria-selected="false" data-index="3">
+                      <img
+                        src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=160&q=80"
+                        alt="Ícone de Minecraft Legends" class="zwk-trl-tab-icon" />
+                      <span class="zwk-trl-tab-label">Minecraft Legends</span>
+                    </button>
+
+                    <button type="button" class="zwk-trl-tab" role="tab" aria-selected="false" data-index="4">
+                      <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=160&q=80"
+                        alt="Ícone de Minecraft Education" class="zwk-trl-tab-icon" />
+                      <span class="zwk-trl-tab-label">Minecraft Education</span>
+                    </button>
+                  </div>
+
+                  <!-- COLUNA DIREITA: THUMB GRANDE DO YOUTUBE + DESCRIÇÃO + BOTÃO ABAIXO -->
+                  <div class="zwk-trl-main">
+                    <div class="zwk-trl-stage">
+                      <img src="https://img.youtube.com/vi/MmB9b5njVbA/maxresdefault.jpg"
+                        alt="Thumb do trailer de Minecraft" class="zwk-trl-poster" id="zwkTrlPoster" />
+                      <div class="zwk-trl-embed is-hidden" id="zwkTrlEmbed"></div>
+
+                      <button type="button" class="zwk-trl-play-btn" id="zwkTrlPlayBtn"
+                        aria-label="Reproduzir ou pausar trailer">
+                        <i class="fas fa-play" id="zwkTrlPlayIcon" aria-hidden="true"></i>
+                      </button>
+
+                      <a href="https://www.youtube.com/watch?v=MmB9b5njVbA" target="_blank" rel="noopener noreferrer"
+                        class="zwk-trl-watch-btn" id="zwkTrlWatchLink">
+                        <span>Assistir ao trailer</span>
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
+
+                    <div class="zwk-trl-caption-row">
+                      <p class="zwk-trl-desc" id="zwkTrlDesc">
+                        Explore seus próprios mundos, sobreviva à noite e crie tudo o que puder imaginar!
+                        Assista ao vídeo de jogabilidade do Minecraft acima ou clique em “Assistir ao trailer” para ver
+                        o vídeo completo no YouTube.
+                      </p>
+
+                      <a href="#comprar-minecraft" class="zwk-trl-cta-btn" id="zwkTrlCta">
+                        <span>COMPRAR O MINECRAFT</span>
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- ACORDEÃO EXPANSÍVEL MOBILE -->
+                  <div class="zwk-trl-mobile-list" id="zwkTrlMobileList">
+                    <!-- 0 -->
+                    <div class="zwk-trl-m-item is-open" data-provider="youtube" data-media-id="MmB9b5njVbA"
+                      data-watch-url="https://www.youtube.com/watch?v=MmB9b5njVbA"
+                      data-desc="Explore seus próprios mundos, sobreviva à noite e crie tudo o que puder imaginar! Assista ao vídeo de jogabilidade do Minecraft acima ou clique em “Assistir ao trailer” para ver o vídeo completo no YouTube."
+                      data-cta-label="COMPRAR O MINECRAFT" data-cta-href="#comprar-minecraft">
+                      <button type="button" class="zwk-trl-m-head" aria-expanded="true">
+                        <span class="zwk-trl-m-left">
+                          <img
+                            src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=160&q=80"
+                            alt="Minecraft" class="zwk-trl-tab-icon" />
+                          <span>Minecraft</span>
+                        </span>
+                        <i class="fas fa-chevron-up zwk-trl-m-arrow" aria-hidden="true"></i>
+                      </button>
+
+                      <div class="zwk-trl-m-body">
+                        <div class="zwk-trl-stage">
+                          <img src="https://img.youtube.com/vi/MmB9b5njVbA/maxresdefault.jpg" alt="Thumb de Minecraft"
+                            class="zwk-trl-poster" />
+                          <div class="zwk-trl-embed is-hidden"></div>
+                          <button type="button" class="zwk-trl-play-btn" aria-label="Reproduzir ou pausar trailer">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                          </button>
+                          <a href="https://www.youtube.com/watch?v=MmB9b5njVbA" target="_blank"
+                            rel="noopener noreferrer" class="zwk-trl-watch-btn">
+                            <span>Assistir ao trailer</span>
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                          </a>
+                        </div>
+                        <p class="zwk-trl-desc">
+                          Explore seus próprios mundos, sobreviva à noite e crie tudo o que puder imaginar!
+                          Assista ao vídeo de jogabilidade do Minecraft acima ou clique em “Assistir ao trailer” para
+                          ver o vídeo completo no YouTube.
+                        </p>
+                        <a href="#comprar-minecraft" class="zwk-trl-cta-btn zwk-trl-cta-btn--full">
+                          <span>COMPRAR O MINECRAFT</span>
+                          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- 1 -->
+                    <div class="zwk-trl-m-item" data-provider="youtube" data-media-id="0p6r5K9b4_w"
+                      data-watch-url="https://www.youtube.com/watch?v=0p6r5K9b4_w"
+                      data-desc="Largue a picareta, pegue uma espada e embarque em uma nova aventura em Minecraft Dungeons II!"
+                      data-cta-label="SAIBA MAIS" data-cta-href="#dungeons-ii">
+                      <button type="button" class="zwk-trl-m-head" aria-expanded="false">
+                        <span class="zwk-trl-m-left">
+                          <img
+                            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=160&q=80"
+                            alt="Minecraft Dungeons II" class="zwk-trl-tab-icon" />
+                          <span>Minecraft Dungeons II</span>
+                        </span>
+                        <i class="fas fa-chevron-down zwk-trl-m-arrow" aria-hidden="true"></i>
+                      </button>
+
+                      <div class="zwk-trl-m-body is-hidden">
+                        <div class="zwk-trl-stage">
+                          <img src="https://img.youtube.com/vi/0p6r5K9b4_w/maxresdefault.jpg"
+                            alt="Thumb de Minecraft Dungeons II" class="zwk-trl-poster" />
+                          <div class="zwk-trl-embed is-hidden"></div>
+                          <button type="button" class="zwk-trl-play-btn" aria-label="Reproduzir ou pausar trailer">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                          </button>
+                          <a href="https://www.youtube.com/watch?v=0p6r5K9b4_w" target="_blank"
+                            rel="noopener noreferrer" class="zwk-trl-watch-btn">
+                            <span>Assistir ao trailer</span>
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                          </a>
+                        </div>
+                        <p class="zwk-trl-desc">
+                          Largue a picareta, pegue uma espada e embarque em uma nova aventura em Minecraft Dungeons II!
+                        </p>
+                        <a href="#dungeons-ii" class="zwk-trl-cta-btn zwk-trl-cta-btn--full">
+                          <span>SAIBA MAIS</span>
+                          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="zwk-trl-m-item" data-provider="youtube" data-media-id="1Tfso0d8bGs"
+                      data-watch-url="https://www.youtube.com/watch?v=1Tfso0d8bGs"
+                      data-desc="Enfrente masmorras repletas de inimigos e tesouros sozinho ou em grupo no Minecraft Dungeons."
+                      data-cta-label="SAIBA MAIS" data-cta-href="#dungeons">
+                      <button type="button" class="zwk-trl-m-head" aria-expanded="false">
+                        <span class="zwk-trl-m-left">
+                          <img
+                            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=160&q=80"
+                            alt="Minecraft Dungeons" class="zwk-trl-tab-icon" />
+                          <span>Minecraft Dungeons</span>
+                        </span>
+                        <i class="fas fa-chevron-down zwk-trl-m-arrow" aria-hidden="true"></i>
+                      </button>
+
+                      <div class="zwk-trl-m-body is-hidden">
+                        <div class="zwk-trl-stage">
+                          <img src="https://img.youtube.com/vi/1Tfso0d8bGs/maxresdefault.jpg"
+                            alt="Thumb de Minecraft Dungeons" class="zwk-trl-poster" />
+                          <div class="zwk-trl-embed is-hidden"></div>
+                          <button type="button" class="zwk-trl-play-btn" aria-label="Reproduzir ou pausar trailer">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                          </button>
+                          <a href="https://www.youtube.com/watch?v=1Tfso0d8bGs" target="_blank"
+                            rel="noopener noreferrer" class="zwk-trl-watch-btn">
+                            <span>Assistir ao trailer</span>
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                          </a>
+                        </div>
+                        <p class="zwk-trl-desc">
+                          Enfrente masmorras repletas de inimigos e tesouros sozinho ou em grupo no Minecraft Dungeons.
+                        </p>
+                        <a href="#dungeons" class="zwk-trl-cta-btn zwk-trl-cta-btn--full">
+                          <span>SAIBA MAIS</span>
+                          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="zwk-trl-m-item" data-provider="youtube" data-media-id="MmB9b5njVbA"
+                      data-watch-url="https://www.youtube.com/watch?v=MmB9b5njVbA"
+                      data-desc="Comande aliados e defenda o mundo superior em batalhas estratégicas em Minecraft Legends."
+                      data-cta-label="SAIBA MAIS" data-cta-href="#legends">
+                      <button type="button" class="zwk-trl-m-head" aria-expanded="false">
+                        <span class="zwk-trl-m-left">
+                          <img
+                            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=160&q=80"
+                            alt="Minecraft Legends" class="zwk-trl-tab-icon" />
+                          <span>Minecraft Legends</span>
+                        </span>
+                        <i class="fas fa-chevron-down zwk-trl-m-arrow" aria-hidden="true"></i>
+                      </button>
+
+                      <div class="zwk-trl-m-body is-hidden">
+                        <div class="zwk-trl-stage">
+                          <img src="https://img.youtube.com/vi/MmB9b5njVbA/maxresdefault.jpg"
+                            alt="Thumb de Minecraft Legends" class="zwk-trl-poster" />
+                          <div class="zwk-trl-embed is-hidden"></div>
+                          <button type="button" class="zwk-trl-play-btn" aria-label="Reproduzir ou pausar trailer">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                          </button>
+                          <a href="https://www.youtube.com/watch?v=MmB9b5njVbA" target="_blank"
+                            rel="noopener noreferrer" class="zwk-trl-watch-btn">
+                            <span>Assistir ao trailer</span>
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                          </a>
+                        </div>
+                        <p class="zwk-trl-desc">
+                          Comande aliados e defenda o mundo superior em batalhas estratégicas em Minecraft Legends.
+                        </p>
+                        <a href="#legends" class="zwk-trl-cta-btn zwk-trl-cta-btn--full">
+                          <span>SAIBA MAIS</span>
+                          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="zwk-trl-m-item" data-provider="youtube" data-media-id="0p6r5K9b4_w"
+                      data-watch-url="https://www.youtube.com/watch?v=0p6r5K9b4_w"
+                      data-desc="Aprendizagem interativa, programação e projetos colaborativos em sala de aula com Minecraft Education."
+                      data-cta-label="SAIBA MAIS" data-cta-href="#education">
+                      <button type="button" class="zwk-trl-m-head" aria-expanded="false">
+                        <span class="zwk-trl-m-left">
+                          <img
+                            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=160&q=80"
+                            alt="Minecraft Education" class="zwk-trl-tab-icon" />
+                          <span>Minecraft Education</span>
+                        </span>
+                        <i class="fas fa-chevron-down zwk-trl-m-arrow" aria-hidden="true"></i>
+                      </button>
+
+                      <div class="zwk-trl-m-body is-hidden">
+                        <div class="zwk-trl-stage">
+                          <img src="https://img.youtube.com/vi/0p6r5K9b4_w/maxresdefault.jpg"
+                            alt="Thumb de Minecraft Education" class="zwk-trl-poster" />
+                          <div class="zwk-trl-embed is-hidden"></div>
+                          <button type="button" class="zwk-trl-play-btn" aria-label="Reproduzir ou pausar trailer">
+                            <i class="fas fa-play" aria-hidden="true"></i>
+                          </button>
+                          <a href="https://www.youtube.com/watch?v=0p6r5K9b4_w" target="_blank"
+                            rel="noopener noreferrer" class="zwk-trl-watch-btn">
+                            <span>Assistir ao trailer</span>
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                          </a>
+                        </div>
+                        <p class="zwk-trl-desc">
+                          Aprendizagem interativa, programação e projetos colaborativos em sala de aula com Minecraft
+                          Education.
+                        </p>
+                        <a href="#education" class="zwk-trl-cta-btn zwk-trl-cta-btn--full">
+                          <span>SAIBA MAIS</span>
+                          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+
+<section class="zwk-cta-box zwk-cta-wiki" id="zwkCtaBanner" aria-label="Chamada para ação Zeras Craft">
+  <div class="zwk-cta-inner">
+    <div class="zwk-cta-top">
+      <img
+        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=200&q=80"
+        alt="Ícone Zeras Craft"
+        class="zwk-cta-icon-img"
+      />
+      <span class="zwk-cta-brand">ZERAS CRAFT</span>
+    </div>
+
+    <div class="zwk-cta-bottom">
+      <div class="zwk-cta-copy">
+        <h2 class="zwk-cta-heading">
+          EXPLORE SEUS PRÓPRIOS MUNDOS, SOBREVIVA À NOITE E CRIE TUDO O QUE PUDER IMAGINAR!
+        </h2>
+        <p class="zwk-cta-sub">
+          Assista ao vídeo de jogabilidade completo no YouTube.
+        </p>
+      </div>
+
+      <a href="#comprar" class="zwk-cta-btn">
+        <span>COMPRAR AGORA</span>
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="zwk-rel-box zwk-rel-wiki" id="zwkLatestRelease" aria-label="Lançamento mais recente">
+  <div class="zwk-rel-inner">
+    <header class="zwk-rel-hero">
+      <p class="zwk-rel-kicker">NOSSO LANÇAMENTO MAIS RECENTE</p>
+      <div class="zwk-rel-title-wrap">
+        <span class="zwk-rel-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-rel-heading">WILDERNESS BOUND</h2>
+      </div>
+      <a href="#novidades" class="zwk-rel-cta">
+        <span>CONFIRA AS NOVIDADES</span>
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </a>
+    </header>
+
+    <div class="zwk-rel-grid">
+      <!-- ELEMENTO 1: BLOCO EDITORIAL COM CABEÇALHO INDEXADO -->
+      <article class="zwk-rel-slot zwk-rel-slot--lead">
+        <div class="zwk-rel-slot-top">
+          <span class="zwk-rel-index">01</span>
+          <span class="zwk-rel-tag">ATUALIZAÇÃO</span>
+        </div>
+        <div class="zwk-rel-media">
+          <img
+            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+            alt="Jogue a atualização do jogo Wilderness Bound"
+            class="zwk-rel-img"
+          />
+        </div>
+        <div class="zwk-rel-body zwk-rel-body--left">
+          <h3 class="zwk-rel-card-title">Jogue a Atualização Do Jogo Wilderness Bound</h3>
+          <div class="zwk-rel-action-bar">
+            <a href="#artigo-1" class="zwk-rel-read-more">
+              <span>Leia mais</span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ELEMENTO 2: MÓDULO CENTRAL EM QUADRO ESTRUTURAL -->
+      <article class="zwk-rel-slot zwk-rel-slot--center">
+        <div class="zwk-rel-media zwk-rel-media--framed">
+          <span class="zwk-rel-corner-badge" aria-hidden="true">02</span>
+          <img
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+            alt="O nosso próximo lançamento tem um nome"
+            class="zwk-rel-img"
+          />
+        </div>
+        <div class="zwk-rel-body zwk-rel-body--center">
+          <span class="zwk-rel-rule" aria-hidden="true"></span>
+          <h3 class="zwk-rel-card-title">O Nosso Próximo Lançamento Tem Um Nome</h3>
+          <a href="#artigo-2" class="zwk-rel-read-more">
+            <span>Leia mais</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- ELEMENTO 3: PAINEL COM FAIXA LATERAL DE ACENTO -->
+      <article class="zwk-rel-slot zwk-rel-slot--rail">
+        <div class="zwk-rel-rail-wrap">
+          <aside class="zwk-rel-side-rail" aria-hidden="true">
+            <span class="zwk-rel-rail-num">03</span>
+          </aside>
+          <div class="zwk-rel-rail-main">
+            <div class="zwk-rel-media zwk-rel-media--tall">
+              <img
+                src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+                alt="Promoções de capas"
+                class="zwk-rel-img"
+              />
+            </div>
+            <div class="zwk-rel-body zwk-rel-body--rail">
+              <h3 class="zwk-rel-card-title">Promoções De Capas Especiais</h3>
+              <a href="#artigo-3" class="zwk-rel-read-more">
+                <span>Leia mais</span>
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="zwk-ben-box zwk-ben-wiki" id="zwkBetterTogether" aria-label="Uma maneira melhor de jogar juntos">
+  <div class="zwk-ben-inner">
+    <header class="zwk-ben-header">
+      <div class="zwk-ben-title-wrap">
+        <span class="zwk-ben-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-ben-heading">UMA MANEIRA MELHOR DE JOGAR JUNTOS.</h2>
+      </div>
+    </header>
+
+    <div class="zwk-ben-grid">
+      <!-- LINHA SUPERIOR: 3 ITENS -->
+      <article class="zwk-ben-item zwk-ben-item--top">
+        <img
+          src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=240&q=80"
+          alt="Jogue com amigos a qualquer hora"
+          class="zwk-ben-icon-img"
+        />
+        <div class="zwk-ben-copy">
+          <h3 class="zwk-ben-title">Jogue com amigos a qualquer hora</h3>
+          <p class="zwk-ben-desc">
+            Seus convidados podem jogar grátis no servidor, a qualquer hora, em qualquer dispositivo e de qualquer lugar, mesmo quando você estiver offline.
+          </p>
+        </div>
+      </article>
+
+      <article class="zwk-ben-item zwk-ben-item--top">
+        <img
+          src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=240&q=80"
+          alt="Fácil de configurar"
+          class="zwk-ben-icon-img"
+        />
+        <div class="zwk-ben-copy">
+          <h3 class="zwk-ben-title">Fácil de configurar</h3>
+          <p class="zwk-ben-desc">
+            Configure o ambiente em minutos, sem complicações e sem conhecimentos técnicos. Alterne entre mundos e gerencie as opções com poucos cliques.
+          </p>
+        </div>
+      </article>
+
+      <article class="zwk-ben-item zwk-ben-item--top">
+        <img
+          src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=240&q=80"
+          alt="Um servidor seguro e privado"
+          class="zwk-ben-icon-img"
+        />
+        <div class="zwk-ben-copy">
+          <h3 class="zwk-ben-title">Um servidor seguro e privado</h3>
+          <p class="zwk-ben-desc">
+            Somente jogadores que você convidar poderão entrar no seu servidor. Gerencie os membros com rapidez e facilidade pelo painel ou pelo portal.
+          </p>
+        </div>
+      </article>
+
+      <!-- LINHA INFERIOR: 2 ITENS CENTRALIZADOS -->
+      <article class="zwk-ben-item zwk-ben-item--bottom-left">
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=240&q=80"
+          alt="Explore conteúdos gratuitos"
+          class="zwk-ben-icon-img"
+        />
+        <div class="zwk-ben-copy">
+          <h3 class="zwk-ben-title">Explore conteúdos gratuitos</h3>
+          <p class="zwk-ben-desc">
+            O catálogo incluído libera recursos extras nos planos compatíveis. Jogue conteúdo selecionado e atualizado com frequência.
+          </p>
+        </div>
+      </article>
+
+      <article class="zwk-ben-item zwk-ben-item--bottom-right">
+        <img
+          src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=240&q=80"
+          alt="Compartilhe a aventura"
+          class="zwk-ben-icon-img"
+        />
+        <div class="zwk-ben-copy">
+          <h3 class="zwk-ben-title">Compartilhe a aventura</h3>
+          <p class="zwk-ben-desc">
+            O mural de novidades e histórias permite manter contato com os membros. Planejem, construam e comemorem juntos.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="zwk-pln-box zwk-pln-wiki" id="zwkPlanPicker" aria-label="Qual é o plano mais adequado para você">
+  <div class="zwk-pln-inner">
+    <header class="zwk-pln-header">
+      <div class="zwk-pln-switcher" role="tablist" aria-label="Alternar edição de planos">
+        <button
+          type="button"
+          class="zwk-pln-tab is-active"
+          role="tab"
+          id="zwkPlnTabBedrock"
+          aria-selected="true"
+          aria-controls="zwkPlnPanelBedrock"
+        >
+          <span>PLANOS PARA BEDROCK</span>
+        </button>
+
+        <button
+          type="button"
+          class="zwk-pln-tab"
+          role="tab"
+          id="zwkPlnTabJava"
+          aria-selected="false"
+          aria-controls="zwkPlnPanelJava"
+        >
+          <span>PLANOS PARA JAVA</span>
+        </button>
+      </div>
+
+      <div class="zwk-pln-title-wrap">
+        <span class="zwk-pln-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-pln-heading">QUAL É O PLANO MAIS ADEQUADO PARA VOCÊ?</h2>
+      </div>
+
+      <p class="zwk-pln-lead" id="zwkPlnLead">
+        Os planos para Bedrock estão disponíveis em consoles, dispositivos móveis e computadores com Windows.
+      </p>
+    </header>
+
+    <!-- PAINEL BEDROCK (3 COLUNAS) -->
+    <div
+      class="zwk-pln-panel is-active"
+      role="tabpanel"
+      id="zwkPlnPanelBedrock"
+      aria-labelledby="zwkPlnTabBedrock"
+    >
+      <div class="zwk-pln-grid zwk-pln-grid--three">
+        <!-- CORE -->
+        <article class="zwk-pln-card">
+          <div class="zwk-pln-card-top">
+            <h3 class="zwk-pln-plan-name">CORE</h3>
+            <p class="zwk-pln-price">R$ 14,95 / Mês</p>
+            <p class="zwk-pln-summary">
+              Seu próprio servidor. Sempre online para você e seus amigos!
+            </p>
+            <div class="zwk-pln-badges">
+              <span class="zwk-pln-badge">2 JOGADORES</span>
+              <span class="zwk-pln-badge">5 GB</span>
+            </div>
+          </div>
+
+          <div class="zwk-pln-card-bottom">
+            <a href="#obter-core" class="zwk-pln-cta">
+              <span>OBTER PLANO CORE</span>
+              <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- PLUS -->
+        <article class="zwk-pln-card zwk-pln-card--featured">
+          <div class="zwk-pln-card-top">
+            <h3 class="zwk-pln-plan-name">PLUS</h3>
+            <p class="zwk-pln-trial">Versão de avaliação gratuita</p>
+            <p class="zwk-pln-price">R$ 29,95 / Mês</p>
+            <p class="zwk-pln-summary">
+              Explore novos horizontes com mais amigos e conteúdos gratuitos!
+            </p>
+            <div class="zwk-pln-badges">
+              <span class="zwk-pln-badge zwk-pln-badge--green">10 JOGADORES</span>
+              <span class="zwk-pln-badge zwk-pln-badge--green">10 GB</span>
+            </div>
+
+            <div class="zwk-pln-accordions">
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="true">
+                  <span>TODOS OS BENEFÍCIOS DO CORE</span>
+                  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body">
+                  <ul class="zwk-pln-bullets">
+                    <li>Um servidor privado sempre online para você e seus amigos</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="false">
+                  <span>CATÁLOGO INCLUÍDO</span>
+                  <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body" hidden>
+                  <ul class="zwk-pln-bullets">
+                    <li>Acesso a pacotes, mundos e complementos selecionados</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="zwk-pln-card-bottom">
+            <a href="#obter-plus" class="zwk-pln-cta zwk-pln-cta--primary">
+              <span>OBTER PLANO PLUS</span>
+              <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- PRO -->
+        <article class="zwk-pln-card">
+          <div class="zwk-pln-card-top">
+            <h3 class="zwk-pln-plan-name">PRO</h3>
+            <p class="zwk-pln-trial">Experimente por apenas R$ 5,90</p>
+            <p class="zwk-pln-price">R$ 154,90 / Mês</p>
+            <p class="zwk-pln-summary">
+              Explore todo o potencial do servidor com mais opções de administração e liberdade criativa!
+            </p>
+            <div class="zwk-pln-badges">
+              <span class="zwk-pln-badge">50 JOGADORES</span>
+              <span class="zwk-pln-badge">25 GB</span>
+            </div>
+
+            <div class="zwk-pln-accordions">
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="true">
+                  <span>TODOS OS BENEFÍCIOS DO PLUS</span>
+                  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body">
+                  <ul class="zwk-pln-bullets">
+                    <li>Um servidor privado sempre online, conteúdos gratuitos e ofertas exclusivas</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="false">
+                  <span>SERVIDOR POTENTE</span>
+                  <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body" hidden>
+                  <ul class="zwk-pln-bullets">
+                    <li>Maior capacidade para grupos amplos e mundos mais pesados</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="false">
+                  <span>MAIS CONTROLE</span>
+                  <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body" hidden>
+                  <ul class="zwk-pln-bullets">
+                    <li>Gestão avançada de permissões, ranhuras e backups</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="false">
+                  <span>EDITOR COLABORATIVO</span>
+                  <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body" hidden>
+                  <ul class="zwk-pln-bullets">
+                    <li>Ferramentas para construir e editar mundos em equipe</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="zwk-pln-card-bottom">
+            <a href="#obter-pro" class="zwk-pln-cta">
+              <span>OBTER PLANO PRO</span>
+              <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- PAINEL JAVA (COLUNA ÚNICA CENTRADA) -->
+    <div
+      class="zwk-pln-panel"
+      role="tabpanel"
+      id="zwkPlnPanelJava"
+      aria-labelledby="zwkPlnTabJava"
+      hidden
+    >
+      <div class="zwk-pln-grid zwk-pln-grid--single">
+        <article class="zwk-pln-card zwk-pln-card--featured">
+          <div class="zwk-pln-card-top">
+            <h3 class="zwk-pln-plan-name">JAVA</h3>
+            <p class="zwk-pln-price">R$ 29,95 / Mês</p>
+            <p class="zwk-pln-summary">
+              Seu próprio servidor. Sempre online para você e seus amigos! Além de minijogos gratuitos todos os meses.
+            </p>
+            <div class="zwk-pln-badges">
+              <span class="zwk-pln-badge zwk-pln-badge--green">10 JOGADORES</span>
+            </div>
+
+            <div class="zwk-pln-accordions">
+              <div class="zwk-pln-acc">
+                <button type="button" class="zwk-pln-acc-btn" aria-expanded="true">
+                  <span>CONTEÚDO DA COMUNIDADE</span>
+                  <i class="fas fa-chevron-up" aria-hidden="true"></i>
+                </button>
+                <div class="zwk-pln-acc-body">
+                  <ul class="zwk-pln-bullets">
+                    <li>
+                      Explore o catálogo do Java com diversos conteúdos gratuitos da comunidade, incluindo minijogos, mapas de aventura, construções personalizadas e muito mais!
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="zwk-pln-card-bottom">
+            <a href="#obter-java" class="zwk-pln-cta zwk-pln-cta--primary">
+              <span>OBTER PLANO JAVA</span>
+              <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="zwk-faq-box zwk-faq-wiki" id="zwkFaqSection" aria-label="Perguntas frequentes">
+  <div class="zwk-faq-inner">
+    <header class="zwk-faq-header">
+      <div class="zwk-faq-title-wrap">
+        <span class="zwk-faq-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-faq-heading">PERGUNTAS FREQUENTES</h2>
+      </div>
+    </header>
+
+    <div class="zwk-faq-list">
+      <!-- ITEM 1 (ABERTO POR PADRÃO) -->
+      <article class="zwk-faq-item">
+        <button
+          type="button"
+          class="zwk-faq-trigger"
+          aria-expanded="true"
+          aria-controls="zwkFaqPanel1"
+        >
+          <span>O QUE É UM SERVIDOR PESSOAL?</span>
+          <i class="fas fa-chevron-up zwk-faq-icon" aria-hidden="true"></i>
+        </button>
+        <div class="zwk-faq-panel" id="zwkFaqPanel1">
+          <p>
+            Colocamos o seu mundo em um servidor dedicado, com muita velocidade e potência. Mantemos o ambiente funcionando o tempo todo para que você possa jogar o seu mundo sempre que você e seus amigos quiserem. Protegemos o seu mundo de ser corrompido, salvando-o automaticamente o tempo todo. Você controla quem se conecta ao mundo e decide com quem jogar.
+          </p>
+        </div>
+      </article>
+
+      <!-- ITEM 2 -->
+      <article class="zwk-faq-item">
+        <button
+          type="button"
+          class="zwk-faq-trigger"
+          aria-expanded="false"
+          aria-controls="zwkFaqPanel2"
+        >
+          <span>MEUS AMIGOS PRECISAM COMPRAR UMA ASSINATURA PARA JOGAR NO MEU SERVIDOR?</span>
+          <i class="fas fa-chevron-down zwk-faq-icon" aria-hidden="true"></i>
+        </button>
+        <div class="zwk-faq-panel" id="zwkFaqPanel2" hidden>
+          <p>
+            Não. Os amigos convidados podem entrar e jogar no servidor sem precisar assinar o plano, respeitando o limite de jogadores simultâneos do plano ativo.
+          </p>
+        </div>
+      </article>
+
+      <!-- ITEM 3 -->
+      <article class="zwk-faq-item">
+        <button
+          type="button"
+          class="zwk-faq-trigger"
+          aria-expanded="false"
+          aria-controls="zwkFaqPanel3"
+        >
+          <span>O QUE ACONTECE COM OS MUNDOS DO MEU SERVIDOR QUANDO A ASSINATURA EXPIRA?</span>
+          <i class="fas fa-chevron-down zwk-faq-icon" aria-hidden="true"></i>
+        </button>
+        <div class="zwk-faq-panel" id="zwkFaqPanel3" hidden>
+          <p>
+            Seus mundos e backups ficam salvos por um período para que você possa baixá-los ou retomar a assinatura sem perder o progresso.
+          </p>
+        </div>
+      </article>
+
+      <!-- ITEM 4 -->
+      <article class="zwk-faq-item">
+        <button
+          type="button"
+          class="zwk-faq-trigger"
+          aria-expanded="false"
+          aria-controls="zwkFaqPanel4"
+        >
+          <span>QUANTOS MUNDOS POSSO TER NO MEU SERVIDOR?</span>
+          <i class="fas fa-chevron-down zwk-faq-icon" aria-hidden="true"></i>
+        </button>
+        <div class="zwk-faq-panel" id="zwkFaqPanel4" hidden>
+          <p>
+            Você pode alternar entre os slots mundiais disponíveis no seu plano e manter backups de segurança para cada mundo ativo.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <!-- RODAPÉ DE DÚVIDAS ADICIONAIS -->
+    <div class="zwk-faq-footer-box">
+      <div class="zwk-faq-footer-left">
+        <span class="zwk-faq-qbox" aria-hidden="true">?</span>
+        <div class="zwk-faq-footer-copy">
+          <h3 class="zwk-faq-footer-title">Ainda tem dúvidas?</h3>
+          <p class="zwk-faq-footer-sub">
+            Tire suas dúvidas sobre servidores pessoais na página de suporte da Wiki.
+          </p>
+        </div>
+      </div>
+
+      <a href="#suporte" class="zwk-faq-more-btn">
+        <span>LER MAIS PERGUNTAS FREQUENTES</span>
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="zwk-fjs-box zwk-fjs-wiki" id="zwkJavaFeatures" aria-label="Principais recursos para Java">
+  <div class="zwk-fjs-inner">
+    <header class="zwk-fjs-header">
+      <div class="zwk-fjs-title-wrap">
+        <span class="zwk-fjs-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-fjs-heading">PRINCIPAIS RECURSOS PARA JAVA</h2>
+      </div>
+      <p class="zwk-fjs-platform">Multiplataforma: Windows, Mac e Linux</p>
+    </header>
+
+    <div class="zwk-fjs-columns">
+      <!-- COLUNA ESQUERDA -->
+      <div class="zwk-fjs-col">
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Jogadores que podem jogar simultaneamente</h3>
+          <p class="zwk-fjs-value">Você + 10 jogadores</p>
+          <p class="zwk-fjs-note">
+            Embora o número de jogadores que podem jogar ativamente ao mesmo tempo seja limitado, você pode convidar quantos amigos quiser para se juntar ao servidor.
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Número de amigos convidados</h3>
+          <p class="zwk-fjs-value">10.000</p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Servidor pessoal disponível ininterruptamente</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--yes">
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Sim</span>
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Amigos jogam gratuitamente</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--yes">
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Sim</span>
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Backups gratuitos</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--yes">
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Sim</span>
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Suporte para o catálogo de complementos</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--no">
+            <i class="fas fa-times" aria-hidden="true"></i>
+            <span>Não</span>
+          </p>
+        </article>
+      </div>
+
+      <!-- COLUNA DIREITA -->
+      <div class="zwk-fjs-col">
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Inclui três slots mundiais</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--yes">
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Sim</span>
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Acesso ao catálogo de pacotes incluídos</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--no">
+            <i class="fas fa-times" aria-hidden="true"></i>
+            <span>Não</span>
+          </p>
+          <p class="zwk-fjs-note">
+            Explore mundos, pacotes de skins, pacotes de texturas e muito mais. Com conteúdo novo adicionado todos os meses, há sempre algo novo para jogar.
+          </p>
+          <a href="#catalogo-pacotes" class="zwk-fjs-link">
+            <span>Saiba mais sobre o catálogo de pacotes</span>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Suporte para conteúdo criado pelo usuário</h3>
+          <p class="zwk-fjs-value">Conteúdo gratuito da comunidade</p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Acessar o mural de histórias</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--no">
+            <i class="fas fa-times" aria-hidden="true"></i>
+            <span>Não</span>
+          </p>
+        </article>
+
+        <article class="zwk-fjs-entry">
+          <h3 class="zwk-fjs-label">Jogo entre plataformas em dispositivos e consoles Bedrock</h3>
+          <p class="zwk-fjs-value zwk-fjs-value--no">
+            <i class="fas fa-times" aria-hidden="true"></i>
+            <span>Não</span>
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="zwk-nws-box zwk-nws-wiki" id="zwkNewsHub" aria-label="Notícias e atualizações">
+  <div class="zwk-nws-inner">
+    <!-- BARRA SUPERIOR: TÍTULO + CONTADOR + ORDENAR + FILTROS -->
+    <header class="zwk-nws-toolbar">
+      <div class="zwk-nws-title-group">
+        <span class="zwk-nws-accent-bar" aria-hidden="true"></span>
+        <h2 class="zwk-nws-heading">ÚLTIMAS NOTÍCIAS</h2>
+        <span class="zwk-nws-counter" id="zwkNewsCounter" aria-live="polite">18 cards</span>
+      </div>
+
+      <div class="zwk-nws-controls">
+        <div class="zwk-nws-sort-wrap">
+          <label for="zwkNewsSort" class="zwk-nws-sort-label">ORDENAR POR:</label>
+          <select id="zwkNewsSort" class="zwk-nws-select">
+            <option value="recent" selected>MAIS RECENTES</option>
+            <option value="az">A - Z</option>
+            <option value="za">Z - A</option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          id="zwkFiltersToggle"
+          class="zwk-nws-filter-btn"
+          aria-expanded="false"
+          aria-controls="zwkFiltersDrawer"
+        >
+          <span>FILTROS</span>
+          <span class="zwk-nws-filter-badge" id="zwkFilterBadge" hidden>0</span>
+          <i class="fas fa-filter" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- PAINEL DE FILTROS -->
+    <aside class="zwk-nws-drawer" id="zwkFiltersDrawer" aria-label="Filtrar notícias" hidden>
+      <div class="zwk-nws-drawer-top">
+        <span class="zwk-nws-drawer-count" id="zwkDrawerCount">18 Resultados</span>
+        <button type="button" id="zwkFiltersClose" class="zwk-nws-close-btn" aria-label="Fechar filtros">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="zwk-nws-drawer-body">
+        <div class="zwk-nws-filter-group">
+          <h3 class="zwk-nws-group-title">
+            <span>CATEGORIA</span>
+            <span class="zwk-nws-group-num" id="zwkCatCount">(0)</span>
+          </h3>
+          <div class="zwk-nws-chip-grid" data-filter-type="category">
+            <button type="button" class="zwk-nws-chip" data-value="updates">Atualizações</button>
+            <button type="button" class="zwk-nws-chip" data-value="community">Comunidade</button>
+            <button type="button" class="zwk-nws-chip" data-value="events">Eventos</button>
+            <button type="button" class="zwk-nws-chip" data-value="guides">Guias</button>
+          </div>
+        </div>
+
+        <div class="zwk-nws-filter-group">
+          <h3 class="zwk-nws-group-title">
+            <span>EDIÇÃO E SERVIDORES</span>
+            <span class="zwk-nws-group-num" id="zwkGameCount">(0)</span>
+          </h3>
+          <div class="zwk-nws-chip-grid" data-filter-type="edition">
+            <button type="button" class="zwk-nws-chip" data-value="bedrock">Bedrock</button>
+            <button type="button" class="zwk-nws-chip" data-value="java">Java</button>
+            <button type="button" class="zwk-nws-chip" data-value="realms">Servidores</button>
+            <button type="button" class="zwk-nws-chip" data-value="addons">Complementos</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="zwk-nws-drawer-footer">
+        <button type="button" id="zwkFiltersClear" class="zwk-nws-action-secondary">LIMPAR TUDO</button>
+        <button type="button" id="zwkFiltersApply" class="zwk-nws-action-primary">APLICAR</button>
+      </div>
+    </aside>
+
+    <!-- GRADE DE CARDS (3 PÁGINAS DECLARADAS NO HTML) -->
+    <div class="zwk-nws-grid" id="zwkNewsGrid">
+      <!-- PÁGINA 1 -->
+      <article class="zwk-nws-card" data-page="1" data-order="1" data-category="updates community" data-edition="bedrock realms">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Conteúdo do Catálogo — Dezembro" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Conteúdo do Catálogo — Dezembro</h3>
+          <p class="zwk-nws-card-excerpt">Confira os novos pacotes, mundos e complementos adicionados neste mês na Wiki.</p>
+          <span class="zwk-nws-card-date">Há 1 dia</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="1" data-order="2" data-category="updates" data-edition="java bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Prévia de Atualização — Pacote 3" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Prévia de Atualização — Pacote 3</h3>
+          <p class="zwk-nws-card-excerpt">Ajustes de desempenho, correções de estabilidade e novos recursos em teste.</p>
+          <span class="zwk-nws-card-date">Há 1 dia</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="1" data-order="3" data-category="events community" data-edition="bedrock realms">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Evento da Comunidade — Exploração Profunda" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Evento da Comunidade — Exploração Profunda</h3>
+          <p class="zwk-nws-card-excerpt">Reúna sua equipe e enfrente os novos desafios preparados para a temporada.</p>
+          <span class="zwk-nws-card-date">Há 2 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="1" data-order="4" data-category="community" data-edition="java realms">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="Novos Mapas para Servidores Java" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Novos Mapas para Servidores Java</h3>
+          <p class="zwk-nws-card-excerpt">Seleção de mapas e aventuras prontos para carregar no seu servidor.</p>
+          <span class="zwk-nws-card-date">Há 4 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="1" data-order="5" data-category="updates" data-edition="java">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Prévia de Atualização — Pacote 2" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Prévia de Atualização — Pacote 2</h3>
+          <p class="zwk-nws-card-excerpt">Mais detalhes das mudanças técnicas e melhorias de interface antes do lançamento.</p>
+          <span class="zwk-nws-card-date">Há 5 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="1" data-order="6" data-category="guides" data-edition="bedrock realms">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Guia Rápido: Configurando Mundos e Backups" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Guia Rápido: Configurando Mundos e Backups</h3>
+          <p class="zwk-nws-card-excerpt">Passo a passo simples para salvar cópias de segurança e alternar mundos.</p>
+          <span class="zwk-nws-card-date">Há 6 dias</span>
+        </div>
+      </article>
+
+      <!-- PÁGINA 2 -->
+      <article class="zwk-nws-card" data-page="2" data-order="7" data-category="updates" data-edition="java bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Prévia de Atualização — Pacote 1" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Prévia de Atualização — Pacote 1</h3>
+          <p class="zwk-nws-card-excerpt">Primeiras novidades experimentais e notas técnicas da versão.</p>
+          <span class="zwk-nws-card-date">Há 8 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="2" data-order="8" data-category="updates guides" data-edition="java">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Snapshot Técnico — Build 10" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Snapshot Técnico — Build 10</h3>
+          <p class="zwk-nws-card-excerpt">Novos comportamentos e correções aplicadas aos testes semanais.</p>
+          <span class="zwk-nws-card-date">Há 12 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="2" data-order="9" data-category="updates" data-edition="bedrock addons">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="Registro de Mudanças — Preview Semanal" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Registro de Mudanças — Preview Semanal</h3>
+          <p class="zwk-nws-card-excerpt">Lista completa de correções e ajustes visuais desta build de testes.</p>
+          <span class="zwk-nws-card-date">Há 14 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="2" data-order="10" data-category="events updates" data-edition="bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Temporada de Inverno — Detalhes do Tema" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Temporada de Inverno — Detalhes do Tema</h3>
+          <p class="zwk-nws-card-excerpt">Conheça os novos biomas, atmosferas e conteúdos temáticos da estação.</p>
+          <span class="zwk-nws-card-date">Há 16 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="2" data-order="11" data-category="community guides" data-edition="addons bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Destaque de Complementos e Som" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Destaque de Complementos e Som</h3>
+          <p class="zwk-nws-card-excerpt">Pacotes focados em efeitos sonoros, ambientação e imersão.</p>
+          <span class="zwk-nws-card-date">Há 19 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="2" data-order="12" data-category="updates" data-edition="java">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Snapshot Técnico — Build 08" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Snapshot Técnico — Build 08</h3>
+          <p class="zwk-nws-card-excerpt">Testes de geração de mundo e otimizações de carregamento.</p>
+          <span class="zwk-nws-card-date">Há 21 dias</span>
+        </div>
+      </article>
+
+      <!-- PÁGINA 3 -->
+      <article class="zwk-nws-card" data-page="3" data-order="13" data-category="guides" data-edition="realms bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Guia de Permissões para Servidores" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Guia de Permissões para Servidores</h3>
+          <p class="zwk-nws-card-excerpt">Como gerenciar convites, funções e segurança dos jogadores convidados.</p>
+          <span class="zwk-nws-card-date">Há 23 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="3" data-order="14" data-category="community events" data-edition="bedrock addons">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="Especial de Temporada — Decoração e Mapas" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Especial de Temporada — Decoração e Mapas</h3>
+          <p class="zwk-nws-card-excerpt">Construções temáticas e criações da comunidade para explorar.</p>
+          <span class="zwk-nws-card-date">Há 25 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="3" data-order="15" data-category="community" data-edition="bedrock java addons">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Páginas de Criadores na Wiki" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Páginas de Criadores na Wiki</h3>
+          <p class="zwk-nws-card-excerpt">Novo formato para reunir packs, mapas e documentação dos autores.</p>
+          <span class="zwk-nws-card-date">Há 27 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="3" data-order="16" data-category="guides updates" data-edition="java bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="O Que Testar na Próxima Atualização" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">O Que Testar na Próxima Atualização</h3>
+          <p class="zwk-nws-card-excerpt">Resumo prático dos pontos principais para testar antes da versão final.</p>
+          <span class="zwk-nws-card-date">Há 29 dias</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="3" data-order="17" data-category="updates" data-edition="bedrock">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Registro de Mudanças — Preview 07" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Registro de Mudanças — Preview 07</h3>
+          <p class="zwk-nws-card-excerpt">Correções pontuais e melhorias reportadas pela comunidade.</p>
+          <span class="zwk-nws-card-date">Há 1 mês</span>
+        </div>
+      </article>
+
+      <article class="zwk-nws-card" data-page="3" data-order="18" data-category="events community" data-edition="realms java">
+        <div class="zwk-nws-thumb-wrap">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Minijogos e Modos em Equipe" class="zwk-nws-thumb" />
+        </div>
+        <div class="zwk-nws-card-body">
+          <h3 class="zwk-nws-card-title">Minijogos e Modos em Equipe</h3>
+          <p class="zwk-nws-card-excerpt">Mapas competitivos e cooperativos prontos para jogar com amigos.</p>
+          <span class="zwk-nws-card-date">Há 1 mês</span>
+        </div>
+      </article>
+    </div>
+
+    <!-- MENSAGEM QUANDO FILTROS NÃO RETORNAM CARDS -->
+    <p class="zwk-nws-empty" id="zwkNewsEmpty" hidden>
+      Nenhum card encontrado com os filtros selecionados.
+    </p>
+
+    <!-- PAGINAÇÃO DE 3 PÁGINAS -->
+    <nav class="zwk-nws-pagination" id="zwkNewsPagination" aria-label="Paginação de notícias">
+      <button type="button" class="zwk-nws-page-nav" id="zwkPrevPage" aria-label="Página anterior">
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <div class="zwk-nws-page-numbers" id="zwkPageNumbers">
+        <button type="button" class="zwk-nws-page-btn is-active" data-page="1" aria-current="page">1</button>
+        <button type="button" class="zwk-nws-page-btn" data-page="2">2</button>
+        <button type="button" class="zwk-nws-page-btn" data-page="3">3</button>
+      </div>
+
+      <span class="zwk-nws-page-of" id="zwkPageMeta">de 3</span>
+
+      <button type="button" class="zwk-nws-page-nav" id="zwkNextPage" aria-label="Próxima página">
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </div>
+</section>
+
+
+
+
+<section class="zwk-bnt-box zwk-bnt-wiki" id="zwkBentoGrid" aria-label="Destaques em grelha">
+  <div class="zwk-bnt-inner">
+    <div class="zwk-bnt-layout">
+      <!-- ESQUERDA: DESTAQUE PRINCIPAL (ALINHADO À ALTURA DA PILHA SECUNDÁRIA) -->
+      <article class="zwk-bnt-hero-card">
+        <div class="zwk-bnt-hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+            alt="Destaque principal do Zera's Craft"
+            class="zwk-bnt-img"
+          />
+        </div>
+        <div class="zwk-bnt-hero-body">
+          <h2 class="zwk-bnt-hero-title">
+            Novas Ameaças e Aventuras Já Disponíveis na Wiki
+          </h2>
+          <p class="zwk-bnt-hero-sub">
+            Novos desafios! Novas áreas! Novos equipamentos! Explora as profundezas e descobre o que há de novo.
+          </p>
+          <a href="#destaque-principal" class="zwk-bnt-cta">
+            <span>SABER MAIS</span>
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- DIREITA: BLOCO LARGO SUPERIOR + 2 COLUNAS INFERIORES -->
+      <div class="zwk-bnt-right-stack">
+        <!-- SUPERIOR LARGO (IMAGEM À ESQUERDA + TEXTO À DIREITA) -->
+        <article class="zwk-bnt-wide-card">
+          <div class="zwk-bnt-wide-media">
+            <img
+              src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+              alt="Temporada de Inverno — Detalhes"
+              class="zwk-bnt-img"
+            />
+          </div>
+          <div class="zwk-bnt-wide-body">
+            <h3 class="zwk-bnt-wide-title">Descobre a Temporada Gelada</h3>
+            <p class="zwk-bnt-wide-desc">
+              Prepara-te para as novas mecânicas e ambientes da estação!
+            </p>
+            <a href="#destaque-superior" class="zwk-bnt-link">
+              <span>Ver detalhes</span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- INFERIOR: 2 COLUNAS -->
+        <div class="zwk-bnt-sub-row">
+          <article class="zwk-bnt-sub-card">
+            <div class="zwk-bnt-sub-media">
+              <img
+                src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80"
+                alt="Primeiras novidades da próxima atualização"
+                class="zwk-bnt-img"
+              />
+            </div>
+            <div class="zwk-bnt-sub-body">
+              <h3 class="zwk-bnt-sub-title">
+                Evento revela as primeiras novidades da próxima atualização
+              </h3>
+              <a href="#destaque-esq" class="zwk-bnt-link">
+                <span>Ver detalhes</span>
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="zwk-bnt-sub-card">
+            <div class="zwk-bnt-sub-media">
+              <img
+                src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+                alt="Promoção especial de pacotes"
+                class="zwk-bnt-img"
+              />
+            </div>
+            <div class="zwk-bnt-sub-body">
+              <h3 class="zwk-bnt-sub-title">
+                A promoção de pacotes já começou? (Sim!)
+              </h3>
+              <a href="#destaque-dir" class="zwk-bnt-link">
+                <span>Vamos lá!</span>
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="zwk-rlm-box zwk-rlm-wiki" id="zwkRealmsBlock" aria-label="Minecraft Realms">
+  <div class="zwk-rlm-inner">
+    <!-- TÍTULO NO TOPO -->
+    <header class="zwk-rlm-header">
+      <h2 class="zwk-rlm-main-title">MINECRAFT REALMS</h2>
+    </header>
+
+    <!-- PLAYER DO YOUTUBE 16:9 -->
+    <div class="zwk-rlm-player-frame">
+      <div class="zwk-rlm-player-stage" id="zwkYtStage" data-video-id="dQw4w9WgXcQ">
+        <button
+          type="button"
+          class="zwk-rlm-poster-btn"
+          id="zwkYtPlayBtn"
+          aria-label="Reproduzir vídeo no YouTube"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1280&q=80"
+            alt="Prévia do vídeo do Minecraft Realms"
+            class="zwk-rlm-poster-img"
+          />
+          <span class="zwk-rlm-play-badge" aria-hidden="true">
+            <i class="fas fa-play"></i>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- CHAMADA CENTRAL E BOTÃO -->
+    <div class="zwk-rlm-cta-block">
+      <h3 class="zwk-rlm-cta-title">ENTRE NO MINECRAFT REALMS</h3>
+      <p class="zwk-rlm-cta-sub">
+        Embarque em uma aventura compartilhada com o Realms no seu próprio servidor sempre online!
+      </p>
+      <a href="#realms-detalhes" class="zwk-rlm-cta-btn">
+        <span>SAIBA MAIS</span>
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <!-- 3 CARDS INFERIORES: APENAS FUNDO CLARO E TEXTO PRETO -->
+    <div class="zwk-rlm-cards-grid">
+      <article class="zwk-rlm-card">
+        <h4 class="zwk-rlm-card-title">Realms</h4>
+        <p class="zwk-rlm-card-desc">
+          Seu próprio Minecraft particular. Servidor da Edição Bedrock: convide amigos, jogue quando quiser e controle o seu mundo.
+        </p>
+      </article>
+
+      <article class="zwk-rlm-card">
+        <h4 class="zwk-rlm-card-title">Realms Plus</h4>
+        <p class="zwk-rlm-card-desc">
+          Todos os benefícios do Realms, além de uma biblioteca de conteúdos selecionados e atualizações mensais.
+        </p>
+      </article>
+
+      <article class="zwk-rlm-card">
+        <h4 class="zwk-rlm-card-title">Java Realms</h4>
+        <p class="zwk-rlm-card-desc">
+          Seu próprio servidor privado de Minecraft para a Java Edition.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="zwk-prt-box zwk-prt-wiki" id="zwkPartySection" aria-label="A jogar com grupos">
+  <div class="zwk-prt-inner">
+    <!-- CABEÇALHO CENTRAL -->
+    <header class="zwk-prt-header">
+      <h2 class="zwk-prt-main-title">A JOGAR COM GRUPOS</h2>
+      <p class="zwk-prt-lead">
+        Nunca foi tão fácil jogar com os amigos! Com o recurso de grupos do Minecraft: Bedrock Edition no PC, Consolas e Mobile, podes convidar os teus amigos para o grupo.
+      </p>
+    </header>
+
+    <!-- LINHA 1: CAPTURA À ESQUERDA + ILUSTRAÇÃO E TEXTO À DIREITA -->
+    <div class="zwk-prt-row">
+      <div class="zwk-prt-media-col">
+        <div class="zwk-prt-shot-frame">
+          <img
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=80"
+            alt="Menu de grupo e convites no jogo"
+            class="zwk-prt-shot-img"
+          />
+        </div>
+      </div>
+
+      <div class="zwk-prt-info-col">
+        <div class="zwk-prt-badge-frame">
+          <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80"
+            alt="Ícone de grupo em equipa"
+            class="zwk-prt-badge-img"
+          />
+        </div>
+        <h3 class="zwk-prt-block-title">CRIAR UM GRUPO PARA JOGAR EM EQUIPA</h3>
+        <p class="zwk-prt-block-desc">
+          Forma uma equipa e planeia a tua aventura num chat privado! Convida até 14 amigos para participarem no grupo e partilharem a aventura.
+        </p>
+      </div>
+    </div>
+
+    <!-- LINHA 2: ILUSTRAÇÃO E TEXTO À ESQUERDA + CAPTURA À DIREITA -->
+    <div class="zwk-prt-row zwk-prt-row--reverse">
+      <div class="zwk-prt-info-col">
+        <div class="zwk-prt-badge-frame">
+          <img
+            src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=400&q=80"
+            alt="Ícone de modos e aventuras em grupo"
+            class="zwk-prt-badge-img"
+          />
+        </div>
+        <h3 class="zwk-prt-block-title">PASSAR POR DIFERENTES EXPERIÊNCIAS DE JOGO COMO UM GRUPO</h3>
+        <p class="zwk-prt-block-desc">
+          Queres experimentar uma nova aventura? Alterna facilmente entre mundos e modos multijogador, levando contigo todos os amigos do grupo.
+        </p>
+      </div>
+
+      <div class="zwk-prt-media-col">
+        <div class="zwk-prt-shot-frame">
+          <img
+            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+            alt="Jogadores a explorar juntos num mundo"
+            class="zwk-prt-shot-img"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+          </div>
+
+          <!-- ABA LATERAL DIREITA (SCROLL SEPARADO E ÚNICO NO DESKTOP | DIVIDIDA EM BLOCO 2 E 4 NO MOBILE) -->
+          <aside class="right-column">
+            <div id="right-sticky-scroll" class="right-sticky-scroll">
+              <!-- BLOCO 2 NO MOBILE: SEÇÃO MINECRAFT WIKI -->
+              <div id="right-wiki-intro-card" class="right-wiki-box" style="text-align:center;">
+                <div class="right-logo-banner">
+                  <span class="r-main">MINECRAFT</span>
+                  <span class="r-sub">WIKI</span>
+                </div>
+                <p style="font-size:13px; line-height:1.45;">
+                  Welcome to the most comprehensive <a href="#">wiki</a> about the <a href="#"><em>Minecraft</em>
+                    franchise</a>, proudly community-run since 2009.<br>
+                  <a href="#"><strong>Anyone can contribute!</strong></a>
+                </p>
+                <div
+                  style="font-size:12.5px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border-light);">
+                  <strong style="color:var(--link-blue);">18,667</strong> articles •
+                  <strong style="color:var(--link-blue);">178,471</strong> files •
+                  <strong style="color:var(--link-blue);">2,525</strong> active users
+                </div>
+                <div class="social-icons-grid">
+                  <a href="https://bsky.app" target="_blank" class="social-btn-3d s-bluesky" title="Bluesky">🦋</a>
+                  <a href="https://twitter.com" target="_blank" class="social-btn-3d s-twitter" title="Twitter">🐦</a>
+                  <a href="https://mastodon.social" target="_blank" class="social-btn-3d s-mastodon"
+                    title="Mastodon">🐘</a>
+                  <a href="https://zotero.org" target="_blank" class="social-btn-3d s-zotero" title="Zotero">Z</a>
+                  <a href="https://discord.com" target="_blank" class="social-btn-3d s-discord" title="Discord">💬</a>
+                </div>
+              </div>
+
+              <!-- BLOCO 4 NO MOBILE: RESTO DO CONTEÚDO DA ABA LATERAL DIREITA -->
+              <div id="right-wiki-rest-cards" style="display:flex; flex-direction:column; gap:16px;">
+                <div class="right-wiki-box">
+                  <h4>Did you know...</h4>
+                  <ul
+                    style="padding-left:18px; font-size:13px; line-height:1.5; display:flex; flex-direction:column; gap:7px;">
+                    <li>... that <a href="#">sculk sensors</a> were made because Brandon Pearce
+                      wondered
+                      what would happen if he applied the sculk mechanic to a block?</li>
+                    <li>... that when <a href="#">saturation</a> is not at zero, <a href="#">health</a>
+                      regenerates much faster in <a href="#">Java Edition</a> than in <a href="#">Bedrock Edition</a>?
+                    </li>
+                    <li>... that <a href="#">fish</a>, <a href="#">axolotls</a> and <a href="#">tadpoles</a> can be
+                      renamed by catching them in <a href="#">buckets</a> and renaming them in an <a href="#">anvil</a>?
+                    </li>
+                  </ul>
+                  <div class="btn-row">
+                    <button type="button" class="btn-3d">More facts!</button>
+                  </div>
+                </div>
+
+                <div class="right-wiki-box">
+                  <h4>Help improve the wiki!</h4>
+                  <p style="font-size:13px; line-height:1.45;">The wiki is made by people like you. If
+                    you
+                    see something you think could be improved on a page, just click the
+                    <strong>"Edit"</strong> or <strong>"Edit source"</strong> button.
+                  </p>
+                  <div class="btn-row">
+                    <button type="button" class="btn-3d green">Start here</button>
+                    <button type="button" class="btn-3d">Need help?</button>
+                  </div>
+                </div>
+
+                <div class="right-wiki-box">
+                  <h4>Wiki tools</h4>
+                  <div class="tools-grid-3">
+                    <a data-tt-thumb="assets/images/experience_bottle.png" data-tt-pixel="true"
+                      data-tt-text="<strong>Calculators</strong> help compute Nether portal coordinates, enchanting odds, beacon ranges, and resource ratios."
+                      href="#secao-categorias" class="cat-card">
+                      <div class="cat-icon-top"><img src="assets/images/experience_bottle.png" alt="Calculators"
+                          url="assets/images/experience_bottle.png"></div>
+                      <div class="cat-label-bottom">Calculators</div>
+                    </a>
+                    <a data-tt-thumb="assets/images/player_head.png" data-tt-pixel="true"
+                      data-tt-text="<strong>Hey Wiki mod</strong> lets you look up wiki articles directly inside Minecraft while playing."
+                      href="#secao-categorias" class="cat-card">
+                      <div class="cat-icon-top"><img src="assets/images/player_head.png" alt="Hey Wiki mod"
+                          url="assets/images/player_head.png"></div>
+                      <div class="cat-label-bottom">Hey Wiki mod</div>
+                    </a>
+                    <a data-tt-thumb="assets/images/compass.png" data-tt-pixel="true"
+                      data-tt-text="<strong>Indie Wiki Buddy</strong> redirects search results from Fandom toward independent community wikis."
+                      href="#secao-categorias" class="cat-card">
+                      <div class="cat-icon-top"><img src="assets/images/compass.png" alt="Indie Wiki Buddy"
+                          url="assets/images/compass.png"></div>
+                      <div class="cat-label-bottom">Indie Wiki Buddy</div>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="right-wiki-box">
+                  <h4>Wiki news</h4>
+                  <p style="font-size:12.5px; line-height:1.45; margin-bottom:8px;"><strong>August 30,
+                      2026</strong> – The English Minecraft Wiki is <a href="#">now available
+                      offline</a> as a single downloadable file.</p>
+                  <p style="font-size:12.5px; line-height:1.45; margin-bottom:8px;"><strong>May 27,
+                      2026</strong> – The <em>Dungeons II</em> namespace has been created, the
+                    home
+                    for pages about <a href="#"><em>Minecraft Dungeons II</em></a>.</p>
+                  <p style="font-size:12.5px; line-height:1.45;"><strong>April 20, 2026</strong> – The
+                    Hypixel SkyBlock Wiki has moved to hypixelskyblock.minecraft.wiki after <a href="#">forking from
+                      Fandom</a>.</p>
+                </div>
+
+                <div id="related-communities-box" class="right-wiki-box">
+                  <h4>Related communities</h4>
+                  <div class="communities-grid-2">
+                    <div>
+                      <strong style="display:block; margin-bottom:4px;">Websites</strong>
+                      <ul>
+                        <li><a href="#">Hypixel SkyBlock Wiki</a></li>
+                        <li><a href="#">Feed The Beast Wiki</a> <span style="color:var(--text-muted);">(mods)</span>
+                        </li>
+                        <li><a href="#">Minecraft Discontinued Features Wiki</a></li>
+                        <li><a href="#">Bedrock Wiki</a> <span style="color:var(--text-muted);">(technical)</span></li>
+                        <li><a href="#">Omniarchive</a></li>
+                      </ul>
+                    </div>
+                    <div>
+                      <strong style="display:block; margin-bottom:4px;">Official sites</strong>
+                      <ul>
+                        <li><a href="#">Website</a></li>
+                        <li><a href="#">Discord server</a></li>
+                        <li><a href="#">Social media</a></li>
+                        <li><a href="#">Feedback</a> (<a href="#">Discord</a>)</li>
+                        <li><a href="#">Help Center</a> (<a href="#">Education</a>)</li>
+                        <li><a href="#">Bug Tracker</a> (<a href="#">Discord</a>)</li>
+                        <li><a href="#">Creator documentation</a></li>
+                      </ul>
+                    </div>
+                    <div>
+                      <strong style="display:block; margin-bottom:4px;">Reddit
+                        communities</strong>
+                      <ul>
+                        <li><a href="#">r/Minecraft</a></li>
+                        <li><a href="#">r/realms</a></li>
+                        <li><a href="#">r/feedthebeast</a> <span style="color:var(--text-muted);">(mods)</span></li>
+                        <li><a href="#">r/admincraft</a> <span style="color:var(--text-muted);">(server admin)</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <strong style="display:block; margin-bottom:4px;">Discord servers</strong>
+                      <ul>
+                        <li><a href="#">Minecraft Commands</a></li>
+                        <li><a href="#">Community support</a></li>
+                        <li><a href="#">Minecraft Protocol</a></li>
+                        <li><a href="#">Bedrock Add-Ons</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- CATEGORIA ABRANGENDO TODA A LARGURA (CENTRAL + DIREITA) -->
+        <div class="full-width-bottom-section">
+          <div class="wiki-box" style="padding:10px 14px; font-size:12.5px;">
+            <div><a href="#">Category</a>: <a href="#">Minecraft Wiki</a></div>
+          </div>
+        </div>
+
+      </main>
+
+      <!-- BLOCO 6 NO MOBILE: FOOTER INTEGRADO AO VISUAL DA WIKI -->
+      <div id="auto-load_footer" translate="yes"></div>
+
+    </div>
+  </div>
+
+  <data id="wiki-search-config" data-empty-title="Todos os elementos HTML da página"
+    data-query-title-prefix="Resultados para" data-items-suffix="itens"
+    data-sub-label="Clique para ir até este elemento"
+    data-footer-empty-hint="Dica: digite uma tag (ex: &lt;strong&gt;h3&lt;/strong&gt;, &lt;strong&gt;button&lt;/strong&gt;) ou qualquer texto"
+    data-footer-query-prefix="Ir para o primeiro resultado de"></data>
+
+  <!-- JAVASCRIPT UNIFICADO E OTIMIZADO -->
+  <script src="JavaScript/home/effects.js"></script>
+  <script src="JavaScript/home/load-html.js"></script>
+  <script src="JavaScript/home/player.js"></script>
+  <script src="JavaScript/home/base-website.js"></script>
+  <script src="JavaScript/home/nav-header-global.js"></script>
+  <script src="JavaScript/home/NEW3.js"></script>
+</body>
+
+</html>
