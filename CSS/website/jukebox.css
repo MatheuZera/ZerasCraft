@@ -1,0 +1,591 @@
+/* ==========================================================================
+   ZERA'S CRAFT — JUKEBOX PLAYER CSS (BORDA REAL + TRANSIÇÕES + 3 CORES)
+   ========================================================================== */
+
+.zwk-player-anchor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 8px;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+}
+
+html.zwk-scroll-locked,
+body.zwk-scroll-locked {
+  overflow: hidden !important;
+  touch-action: none;
+}
+
+.zwk-wiki-box {
+  background-color: #f8f9fa;
+  color: #1c1e21;
+  border: 1px solid #c8ccd1;
+  box-shadow:
+    inset 0 0 0 2px #ffffff,
+    0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.zwk-btn-3d {
+  appearance: none;
+  border: 2px solid #8c9096;
+  background-color: #e6e7e9;
+  color: #111315;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    inset 0 2px 0 #f7f8f9,
+    inset 0 -3px 0 #b8bcc2;
+  transition: background-color 0.14s ease, transform 0.12s ease;
+}
+
+.zwk-btn-3d:hover {
+  background-color: #dcdedf;
+}
+
+.zwk-btn-3d:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 2px 0 #cfd2d6,
+    inset 0 -1px 0 #b8bcc2;
+}
+
+.zwk-btn-green,
+.zwk-btn-3d.active {
+  background-color: #2e7d32;
+  border-color: #1b5e20;
+  color: #ffffff;
+  box-shadow:
+    inset 0 2px 0 #4caf50,
+    inset 0 -3px 0 #1b5e20;
+}
+
+.zwk-btn-green:hover,
+.zwk-btn-3d.active:hover {
+  background-color: #388e3c;
+}
+
+/* ==========================================================================
+   TOOLTIP DE AVISOS (3 CORES: VERDE, LARANJA, VERMELHO)
+   ========================================================================== */
+.zwk-player-notice {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  right: 0;
+  max-width: 340px;
+  padding: 7px 11px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+}
+
+.zwk-player-notice.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.zwk-player-notice::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 26px;
+  border-width: 7px 7px 0 7px;
+  border-style: solid;
+  border-color: #c8ccd1 transparent transparent transparent;
+  transition: border-top-color 0.18s ease;
+}
+
+.zwk-player-notice::before {
+  content: "";
+  position: absolute;
+  top: calc(100% - 1px);
+  right: 27px;
+  border-width: 6px 6px 0 6px;
+  border-style: solid;
+  border-color: #f8f9fa transparent transparent transparent;
+  z-index: 1;
+  transition: border-top-color 0.18s ease;
+}
+
+/* 1. Verde */
+.zwk-player-notice.is-ok {
+  background-color: #edf7ed;
+  border-color: #2e7d32;
+  box-shadow: inset 0 0 0 2px #f6fbf6, 0 4px 12px rgba(27, 94, 32, 0.22);
+}
+.zwk-player-notice.is-ok::before { border-top-color: #f6fbf6; }
+.zwk-player-notice.is-ok::after  { border-top-color: #2e7d32; }
+.zwk-player-notice.is-ok .zwk-notice-tag {
+  background-color: #2e7d32;
+  border-color: #1b5e20;
+  color: #ffffff;
+}
+.zwk-player-notice.is-ok .zwk-notice-msg { color: #1b5e20; }
+
+/* 2. Laranja */
+.zwk-player-notice.is-warn {
+  background-color: #fff6e6;
+  border-color: #c26208;
+  box-shadow: inset 0 0 0 2px #fffbf2, 0 4px 12px rgba(146, 64, 14, 0.22);
+}
+.zwk-player-notice.is-warn::before { border-top-color: #fffbf2; }
+.zwk-player-notice.is-warn::after  { border-top-color: #c26208; }
+.zwk-player-notice.is-warn .zwk-notice-tag {
+  background-color: #d97706;
+  border-color: #78350f;
+  color: #ffffff;
+}
+.zwk-player-notice.is-warn .zwk-notice-msg { color: #5c2805; }
+
+/* 3. Vermelho */
+.zwk-player-notice.is-err {
+  background-color: #fdecec;
+  border-color: #b91c1c;
+  box-shadow: inset 0 0 0 2px #fff6f6, 0 4px 12px rgba(153, 27, 27, 0.25);
+}
+.zwk-player-notice.is-err::before { border-top-color: #fff6f6; }
+.zwk-player-notice.is-err::after  { border-top-color: #b91c1c; }
+.zwk-player-notice.is-err .zwk-notice-tag {
+  background-color: #c81e1e;
+  border-color: #7f1d1d;
+  color: #ffffff;
+}
+.zwk-player-notice.is-err .zwk-notice-msg { color: #691111; }
+
+.zwk-notice-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.zwk-notice-tag {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border: 1px solid transparent;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+
+.zwk-notice-msg {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==========================================================================
+   DIV1 (borda em tempo real) > DIV2 (recorte) > BOTÃO CENTRALIZADO
+   ========================================================================== */
+.zwk-orbit-div1 {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d6dadf;
+  border: 1px solid #8c9096;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+
+/* 4 segmentos da borda em tempo real (0% -> 100%) */
+.zwk-border-seg {
+  position: absolute;
+  background-color: #2e7d32;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.zwk-seg-top {
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+}
+
+.zwk-seg-right {
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 0%;
+}
+
+.zwk-seg-bottom {
+  bottom: 0;
+  right: 0;
+  height: 4px;
+  width: 0%;
+}
+
+.zwk-seg-left {
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  height: 0%;
+}
+
+/* Transições de ação: pular, voltar e trocar modo */
+.zwk-orbit-div1.is-skip-next {
+  transform: translateX(4px) scale(0.96);
+}
+
+.zwk-orbit-div1.is-skip-prev {
+  transform: translateX(-4px) scale(0.96);
+}
+
+.zwk-orbit-div1.is-mode-switch {
+  transform: scale(1.06);
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.35), 0 4px 12px rgba(0, 0, 0, 0.28);
+}
+
+.zwk-orbit-div1.is-finished .zwk-border-seg {
+  background-color: #4caf50;
+}
+
+/* DIV2 perfeitamente centralizado dentro do DIV1 */
+.zwk-orbit-div2 {
+  position: relative;
+  z-index: 2;
+  width: 54px;
+  height: 54px;
+  margin: 0;
+  background-color: #f8f9fa;
+  border: 1px solid #c8ccd1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* BOTÃO perfeitamente centralizado dentro do DIV2 */
+.zwk-player-trigger {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  padding: 5px;
+  margin: 0;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+}
+
+.zwk-orbit-div1.is-skip-next .zwk-player-trigger {
+  transform: translateX(2px);
+}
+
+.zwk-orbit-div1.is-skip-prev .zwk-player-trigger {
+  transform: translateX(-2px);
+}
+
+.zwk-trigger-png {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+  display: block;
+  font-size: 0;
+  color: transparent;
+}
+
+/* ==========================================================================
+   PAINEL QUE ABRE À ESQUERDA DO BOTÃO (COM TRANSIÇÃO DE TROCA DE MODO/FAIXA)
+   ========================================================================== */
+.zwk-player-panel {
+  width: 0;
+  max-width: calc(100vw - 104px);
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateX(8px);
+  padding: 0;
+  transition:
+    width 0.2s ease,
+    opacity 0.16s ease,
+    transform 0.2s ease,
+    padding 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.zwk-player-panel.open {
+  width: 298px;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+  padding: 10px 12px;
+}
+
+.zwk-player-panel.is-mode-flash {
+  border-color: #2e7d32;
+}
+
+.zwk-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.zwk-panel-titles {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.zwk-panel-cat {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #2e7d32;
+  line-height: 1.2;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.zwk-panel-song {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #111315;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.zwk-panel-titles.is-anim-next .zwk-panel-song,
+.zwk-panel-titles.is-anim-next .zwk-panel-cat {
+  animation: zwkSlideNext 0.24s ease;
+}
+
+.zwk-panel-titles.is-anim-prev .zwk-panel-song,
+.zwk-panel-titles.is-anim-prev .zwk-panel-cat {
+  animation: zwkSlidePrev 0.24s ease;
+}
+
+@keyframes zwkSlideNext {
+  0%   { opacity: 0.25; transform: translateX(8px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zwkSlidePrev {
+  0%   { opacity: 0.25; transform: translateX(-8px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+.zwk-panel-top-btns {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.zwk-btn-mini {
+  width: 28px;
+  height: 28px;
+  font-size: 11.5px;
+}
+
+.zwk-panel-timeline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.zwk-time-lbl {
+  font-size: 11px;
+  font-weight: 600;
+  color: #54595d;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.zwk-range-wiki {
+  accent-color: #2e7d32;
+  cursor: pointer;
+}
+
+#zwkTimelineSlider {
+  flex: 1;
+  height: 4px;
+}
+
+.zwk-panel-footer-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.zwk-transport-btns {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.zwk-btn-ctrl {
+  width: 32px;
+  height: 28px;
+  font-size: 12px;
+}
+
+.zwk-vol-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #202122;
+  font-size: 12px;
+}
+
+.zwk-vol-range {
+  width: 64px;
+  height: 4px;
+}
+
+/* ==========================================================================
+   MODAL DA LISTA DE MÚSICAS
+   ========================================================================== */
+.zwk-playlist-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 17, 20, 0.72);
+  backdrop-filter: blur(2px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100000;
+  padding: 16px;
+  overscroll-behavior: contain;
+}
+
+.zwk-playlist-overlay.open {
+  display: flex;
+}
+
+.zwk-playlist-dialog {
+  width: 100%;
+  max-width: 460px;
+  max-height: 78vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.zwk-dialog-header {
+  padding: 11px 14px;
+  border-bottom: 1px solid #c8ccd1;
+  background-color: #eaecf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.zwk-dialog-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.zwk-dialog-header h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: #111315;
+}
+
+.zwk-dialog-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.zwk-dialog-body {
+  padding: 12px 14px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zwk-cat-group {
+  background-color: #ffffff;
+  border: 1px solid #d5d8de;
+  padding: 8px 10px;
+}
+
+.zwk-cat-heading {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #2e7d32;
+  border-bottom: 1px solid #eaecf0;
+  padding-bottom: 4px;
+  margin-bottom: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.zwk-song-row-btn {
+  width: 100%;
+  justify-content: space-between;
+  padding: 7px 10px;
+  font-size: 12.5px;
+  gap: 10px;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.zwk-song-row-btn:last-child {
+  margin-bottom: 0;
+}
+
+.zwk-song-row-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.zwk-song-row-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.zwk-song-row-badge {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  opacity: 0.75;
+  flex-shrink: 0;
+}
+
+.zwk-song-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+}

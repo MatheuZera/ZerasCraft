@@ -92,6 +92,7 @@
 
 <body>
 
+    <div id="auto-load_music-player-jukebox"></div>
     <div id="auto-load_navigation-desktop"></div>
     <div id="auto-load_navigation-mobile"></div>
 
@@ -1782,6 +1783,308 @@
         data-sub-label="Clique para ir até este elemento"
         data-footer-empty-hint="Dica: digite uma tag (ex: &lt;strong&gt;h3&lt;/strong&gt;, &lt;strong&gt;button&lt;/strong&gt;) ou qualquer texto"
         data-footer-query-prefix="Ir para o primeiro resultado de"></data>
+
+    <!-- CARREGAMENTO ATÉ OS JAVASCRIPT's CARREGAREM COMPLETAMENTE! -->    
+    <div id="zc-boot-loader" aria-live="polite" aria-label="Carregando página">
+        <style>
+            #zc-boot-loader {
+                position: fixed;
+                inset: 0;
+                z-index: 999999;
+                background-color: #161616;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 18px;
+                opacity: 1;
+                visibility: visible;
+                transition: opacity 0.35s ease, visibility 0.35s ease;
+            }
+
+            #zc-boot-loader.zc-loader-hide {
+                opacity: 0;
+                visibility: hidden;
+                pointer-events: none;
+            }
+
+            /* Palco 2x2 dos blocos */
+            .zc-block-stage {
+                position: relative;
+                width: 56px;
+                height: 56px;
+            }
+
+            .zc-sq {
+                position: absolute;
+                width: 28px;
+                height: 28px;
+                background-color: #3c8527;
+                opacity: 0;
+                will-change: transform, opacity;
+            }
+
+            /* Coordenadas base de cada quadrante do 2x2 */
+            .zc-sq-bl {
+                left: 0;
+                top: 28px;
+            }
+
+            /* Inferior Esquerdo */
+            .zc-sq-br {
+                left: 28px;
+                top: 28px;
+            }
+
+            /* Inferior Direito */
+            .zc-sq-tl {
+                left: 0;
+                top: 0;
+            }
+
+            /* Superior Esquerdo */
+            .zc-sq-tr {
+                left: 28px;
+                top: 0;
+            }
+
+            /* Superior Direito */
+
+            /* =========================================================
+           MODO 1: CARREGAMENTO NORMAL (CAINDO E MONTANDO O BLOCO 2x2)
+           00/00 -> 00/10 -> 00/11 -> 11/01 -> 11/11 -> some e reinicia
+           ========================================================= */
+            #zc-boot-loader:not(.slow-network) .zc-sq-bl {
+                animation: zcFallBL 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+            }
+
+            #zc-boot-loader:not(.slow-network) .zc-sq-br {
+                animation: zcFallBR 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+            }
+
+            #zc-boot-loader:not(.slow-network) .zc-sq-tr {
+                animation: zcFallTR 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+            }
+
+            #zc-boot-loader:not(.slow-network) .zc-sq-tl {
+                animation: zcFallTL 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+            }
+
+            /* 1º a cair: Inferior Esquerdo (00 / 10) */
+            @keyframes zcFallBL {
+
+                0%,
+                6% {
+                    opacity: 0;
+                    transform: translateY(-42px);
+                }
+
+                18%,
+                78% {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+
+                90%,
+                100% {
+                    opacity: 0;
+                    transform: translateY(8px) scale(0.92);
+                }
+            }
+
+            /* 2º a cair: Inferior Direito (00 / 11) */
+            @keyframes zcFallBR {
+
+                0%,
+                20% {
+                    opacity: 0;
+                    transform: translateY(-42px);
+                }
+
+                32%,
+                78% {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+
+                90%,
+                100% {
+                    opacity: 0;
+                    transform: translateY(8px) scale(0.92);
+                }
+            }
+
+            /* 3º a cair: Superior Direito (11 / 01 -> encaixando) */
+            @keyframes zcFallTR {
+
+                0%,
+                34% {
+                    opacity: 0;
+                    transform: translateY(-34px);
+                }
+
+                46%,
+                78% {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+
+                90%,
+                100% {
+                    opacity: 0;
+                    transform: translateY(8px) scale(0.92);
+                }
+            }
+
+            /* 4º a cair: Superior Esquerdo (11 / 11 completo) */
+            @keyframes zcFallTL {
+
+                0%,
+                48% {
+                    opacity: 0;
+                    transform: translateY(-34px);
+                }
+
+                60%,
+                78% {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+
+                90%,
+                100% {
+                    opacity: 0;
+                    transform: translateY(8px) scale(0.92);
+                }
+            }
+
+            /* =========================================================
+           MODO 2: CONEXÃO LENTA (CICLO CONTÍNUO PELOS 4 CANTOS)
+           00/10 -> 00/01 -> 01/00 -> 10/00 -> loop
+           ========================================================= */
+            #zc-boot-loader.slow-network .zc-sq-bl {
+                animation: zcSlowPulse 1.4s ease-in-out infinite 0s;
+            }
+
+            #zc-boot-loader.slow-network .zc-sq-br {
+                animation: zcSlowPulse 1.4s ease-in-out infinite 0.35s;
+            }
+
+            #zc-boot-loader.slow-network .zc-sq-tr {
+                animation: zcSlowPulse 1.4s ease-in-out infinite 0.70s;
+            }
+
+            #zc-boot-loader.slow-network .zc-sq-tl {
+                animation: zcSlowPulse 1.4s ease-in-out infinite 1.05s;
+            }
+
+            @keyframes zcSlowPulse {
+
+                0%,
+                100% {
+                    opacity: 0.14;
+                    transform: scale(0.92);
+                }
+
+                25% {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+
+                55% {
+                    opacity: 0.14;
+                    transform: scale(0.92);
+                }
+            }
+
+            .zc-loader-status {
+                font-family: 'Inter', monospace, sans-serif;
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #7d8590;
+                opacity: 0;
+                transition: opacity 0.25s ease;
+            }
+
+            #zc-boot-loader.slow-network .zc-loader-status {
+                opacity: 1;
+            }
+        </style>
+
+        <div class="zc-block-stage" aria-hidden="true">
+            <div class="zc-sq zc-sq-tl"></div>
+            <div class="zc-sq zc-sq-tr"></div>
+            <div class="zc-sq zc-sq-bl"></div>
+            <div class="zc-sq zc-sq-br"></div>
+        </div>
+        <span class="zc-loader-status">Conexão lenta detectada...</span>
+    </div>
+
+    <script>
+        (function () {
+            const loader = document.getElementById('zc-boot-loader');
+            if (!loader) return;
+
+            document.documentElement.style.overflow = 'hidden';
+
+            // 1. Detecta conexão ruim imediatamente via Network Information API ou offline
+            const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+            const isSlowInitial =
+                !navigator.onLine ||
+                (conn && (conn.saveData || ['slow-2g', '2g'].includes(conn.effectiveType)));
+
+            if (isSlowInitial) {
+                loader.classList.add('slow-network');
+            }
+
+            // 2. Se demorar mais de 3.5s para terminar de carregar os JS, muda para animação de conexão lenta
+            const slowTimer = setTimeout(() => {
+                loader.classList.add('slow-network');
+            }, 3500);
+
+            let windowLoaded = document.readyState === 'complete';
+            let componentsLoaded = Boolean(window.zcAllLoaded);
+            let dismissed = false;
+
+            function finishLoading() {
+                if (dismissed || !windowLoaded || !componentsLoaded) return;
+                dismissed = true;
+                clearTimeout(slowTimer);
+
+                // Pequeno respiro de 250ms após o último script montar o DOM
+                setTimeout(() => {
+                    loader.classList.add('zc-loader-hide');
+                    document.documentElement.style.overflow = '';
+                    setTimeout(() => loader.remove(), 400);
+                }, 250);
+            }
+
+            if (!windowLoaded) {
+                window.addEventListener('load', () => {
+                    windowLoaded = true;
+                    finishLoading();
+                }, { once: true });
+            }
+
+            if (!componentsLoaded) {
+                document.addEventListener('zc:allLoaded', () => {
+                    componentsLoaded = true;
+                    finishLoading();
+                }, { once: true });
+            }
+
+            // Trava de segurança: nunca deixa o usuário preso caso algum script externo falhe (máx. 10s)
+            setTimeout(() => {
+                windowLoaded = true;
+                componentsLoaded = true;
+                finishLoading();
+            }, 10000);
+
+            finishLoading();
+        })();
+    </script>
 
     <!-- JAVASCRIPT ELEMENTS -->
     <script src="JavaScript/elements/file.js"></script>

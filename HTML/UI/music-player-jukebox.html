@@ -1,0 +1,82 @@
+<div class="zwk-player-anchor" id="zwkPlayerAnchor">
+  <audio id="backgroundAudio" preload="metadata"></audio>
+
+  <!-- Tooltip de aviso acima do botão (3 cores: verde, laranja, vermelho) -->
+  <div class="zwk-wiki-box zwk-player-notice is-ok" id="zwkPlayerNotice" role="status" aria-live="polite">
+    <div class="zwk-notice-row">
+      <span class="zwk-notice-tag" id="zwkNoticeTag">OK</span>
+      <span class="zwk-notice-msg" id="zwkNoticeMsg">Player pronto</span>
+    </div>
+  </div>
+
+  <!-- Painel que abre à esquerda do botão -->
+  <div class="zwk-wiki-box zwk-player-panel" id="zwkPlayerPanel" aria-hidden="true">
+    <div class="zwk-panel-header">
+      <div class="zwk-panel-titles">
+        <span class="zwk-panel-cat" id="zwkPlayerPlaylist">PLAYLIST</span>
+        <h4 class="zwk-panel-song" id="zwkPlayerTitle">Nenhuma música</h4>
+      </div>
+      <div class="zwk-panel-top-btns">
+        <button type="button" class="zwk-btn-3d zwk-btn-mini" id="zwkModeBtn" title="Mudar modo">
+          <i class="fas fa-list-ol" id="zwkModeIcon"></i>
+        </button>
+        <button type="button" class="zwk-btn-3d zwk-btn-mini" id="zwkListBtn" title="Abrir lista de músicas">
+          <i class="fas fa-list-ul"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="zwk-panel-timeline">
+      <span class="zwk-time-lbl" id="zwkTimeCurrent">00:00</span>
+      <input type="range" class="zwk-range-wiki" id="zwkTimelineSlider" min="0" max="100" value="0" step="0.1" aria-label="Linha do tempo">
+      <span class="zwk-time-lbl" id="zwkTimeDuration">00:00</span>
+    </div>
+
+    <div class="zwk-panel-footer-grid">
+      <div class="zwk-transport-btns">
+        <button type="button" class="zwk-btn-3d zwk-btn-ctrl" id="zwkPrevBtn" title="Música anterior">
+          <i class="fas fa-backward-step"></i>
+        </button>
+        <button type="button" class="zwk-btn-3d zwk-btn-green zwk-btn-ctrl" id="zwkPlayPauseBtn" title="Play / Pause">
+          <i class="fas fa-play" id="zwkPlayPauseIcon"></i>
+        </button>
+        <button type="button" class="zwk-btn-3d zwk-btn-ctrl" id="zwkNextBtn" title="Próxima música">
+          <i class="fas fa-forward-step"></i>
+        </button>
+      </div>
+
+      <div class="zwk-vol-box" title="Volume">
+        <i class="fas fa-volume-high" id="zwkVolumeIcon"></i>
+        <input type="range" class="zwk-range-wiki zwk-vol-range" id="zwkVolumeSlider" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+      </div>
+    </div>
+  </div>
+
+  <!-- DIV1 (borda em tempo real) > DIV2 (recorte/moldura) > BOTÃO -->
+  <div class="zwk-orbit-div1" id="zwkOrbitDiv1">
+    <span class="zwk-border-seg zwk-seg-top" id="zwkSegTop"></span>
+    <span class="zwk-border-seg zwk-seg-right" id="zwkSegRight"></span>
+    <span class="zwk-border-seg zwk-seg-bottom" id="zwkSegBottom"></span>
+    <span class="zwk-border-seg zwk-seg-left" id="zwkSegLeft"></span>
+
+    <div class="zwk-orbit-div2" id="zwkOrbitDiv2">
+      <button type="button" class="zwk-btn-3d zwk-player-trigger" id="zwkPlayerTrigger" title="1 clique: Abrir/Fechar | 2 cliques: Play/Pause | 3+ cliques: Próxima">
+        <img id="zwkTriggerPng" src="assets/images/geral/jukebox.webp" alt="Player" class="zwk-trigger-png">
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal da lista de músicas -->
+  <div class="zwk-playlist-overlay" id="zwkPlaylistOverlay" aria-hidden="true">
+    <div class="zwk-wiki-box zwk-playlist-dialog" role="dialog" aria-modal="true" aria-labelledby="zwkPlaylistHeading">
+      <div class="zwk-dialog-header">
+        <div class="zwk-dialog-title-wrap">
+          <h3 id="zwkPlaylistHeading">Lista de músicas</h3>
+          <span class="zwk-dialog-count" id="zwkPlaylistCount">0 faixas</span>
+        </div>
+        <button type="button" class="zwk-btn-3d zwk-btn-mini" id="zwkClosePlaylist" title="Fechar">✕</button>
+      </div>
+      <div class="zwk-dialog-body" id="zwkPlaylistBody"></div>
+    </div>
+  </div>
+</div>

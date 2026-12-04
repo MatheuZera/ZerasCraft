@@ -53,8 +53,8 @@ const COMPONENTS = [
   },
   //////////////////////////////////////////
   {
-    placeholderId: "auto-load_music-player-jukebox",
-    htmlPath: "../HTML/home/music-player-jukebox.html",
+    placeholderId: "auto-load_loading-icon-page",
+    htmlPath: "../HTML/UI/loading-icon-page.html",
     cssPath: "CSS/style.css",
     cssOrder: 30
   },
